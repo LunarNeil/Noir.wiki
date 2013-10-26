@@ -1,11 +1,13 @@
-Noir is an Adventure Platformer game, so the controls must allow the player relatively unrestricted mobility, and it must be easy to find clues and interact with the environment.
+Noir is an Adventure Platformer game, so the controls must allow the player relatively unrestricted mobility, and it must be easy to find clues and interact with the environment. There are two main 'modes' of controlling your Investigator, the Free Roam mode that has you moving and walking in platform game style and the Inspection mode that has you stopping to think in adventure game style.
+
+Players can, and should, toggle between these two modes when investigating areas.
 
 ## _Moving Around in Free Roam Mode_
 Investigators can walk around, run, jump, crouch low, climb or pull themselves up, and hide in the shadows. Neither of the two Investigators are exactly the Prince of Persia when it comes to acrobatics, but running away and hiding when threatened is important enough that it should be fluid. Main movement controls are as follows:
 
 * **Moving around uses the WASD keys**, particularly the A and D keys for the left and right directions respectively. W and S are rarely needed for movement, except on a ladder, so it is likely they will overlap with other functions and become more of an "up and down" utility button.
 
-* **Jumping and Climbing Up uses the Spacebar**, and the Spacebar also operates as the main trigger button for Context events. W (up) could be used for jump, but it would likely lead to confusion. Jumping and context commands are similar enough, especially if that command was something like "jump through the window" that their overlap is beneficial.
+* **Jumping and uses the Spacebar**, and the Spacebar also operates as the main trigger button for Context events, like climbing up or grabbing a box or pushing against a door. W (up) could be used for jump, but it would likely lead to confusion. Jumping and context commands are similar enough in practice that their overlap is beneficial, especially if that command was "jump through the window" or something similar.
 
 * **Crouching uses the Left Control or the C button**, as is traditional. S (down) could be used, but it would likely lead to confusion. Crouching down should be almost like kneeling, far enough to lower your face to see under things you normally cannot, or enter small holes.
 
@@ -28,6 +30,10 @@ Inspection Mode is a special "stop and think" mode where the Investigator pays e
 
 From here they can engage other characters in Dialogue, quickly access their Inventory, reference their Journal, and complete complex puzzles. Investigators are able to move while in Inspection mode, but their mobility is much more limited than in Free Roam mode.
 
-Dropping into Inspection mode highlights interesting objects and characters near the mouse cursor, which makes it easy to explore a room quickly by walking through it and using the mouse to lead your Investigator's eyes around. You can "look at" targets this way, even if all you intend to do is observe them or listen in on a conversation.
+Inspection mode highlights interesting objects and characters near the mouse cursor, which makes it easy to explore a room quickly by walking through it and using the mouse to lead your Investigator's eyes around. You can "look at" targets this way, even if all you intend to do is observe them or listen in on a conversation.
+
+When the Investigator enters Inspection Mode they go through the motion of bringing out their Journal, taking the normal moment or two of wait. After this, Inspection mode is active and the Investigator can access both their Inventory and Journal without the normal "pause and wait" that accompanies accessing them.
+
+Furthermore, Inventory and Journal can be referenced by "looking" at yourself, and clicking on yourself opens them both up side-by-side for easy editing. The Inventory button and Journal button still work, but opening one will open both.
 
 Clicking on an object opens a Wheel Menu that displays any special items, commands, or dialog options the target has available. Exploring through desks and drawers is to be kept to a minimum, but searching for clues is part of the fun, so poking around will be an inevitability. Sometimes this can seem a bit dull, but there are always multiple clues that lead to any important secret, only one of which is necessary to get the player on the right track.
