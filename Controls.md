@@ -18,12 +18,16 @@ Context Events are elements the environment, like doors or windows or light swit
 
 Jumping can itself be seen as a form of Environmental interaction, as it requires some cue from the environment (such as a ledge or a gap in the floor) to make it anything more than a goofy way to hop around.
 
-#### _Using Items in Free Roam Mode_
-Most of the time your items will stay firmly in your pocket, accessed only during Inspection Mode or when you pause to look through your Inventory. Items that do have a Free Roam function (guns, flashlights, lanterns) can be kept in-hand, to be accessed and pointed by the mouse.
+#### _Using Inventory in Free Roam Mode_
+Most of the time your inventory items will stay firmly in your pocket, accessed only during Inspection Mode or when you pause to look through your Inventory. One item that does have a Free Roam function (guns, flashlights, lanterns) can be kept in-hand, to be accessed and pointed by the mouse.
 
-
+Items not in-hand can be brought to hand by equipping them or double-clicking them from the Inventory menu. This leads to the intentional conclusion that any item not kept in your hand must be searched for from the Inventory Menu before it can be used in Free Roam mode.
 
 ## _Looking Around in Inspection Mode_
-Doesn't really matter, but A could be a good option for this. Ideally, pressing A would start Grab View, where nabbale items appear with a halo around them and your character puts their hands in their pockets and seems to be looking around or something. We could lock the character in place, but I'd rather not. I have no problem with making them unable to climb while grabbing though, so we can sacrifice Up and Down while in grab mode. So press A to activate Grab More then W and S to cycle through options, starting with the item nearest to you.
+Inspection Mode is a special "stop and think" mode where the Investigator pays extra attention to their surroundings and uses the mouse to explore in traditional Adventure Game fashion... though without the need to select from 5 different senses when interacting with the environment.
 
-Rifling through containers just requires moving a bit closer while in grab mode, then it will show a floating icon of a drawer or something over the object with the item there. This keeps us from having to have everyone click on everything. Sure, they can just walk along searching everything, but I'd rather they stay in grab mode and scan objects than go around clicking everything, especially if we have too many odd objects for people to care about or be able to tell which is valuable before they know what it is. Better yet with a limited inventory.
+From here they can engage other characters in Dialogue, quickly access their Inventory, reference their Journal, and complete complex puzzles. Investigators are able to move while in Inspection mode, but their mobility is much more limited than in Free Roam mode.
+
+Dropping into Inspection mode highlights interesting objects and characters near the mouse cursor, which makes it easy to explore a room quickly by walking through it and using the mouse to lead your Investigator's eyes around. You can "look at" targets this way, even if all you intend to do is observe them or listen in on a conversation.
+
+Clicking on an object opens a Wheel Menu that displays any special items, commands, or dialog options the target has available. Exploring through desks and drawers is to be kept to a minimum, but searching for clues is part of the fun, so poking around will be an inevitability. Sometimes this can seem a bit dull, but there are always multiple clues that lead to any important secret, only one of which is necessary to get the player on the right track.
