@@ -18,8 +18,10 @@ Context Events are elements the environment, like doors or windows or light swit
 
 Jumping can itself be seen as a form of Environmental interaction, as it requires some cue from the environment (such as a ledge or a gap in the floor) to make it anything more than a goofy way to hop around.
 
-### _Item Use_
-This is a big topic, so see the [[Items and Inventory]] section for more. Using items should be an easy button to reach. I'd say the |\ key above Enter, or the + key near Enter on the numpad. That way people can run and walk easily, pull out their gun quickly, crouch and fire a few rounds without messing up their hands, and then mash Enter to barge through a door on an escape. Managing all that at once is not so bad and would be more interesting than a single context menu for all items which would end up causing people no end of distress. People should be able to open doors with guns out.
+#### _Using Items in Free Roam Mode_
+Most of the time your items will stay firmly in your pocket, accessed only during Inspection Mode or when you pause to look through your Inventory. Items that do have a Free Roam function (guns, flashlights, lanterns) can be kept in-hand, to be accessed and pointed by the mouse.
+
+
 
 ## _Looking Around in Inspection Mode_
 Doesn't really matter, but A could be a good option for this. Ideally, pressing A would start Grab View, where nabbale items appear with a halo around them and your character puts their hands in their pockets and seems to be looking around or something. We could lock the character in place, but I'd rather not. I have no problem with making them unable to climb while grabbing though, so we can sacrifice Up and Down while in grab mode. So press A to activate Grab More then W and S to cycle through options, starting with the item nearest to you.
