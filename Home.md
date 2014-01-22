@@ -1,6 +1,3 @@
-Welcome to the Noir game wiki!
-
-# **What is Noir?**
 The game Noir is a 2D Platforming Adventure Game, which is to say it is an adventure game like other adventure games, but it requires you to move around the world in a _dynamic_ fashion and will task you to do things like hide in the shadows, engage in brief gunfights, and explore exciting and dangerous environments.
 
 The main aesthetic of the game is a Film Noir darkness mixed with elements of psychological horror and occultism.
