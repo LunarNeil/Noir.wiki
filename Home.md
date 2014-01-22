@@ -1,6 +1,6 @@
 The game Noir is a 2D Platforming Adventure Game, which is to say it is an adventure game like other adventure games, but it requires you to move around the world in a _dynamic_ fashion and will task you to do things like hide in the shadows, engage in brief gunfights, and explore exciting and dangerous environments.
 
-The main aesthetic of the game is a Film Noir darkness mixed with elements of psychological horror and occultism.
+The main aesthetic of the game is a _Film Noir_ darkness mixed with elements of psychological horror and occultism.
 
 The main play mode of Noir is exploration and investigation, traversing areas to search for clues, and putting those clues together in interesting ways to reveal the truths behind them.  Sherlock Holmes inspired mystery solving is not the primary focus of the game's plot, but the use of investigatory skills will be essential to advancing the story.
 
