@@ -10,5 +10,6 @@ To learn more, please read the rest of the Wiki.
 
 ### **[[The World of Noir]]**
 * [[Controls]]
+
 ### **[[How to Play Noir]]**
 * [[Controls]]
