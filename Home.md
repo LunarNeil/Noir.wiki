@@ -6,5 +6,7 @@ The main play mode of Noir is exploration and investigation, traversing areas to
 
 Paris in the early 1930's is the primary location of the game, though a substantial amount of the game will also take place in an other world or magical locations outside of Paris itself.
 
+To learn more, please read the rest of the Wiki.
+
 ### **[[How to Play Noir]]**
 * [[Controls]]
