@@ -8,5 +8,7 @@ Paris in the early 1930's is the primary location of the game, though a substant
 
 To learn more, please read the rest of the Wiki.
 
+### **[[The World of Noir]]**
+* [[Controls]]
 ### **[[How to Play Noir]]**
 * [[Controls]]
