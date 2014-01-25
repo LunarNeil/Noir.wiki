@@ -9,7 +9,17 @@ Paris in the early 1930's is the primary location of the game, though a substant
 To learn more, please read the rest of the Wiki.
 
 ### **[[The World of Noir]]**
-* [[Controls]]
+* [[History and Timeline]]
+* [[The Spread of Magic]]
+* [[Social Climate]]
+* [[Notable Characters and Personalities]]
+* [[Locations]]
+
+### **[[Story]]**
+* [[Themes to Explore]]
+* [[Important Images]]
+* [[Plot Advancement]]
 
 ### **[[How to Play Noir]]**
 * [[Controls]]
+* [[Goals]]
