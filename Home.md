@@ -24,7 +24,6 @@ To learn more, please read the rest of the Wiki.
 
 ### **[[How to Play Noir]]**
 * [[Platforming and Exploration]]
-* [[Combat]]
-* [[Stealth]]
+* [[Combat and Stealth]]
 * [[Investigation and Clue Research]]
 * [[Magic]]
