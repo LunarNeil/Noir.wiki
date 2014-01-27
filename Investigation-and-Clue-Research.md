@@ -1,4 +1,4 @@
-Once the player has amassed a number of **Clues** they can begin to investigate them, possibly narrowing the search for further clues or giving the player a clear indication on how to advance forwards in the story.  This is done from the [[Research Room]]in the [[Detective Apartment]].
+Once the player has amassed a number of **Clues** they can begin to investigate them, possibly narrowing the search for further clues or giving the player a clear indication on how to advance forwards in the story.  This is done from the [[Research Room]] in the [[Detective Apartment]].
 
 In the Research Room is a large board (or potentially a tabletop) where clues may be arranged and examined.  The layout is free-form, and the player may arrange their clues in whatever format they find most convenient.  The important game-side activity is to "relate" the important clue aspects to each other.
 
