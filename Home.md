@@ -21,7 +21,6 @@ To learn more, please read the rest of the Wiki.
 * [[Plot Advancement]]
 
 ### **[[How to Play Noir]]**
-* [[Basic Interaction and Character Controls]]
 * [[Investigation and Clue Research]]
 * [[Platforming and Exploration]]
 * [[Combat]]
