@@ -25,3 +25,4 @@ To learn more, please read the rest of the Wiki.
 * [[Combat]]
 * [[Stealth]]
 * [[Investigation and Clue Research]]
+* [[Magic]]
