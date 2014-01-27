@@ -21,8 +21,7 @@ To learn more, please read the rest of the Wiki.
 * [[Plot Advancement]]
 
 ### **[[How to Play Noir]]**
-* [[Investigation and Clue Research]]
 * [[Platforming and Exploration]]
 * [[Combat]]
 * [[Stealth]]
-* [[Clue Collection]]
+* [[Investigation and Clue Research]]
