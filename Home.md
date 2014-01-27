@@ -8,6 +8,8 @@ Paris in the early 1930's is the primary location of the game, though a substant
 
 To learn more, please read the rest of the Wiki.
 
+(orange soapstone)
+
 ### **[[The World of Noir]]**
 * [[History and Timeline]]
 * [[The Spread of Magic]]
