@@ -15,7 +15,7 @@ To learn more, please read the rest of the Wiki.
 * [[Notable Characters and Personalities]]
 * [[Locations]]
 
-### **[[Story]]**
+### **[[Game Story]]**
 * [[Themes to Explore]]
 * [[Important Images]]
 * [[Plot Advancement]]
