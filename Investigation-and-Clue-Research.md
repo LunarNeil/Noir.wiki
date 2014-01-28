@@ -4,7 +4,7 @@ The way you discover this hidden information is by using the **Investigation and
 
 ##_Investigation_
 
-Once the player has amassed a number of **Clues** they can begin to investigate them, possibly narrowing the search for further clues or giving the player a clear indication on how to advance forwards in the story.  This is done from the [[Research Room]] in the [[Detective Apartment]].
+Once the player has amassed a number of **Clues** they can begin to investigate them, possibly narrowing the search for further clues or giving the player a clear indication on how to advance forwards in the story.  This is done from the [[Research Room]] in the [[Detective Apartment|Locations: Detective Apartment]].
 
 > _"The simple way to explain Clue Research is that each Clue becomes a physical thing once you get it: a picture of a suspect, a page from your notebook, a strange medallion you recovered.  You can stick these on a big wall to create one of those maps that police use to track crimes and try to organize data, and the more clues you have the more it looks like the wall of a paranoid guy tracking the Illuminati from newspaper clippings.  By placing and connecting the clues to other clues you create a web of correlations (and of string, used to create physical links between one clue and another on your board) that reveals irrefutable evidence and eventually the big secret that had been hiding below the visible surface."_
 
