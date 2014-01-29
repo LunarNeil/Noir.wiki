@@ -18,7 +18,7 @@ To learn more, please read the rest of the Wiki.
 (orange soapstone)
 
 ### **[[The World of Noir]]**
-* [[The Ten Commandments of Noir Fiction]]
+* [[On Writing of Detective Fiction]]
 * [[History and Timeline]]
 * [[The Spread of Magic]]
 * [[Social Climate]]
