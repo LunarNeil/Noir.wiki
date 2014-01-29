@@ -2,10 +2,10 @@ The game is not entirely about detectives and crimes, but before the player can 
 
 The way you discover this hidden information is by using the **Investigation and Clue Research** mechanics.
 
-###What are Clues?
-The player is able to collect **Clues** while out in the world.
+##_Investigation_
+When a player wants to go investigate an area, they do not have to use a complex mechanic or enter a special "investigation mode" to search the area.  Interacting with the environment is all that is required, though investigating a fresh crime scene swarming with police will require more formal etiquette than a covert break-in would.
 
-Clues are little hints about the things out there that you can discover.  They are also known as **Evidence**, though avoiding that term will help distinguish really good evidence from the less useful circumstantial evidence (a scrap of clothing, a witness statement, a boot imprint) that most Clues are.
+The main reason players want to investigate an area, interrogate an individual, or just snoop around is to collect **Clues** about a mystery you're running down. Clues are little hints about the things out there that you can discover, but not the things themselves.  Clues are also known to real police as **Evidence**, though avoiding that term will help distinguish really good proof from circumstantial evidence (a scrap of clothing, a witness statement, a boot imprint) that most Clues are.
 
 One lone clue does not say much, but as one clue leads to more clues you eventually collect a vast web of these hints that can point you towards the bigger and more important hidden truths.  Clues help solve a mystery, but they are not "pieces of a puzzle" necessary to prove anything.  You can know the answer, but not be able to prove it.
 
@@ -18,11 +18,6 @@ Clues can be physical objects or they can be recorded media like photographs or 
 * _Little Obvious Clues:_  Some clues are hard to notice at first, but really stand out in the right circumstances.  Johnny Toothpick down at the docks says a shipment came in late last night, but he heard nothing else, which sounds pretty normal and maybe not a clue at all.  But when you realize the _USS Frankenstein_, the ship he was unloading, was the same one that Count Dracula had hired to ship his belongings, it becomes an obvious link in a larger picture.  These kinds of clues require the player to talk to other characters, take pictures, and pay attention extra hard.  They are the little breadcrumbs that lead to the solution to a puzzle.
 
 * _Little Obscure Clues:_  Some clues are hard to notice and even harder to understand, and can remain like little mysteries.  You may know it sounds out of the ordinary, but unless you really begin to see a bigger picture you'll never know how they connect.  These are in some ways the most fun kinds of clues there are, because they fill in your big [[Clue Board]] with all kinds of crazy little references.  They are also the kinds of clues that help fill in the cracks of a bigger and more elaborate picture.  If a player manages to vacuum up all these clues and arrange them on the board they'll look like a madman but unravel a whole tapestry of mystery.
-
-##_Investigation_
-The investigation mechanics do not rely on Sherlock Holmes "tiny innocuous clue" concepts, major clues will be discovered through the normal process of investigation, without the need to click on everything.  Players will not be participating in policework the way many fictional detectives always seem to, but applying the same conventions as real police do (not fictional super sleuths) gives them a sensation of realism and an opportunity to gather all the evidence they need with as little frustration as possible.
-
-Clues (called evidence by real police but not in Noir terms)
 
 ##_Clue Research_
 Once the player has amassed a number of clues they can begin to investigate them, possibly narrowing the search for further clues or giving the player a clear indication on how to advance forwards in the story.  This is done from the [[Research Room|Locations: Detective Apartment Research Room]] in the [[Detective Apartment|Locations: Detective Apartment]].
