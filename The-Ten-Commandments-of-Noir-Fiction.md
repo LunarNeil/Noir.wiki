@@ -23,3 +23,5 @@ _For the Detective Novel_
 1. It must punish the criminal in one way or another, not necessarily by operation of the law... If the detective fails to resolve the consequences of the crime, the story is an unresolved chord and leaves irritation behind it.
 
 1. It must be honest with the reader.
+
+---
