@@ -1,3 +1,8 @@
+> "The private detective of fiction is a fantastic creation who acts and speaks like a real man. He can be completely realistic in every sense but one, that one sense being that in life as we know it such a man would not be a private detective."  -- _Raymond Chandler_
+
+
+---
+
 The game Noir is a 2D Platforming Adventure Game, which is to say it is an adventure game like other adventure games, but it requires you to move around the world in a _dynamic_ fashion and will task you to do things like hide in the shadows, engage in brief gunfights, and explore exciting and dangerous environments.
 
 The main aesthetic of the game is a _Film Noir_ darkness mixed with elements of psychological horror and occultism, mixed with a non-cynical outlook for the primary characters.  The struggle against terrible things does not preclude the possibility of success or redemption.
