@@ -30,7 +30,19 @@ This process of researching clues and drawing connections between them is done f
 
 > _"The simple way to explain the process of drawing connections is to say that it will look like one of those big crazy walls with pinned-up clippings and red string that you see in movies about people who've lost their minds.  Each of your clues is a physical thing once you get it: a picture of a suspect, a page from your notebook, a strange medallion you recovered.  You can stick these on the big wall to try to organize the data, and the more clues you have the more it looks like you are a paranoid investigating a conspiracy, which you are.  By placing clues on the board and connecting the clues to other clues you create a web of correlations (and of string, naturally) that reveals the hidden truths hiding just below the surface."_
 
-In the Research Room is a large board (or potentially a tabletop) where clues may be arranged and examined.  The layout is free-form, and the player may arrange their clues in whatever format they find most convenient.  The important game-side activity is to "relate" the important clue aspects to each other.
+Some clues are obscure and hard to understand, so you need to "identify" them before you can draw sensible connections to other clues.  In the Research Room are several "Tools" for researching clues, though the tools are really just mundane resources: Books, Maps, Chalkboard and Corkboard.  Each of these have a specific purpose for turning an unquantified clue into a narrowed-down piece of evidence:
+
+* **Books** allow players to cross-reference data with an authoritative source.  The books can also be read for fun, like in an Elder Scrolls game, but the main service they provide is supplementary data.  For example, if you find a strange plant at a crime scene and need to identify it, a book on Plants of France could identify what it is and possibly reveal some special relevance.
+
+* **Maps** allow players to reference the location of events, where clues were found, or just to figure out locations for their own sake.  This can establish a pattern to pinpoint the source of some activity and help narrow down the locations of further investigations.  
+
+* **Chalkboard** gives you a place to write down data, formulae, or enigmatic codes that need to be deciphered.  The chalkboard can be used in a freeform way or in an "auto-add" way, much like your notepad, and data from your notepad can be transferred to the chalkboard and "worked on" to examine further.  
+
+* **Corkboard**
+
+Books will be available for players to read for fun, or for cross-referencing the clues they find.  There will be maps, especially a map of Paris in the time of our game, which the player can use to examine the spatial relationships between events.  
+
+ is a large board (or potentially a tabletop) where clues may be arranged and examined.  The layout is free-form, and the player may arrange their clues in whatever format they find most convenient.  The important game-side activity is to "relate" the important clue aspects to each other.
 
 To "relate" one clue to another requires the player to use one of their [[Research Tools]] to compare clues to other clues and to relevant research materials.  The result is a piece of **Evidence** that explicitly lays out a tremendously important bit of information (a clear piece of a larger puzzle) or a **Mystery** that leaves an open question that itself can be Investigated to yield more clues.
 
