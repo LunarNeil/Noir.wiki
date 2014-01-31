@@ -38,7 +38,7 @@ Some clues are obscure and hard to understand, so you need to "identify" them be
 
 * **Chalkboard** gives you a place to write down data, formulae, or enigmatic codes that need to be deciphered.  The chalkboard can be used in a freeform way or in an "auto-add" way, much like your notepad, and data from your notepad can be transferred to the chalkboard and "worked on" to examine further.  
 
-* **Corkboard**
+* **Corkboard** is a place to pin clues and draw connections between them, pretty much the last (and most important) step in researching a clue.  Once you have figured out what your clue is, and what the important bits of it are, you can take the little note (or photo, or piece of physical evidence) and pin it to the board.  Where you pin it is (usually) unimportant because that's only for your benefit, what you do need to do is connect the pieces of evidence together with string.  This not only communicates to the game that you know how they connect, but it creates a visually striking set of connections between the evidence.  It also makes you look like a crazy person, which is half the point.
 
 Books will be available for players to read for fun, or for cross-referencing the clues they find.  There will be maps, especially a map of Paris in the time of our game, which the player can use to examine the spatial relationships between events.  
 
