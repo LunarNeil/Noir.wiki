@@ -20,7 +20,7 @@ We can tackle some hard issues without it seeming forced because it's just a rou
 
 The game is a game, and the game should be fun.  But the game should work you over and make you feel tired, beaten up, and just plain mad sometimes.  When you get to the end of something it should be because you worked it back.  We're not looking to lean on the players or make the game too hard, just to be "honest" about the thing they're playing through.
 
-If we're honest and give the things we show a genuine feel, with some genuine risks and some gutsy storytelling, we'll be hearing the critics singing choirs, no doubt about it.  You shovel them a game with a half-baked bit of interactive storytelling and some actual consequences and they act like you're the second coming.  If we sucker out and make it just another game trying to bank off of a moody atmosphere and a bit of trite dialogue, we'll get buried under Telltale and rightly so.  
+If we're honest and give the things we show a genuine feel, with some genuine risks and some gutsy storytelling, we'll be hearing the critics singing in choirs, no doubt about it.  You shovel them a game with a half-baked bit of interactive storytelling and some actual consequences and they act like you're the second coming.  If we sucker out and make it just another game trying to bank off of a moody atmosphere and a bit of trite dialogue, we'll get buried under Telltale and rightly so.  
 
 Anyway, that's my little introduction.
 
