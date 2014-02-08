@@ -28,7 +28,7 @@ Once this process is completed, everything will be clear and a completed puzzle 
 ##_Clue Research_
 Once the player has amassed a number of clues they can begin to research them, a process which will help determine what about the clue is valuable (if anything) and how it relates to other clues.  In fact, the main way that clues help your investigation is by helping to demonstrate connections between one thing and another.  If you find a scrap of cloth at a scene, and find the ripped shirt it came from later, you can draw a connection and begin to actually get somewhere.
 
-This process of researching clues and drawing connections between them is done from the [[Research Room|Locations: Detective Apartment Research Room]] in the [[Detective Apartment|Locations: Detective Apartment]].
+This process of researching clues and drawing connections between them is done from the [[Research Room]] in the [[Detective Apartment]].
 
 > **_Developer Note:_**
 
