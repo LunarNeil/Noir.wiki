@@ -46,7 +46,7 @@ Some clues are obscure and hard to understand, so you need to "identify" them be
 
 Books will be available for players to read for fun, or for cross-referencing the clues they find.  There will be maps, especially a map of Paris in the time of our game, which the player can use to examine the spatial relationships between events.  
 
- is a large board (or potentially a tabletop) where clues may be arranged and examined.  The layout is free-form, and the player may arrange their clues in whatever format they find most convenient.  The important game-side activity is to "relate" the important clue aspects to each other.
+The [[Clue Board]] is a large board (or potentially a tabletop) where clues may be arranged and examined.  The layout is free-form, and the player may arrange their clues in whatever format they find most convenient.  The important game-side activity is to "relate" the important clue aspects to each other.
 
 To "relate" one clue to another requires the player to use one of their [[Research Tools]] to compare clues to other clues and to relevant research materials.  The result is a piece of **Evidence** that explicitly lays out a tremendously important bit of information (a clear piece of a larger puzzle) or a **Mystery** that leaves an open question that itself can be Investigated to yield more clues.
 
