@@ -3,7 +3,7 @@ The game is not entirely about detectives and mysteries, but before the player c
 The way you discover this hidden information is by using the **Investigation and Clue Research** mechanics.
 
 ##_Investigation_
-The main reason players want to investigate an area, interrogate an individual, or just snoop around is to collect **Clues** about a mystery you're running down. Clues are little hints about the things out there that you can discover, but usually not the things themselves.  Big important things are rarely going to be conventional clues.  Clues can be thought of as molecular building blocks of a larger and more complex plot element, not as an item or something which itself is already a major plot element.
+The main reason players want to investigate an area, interrogate an individual, or just snoop around is to collect [[Clues]] about a mystery you're running down. Clues are little hints about the things out there that you can discover, but usually not the things themselves.  Big important things are rarely going to be conventional clues.  Clues can be thought of as molecular building blocks of a larger and more complex plot element, something which the clue article itself will go into more depth about.
 
 > **_Developer Note:_**
 
