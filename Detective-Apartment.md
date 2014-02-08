@@ -5,9 +5,9 @@ The Detective Apartment contains both the apartment and the office of [[Virgil W
 
 The notable areas in the Apartment are as follows:
 
-[[Detective Office]]
-[[Research Room]]
-[[Detective Bunk]]
+* [[Detective Office]]
+* [[Research Room]]
+* [[Detective Bunk]]
 
 It is important to note that Virgil lives out of his office, and has partitioned the front office off from the studio apartment size [[Detective Bunk]] and the [[Research Room]], which is actually more like a living room space all considered.  However, because it is important to differentiate between the Office and the rest of the rooms, the whole location is referred to as the "Apartment" so there is no ambiguity.
 
