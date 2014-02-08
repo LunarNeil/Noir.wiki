@@ -23,7 +23,7 @@ This leads us to a very obvious set of investigatory tools and methods:
 
 * **Research** - These three methods cover nearly all of clue generation, but not entirely all of them.  Clue Research can generate new clues as well as connect the clues you already have.  This process can be seen as a form of "refinement," where confusing clues are broken down into simpler components or unclear points of data are merged together to create a coherent picture.
 
-Once this process is completed, everything will be clear and a completed puzzle will reveal nearly everything you need to know.  All that's left is to go to the last place and do the final puzzle, confront the wrongdoer, or find the hidden thing you've been looking for.
+Once this process is completed, everything will be clear and a completed puzzle will reveal nearly everything you need to know.  All that's left is to go to the last place and do the final puzzle, confront the wrongdoer, or find the hidden thing you've been looking for.  Mysteries are often central to the stories in Noir, but not always the last thing you do to complete a chapter.
 
 ##_Clue Research_
 Once the player has amassed a number of clues they can begin to research them, a process which will help determine what about the clue is valuable (if anything) and how it relates to other clues.  In fact, the main way that clues help your investigation is by helping to demonstrate connections between one thing and another.  If you find a scrap of cloth at a scene, and find the ripped shirt it came from later, you can draw a connection and begin to actually get somewhere.
