@@ -44,10 +44,6 @@ Some clues are obscure and hard to understand, so you need to "identify" them be
 
 * **Corkboard** is a place to pin clues and draw connections between them, pretty much the last (and most important) step in researching a clue.  Once you have figured out what your clue is, and what the important bits of it are, you can take the little note (or photo, or piece of physical evidence) and pin it to the board.  Where you pin it is (usually) unimportant because that's only for your benefit, what you do need to do is connect the pieces of evidence together with string.  This not only communicates to the game that you know how they connect, but it creates a visually striking set of connections between the evidence.  It also makes you look like a crazy person, which is half the point.
 
-Books will be available for players to read for fun, or for cross-referencing the clues they find.  There will be maps, especially a map of Paris in the time of our game, which the player can use to examine the spatial relationships between events.  
-
-The [[Clue Board]] is a large board (or potentially a tabletop) where clues may be arranged and examined.  The layout is free-form, and the player may arrange their clues in whatever format they find most convenient.  The important game-side activity is to "relate" the important clue aspects to each other.
-
 To "relate" one clue to another requires the player to use one of their [[Research Tools]] to compare clues to other clues and to relevant research materials.  The result is a piece of **Evidence** that explicitly lays out a tremendously important bit of information (a clear piece of a larger puzzle) or a **Mystery** that leaves an open question that itself can be Investigated to yield more clues.
 
 Once all the important evidence is collected and all the "pieces of the puzzle" fit together, the player will be given a completed picture of what they were investigating.  This is always done with multiple characters present, to allow for a Holmes and Watson dialogue that allows the evidence and revelation to be fully explained.
