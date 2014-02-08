@@ -47,7 +47,3 @@ Books will be available for players to read for fun, or for cross-referencing th
 To "relate" one clue to another requires the player to use one of their [[Research Tools]] to compare clues to other clues and to relevant research materials.  The result is a piece of **Evidence** that explicitly lays out a tremendously important bit of information (a clear piece of a larger puzzle) or a **Mystery** that leaves an open question that itself can be Investigated to yield more clues.
 
 Once all the important evidence is collected and all the "pieces of the puzzle" fit together, the player will be given a completed picture of what they were investigating.  This is always done with multiple characters present, to allow for a Holmes and Watson dialogue that allows the evidence and revelation to be fully explained.
-
-Papers please big board
-
-Pins, map, clues, photos, string
