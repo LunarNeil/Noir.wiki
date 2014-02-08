@@ -4,7 +4,7 @@ Because the nature of _**Noir**_ is a Film Noir hard-boiled detective setting (w
 
 One could hardly imagine little Ms. Marple going up against the kind of thugs one sees in a Film Noir piece.
 
-## _Clues in Noir_
+## _Clues in Hard-Boiled Narratives_
 In the game of _**Noir**_ we choose to follow the hard-boiled tradition, and instead of clues being the answers to a question they are roadmaps to more clues, dramatic confrontations, or both.  Players will accumulate a large amount of minor clues, rather than the small amount of crucial clues in classic detective fiction, and being able to identify the discrepancies between these pieces of data will comprise a large part of the Clue Research the player does between investigative sections.
 
 Once the player has successfully tracked down enough clues to begin "connecting the dots" they will be able to start narrowing their search, asking tougher questions, and getting into trouble.  Things always get rougher and more dangerous the closer a hard-boiled detective gets to the truth, and rather than clever reasoning, it is often the willingness to endure dangerous situations that gets the hard-boiled detective the truth they were seeking.
@@ -21,7 +21,7 @@ This cycle repeats in a great number of detective works, with great variation bu
 
 > _"Players like anticipation-reward formulas like this too, so we can be sure it will yield a satisfying experience for our target audience.  Having one good confrontation where a major foe is defeated or a mystery is revealed is nice, but having several (usually broken up into levels, chapters or regions depending on the game and genre) helps reinforce the anticipation of excitement, which in turn yields a higher emotional return.  It will also make it easier for us to tell (and structure) our story and maintain forward energy despite having many relatively quiet sections of the game."_
 
-
+Collecting all the clues from a location is not essential for advancing the plot.  Part of what the player has to do, by design, is make deductions and find the connections between clues in order to begin drawing conclusions about where to go next.  That is done using the clue researching tools of the [[Research Room]], giving that confusing and frustrating "Clue Research" step an active feeling absent from most mystery or point-and-click adventure games.
 
 > **_Developer Note:_**
 
