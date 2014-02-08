@@ -1,3 +1,6 @@
+* _This is a [[Locations]] article_
+* _This location is part of the [[Detective Apartment]]_
+
 The Research Room is the room in the [[Detective Apartment]] where all of the [[Research Tools]] and [[Clues]] are.  This is the room you return to in order to activate the clue research mechanics.  It starts off with several mundane research materials, and these will expand as time goes on.  The player will spend a great deal of time here, so organizing this space conveniently is key.
 
 By default, the [[Research Tools]] contained here are as follows:
