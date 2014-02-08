@@ -23,6 +23,8 @@ This cycle repeats in a great number of detective works, with great variation bu
 
 Collecting all the clues from a location is not essential for advancing the plot.  Part of what the player has to do, by design, is make deductions and find the connections between clues in order to begin drawing conclusions about where to go next.  That is done using the clue researching tools of the [[Research Room]], giving that confusing and frustrating "Clue Research" step an active feeling absent from most mystery or point-and-click adventure games.
 
+## _Clues in the Research Phase_
+
 > **_Developer Note:_**
 
 > _"Having a hard time understanding how we're using clues in Noir, or why it would be fun to play it this way?  One of the best games that illustrates this concept is 'dystopian document thriller' of Papers, Please.  The fun puzzle is not how the clue relates to the big mystery directly, but how the clue relates to other clues.  The penalty for mistaking a clue is not getting stuck, like in most games, but going to the wrong places and getting in the wrong kind of trouble."_
