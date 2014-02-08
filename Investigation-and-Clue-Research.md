@@ -21,7 +21,7 @@ This leads us to a very obvious set of investigatory tools and methods:
 
 **Interrogation** - Talking to witnesses, police officers, and the other main cast members are all good ways of getting information.  Players know this, and will have no trouble understanding the mechanics of dialog investigation.  Most of the time this will just be a conversation, but if the player is shaking someone down for information it will still follow the same kind of format.  The information you get from this will be recorded down in your notebook, and those notebook pages can be ripped out and used as a physical object on the [[Clue Board]].
 
-These three methods cover nearly all of clue generation, but not entirely all of them.  Clue Research can generate new clues as well as connect the clues you already have.  This process can be seen as a form of "refinement," where confusing clues are broken down into simpler components or unclear points of data are merged together to create a coherent picture.
+**Research** - These three methods cover nearly all of clue generation, but not entirely all of them.  Clue Research can generate new clues as well as connect the clues you already have.  This process can be seen as a form of "refinement," where confusing clues are broken down into simpler components or unclear points of data are merged together to create a coherent picture.
 
 Once this process is completed, everything will be clear and a completed puzzle will reveal nearly everything you need to know.  All that's left is to go to the last place and do the final puzzle, confront the wrongdoer, or find the hidden thing you've been looking for.
 
