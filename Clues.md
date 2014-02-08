@@ -5,3 +5,24 @@ Because the nature of _**Noir**_ is a Film Noir hard-boiled detective setting (w
 One could hardly imagine little Ms. Marple going up against the kind of thugs one sees in a Film Noir piece.
 
 ## _Clues in Noir_
+In the game of _**Noir**_ we choose to follow the hard-boiled tradition, and instead of clues being the answers to a question they are roadmaps to more clues, dramatic confrontations, or both.  Players will accumulate a large amount of minor clues, rather than the small amount of crucial clues in classic detective fiction, and being able to identify the discrepancies between these pieces of data will comprise a large part of the Clue Research the player does between investigative sections.
+
+Once the player has successfully tracked down enough clues to begin "connecting the dots" they will be able to start narrowing their search, asking tougher questions, and getting into trouble.  Things always get rougher and more dangerous the closer a hard-boiled detective gets to the truth, and rather than clever reasoning, it is often the willingness to endure dangerous situations that gets the hard-boiled detective the truth they were seeking.
+
+The game progression of this is pretty straight-forwards, and it leads to a rather satisfying flow:
+
+* **Investigation** - Player goes somewhere, discovers clues, then heads back to research them.
+* **Clue Research** - Player refines their clues and learns about a specific source of important information.
+* **Confrontation** - Player gets push-back for getting closer to the mystery, but learns something important.
+
+This cycle repeats in a great number of detective works, with great variation but usually the same kind of progression.  Rarely is it done only once.  Many times the detective needs to have a few confrontations before everything is revealed.  Clues tie these sections together, creating both a logical linear structure (following one clue to the next) and an unpredictable over-arching story that may take a bit of thinking to put together.  This is a natural literary formula for the hard-boiled detective, and it also is a natural game formula for player progression.
+
+> **_Developer Note:_**
+
+> _"Players like anticipation-reward formulas like this too, so we can be sure it will yield a satisfying experience for our target audience.  Having one good confrontation where a major foe is defeated or a mystery is revealed is nice, but having several (usually broken up into levels, chapters or regions depending on the game and genre) helps reinforce the anticipation of excitement, which in turn yields a higher emotional return.  It will also make it easier for us to tell (and structure) our story and maintain forward energy despite having many relatively quiet sections of the game."_
+
+
+
+> **_Developer Note:_**
+
+> _"Having a hard time understanding how we're using clues in Noir, or why it would be fun to play it this way?  One of the best games that illustrates this concept is 'dystopian document thriller' of Papers, Please.  The fun puzzle is not how the clue relates to the big mystery directly, but how the clue relates to other clues.  The penalty for mistaking a clue is not getting stuck, like in most games, but going to the wrong places and getting in the wrong kind of trouble."_
