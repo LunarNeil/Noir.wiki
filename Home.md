@@ -24,13 +24,13 @@ To learn more, please read the rest of the Wiki.
 * [[Notable Characters and Personalities]]
 * [[Locations]]
 
-### **[[Game Story]]**
-* [[Themes to Explore]]
-* [[Important Images]]
-* [[Plot Advancement]]
-
 ### **[[How to Play Noir]]**
 * [[Platforming and Exploration]]
 * [[Combat and Stealth]]
 * [[Investigation and Clue Research]]
 * [[Magic]]
+
+### **[[Game Story]]**
+* [[Themes to Explore]]
+* [[Important Images]]
+* [[Plot Advancement]]
