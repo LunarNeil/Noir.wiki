@@ -18,16 +18,18 @@ To learn more, please read the rest of the Wiki.
 
 ### **[[The World of Noir]]**
 * [[On Writing of Detective Fiction]]
-* [[History and Timeline]]
-* [[The Spread of Magic]]
-* [[Social Climate]]
-* [[Notable Characters and Personalities]]
-* [[Locations]]
+* [[Histories: Paris and the Fall of the Republic]]
+* [[Histories: Otherworld and the Rise of Magic]]
+* [[Important People and Places in the Paris of Noir]]
+* [[Understanding Magic and the Otherworld]]
+* [[The Protagonist Characters Explained]]
+* [[Important Themes and Narratives in Noir]]
 
 ### **[[How to Play Noir]]**
 * [[Platforming and Exploration]]
 * [[Combat and Stealth]]
 * [[Investigation and Clue Research]]
+* [[Locations]]
 * [[Magic]]
 
 ### **[[Game Story]]**
