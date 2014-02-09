@@ -26,9 +26,10 @@ To learn more, please read the rest of the Wiki.
 * [[Important Themes and Narratives in Noir]]
 
 ### **[[How to Play Noir]]**
+* [[Basics: Moving Around and Interacting]]
 * [[Platforming and Exploration]]
+* [[Moving Between Locations]]
+* [[Investigation and Clue Research]]
 * [[Conducting Combat]]
 * [[Using Stealth Movement]]
-* [[Investigation and Clue Research]]
-* [[Moving Between Locations]]
 * [[Performing Magic]]
