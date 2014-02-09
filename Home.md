@@ -34,6 +34,5 @@ To learn more, please read the rest of the Wiki.
 * [[Performing Magic]]
 
 ### **[[Game Story]]**
-* [[Themes to Explore]]
-* [[Important Images]]
-* [[Plot Advancement]]
+* [[Important Themes and Images]]
+* [[Game Plot Breakdown]]
