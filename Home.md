@@ -30,7 +30,7 @@ To learn more, please read the rest of the Wiki.
 * [[Combat and Stealth]]
 * [[Investigation and Clue Research]]
 * [[Locations]]
-* [[Magic]]
+* [[Performing Magic]]
 
 ### **[[Game Story]]**
 * [[Themes to Explore]]
