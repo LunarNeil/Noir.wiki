@@ -32,7 +32,3 @@ To learn more, please read the rest of the Wiki.
 * [[Investigation and Clue Research]]
 * [[Moving Between Locations]]
 * [[Performing Magic]]
-
-### **[[Game Story]]**
-* [[Important Themes and Images]]
-* [[Game Plot Breakdown]]
