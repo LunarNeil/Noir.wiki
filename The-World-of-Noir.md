@@ -14,4 +14,3 @@ Below you will find links to the different sections of this chapter.  Each deals
 * [[Understanding Magic and the Otherworld]]
 * [[The Protagonist Characters Explained]]
 * [[Important Themes and Narratives in Noir]]
-* [[Locations]]
