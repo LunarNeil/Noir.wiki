@@ -29,7 +29,7 @@ To learn more, please read the rest of the Wiki.
 * [[Platforming and Exploration]]
 * [[Combat and Stealth]]
 * [[Investigation and Clue Research]]
-* [[Locations]]
+* [[Moving Between Locations]]
 * [[Performing Magic]]
 
 ### **[[Game Story]]**
