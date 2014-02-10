@@ -1,3 +1,7 @@
+> _"Hell hath no limits, nor is circumscribed."_
+>
+> **_Christopher Marlowe_**
+
 The world of _**Noir**_ has many influences on it to make the game world more exciting to play through, and the biggest deviation from a normal Film Noir universe is the inclusion of magic and a disturbing Otherworld that sits nearly disconnected from our own.  We will not dive into the timeline of the Otherworld here or detail the game commands that control magic, as those are separate articles.  The purpose of this article is to help you understand the concepts behind the design of the Otherworld, both for your own benefit and so it will be easier to get the most out of its inclusion in our game.
 
 ## _The Otherworld_
@@ -7,7 +11,9 @@ We can understand the Otherworld in a metaphorical sense as the 'other world' of
 
 This said, we should not just view it as a metaphorical realm, but also consider it as an actual place within the world of _**Noir**_.  Even if the explination for any question about how it works could be answered with "it's magic and I don't need to explain anything," we will have a more coherent and engaging narrative if we stretch the suspension of disbelief more gingerly.
 
-### _The Mutable Nature of the Otherworld_
+### _The Islands of Stability_
+Here we will discuss the physical structure of the Otherworld, with special attention given to how certain areas of chaotic aether become stable enough to support real human interaction.  These areas, known as islands of stability, give the Otherworld a structure that normally would not exist or allow for exploration.
+
 The realm of the Otherworld is as chaotic as a dream.  The only permanent features in the Otherworld are those held in place by the effect of repeated human observation and perception, and without these few anchors of human reality the entirity of the Otherworld would be a frothing chaotic sea of aether.  These few islands of stability are named "Ports" for the way these areas shelter travelers and allow for the conduct of trade.  Nearly all ports grew up around stable gateways between the Waking World and the Otherworld, natural places for humans to congregate, though some others exist as well.
 
 The places where humanity spends the most time develop a "memory" of itself, influenced by the thoughts, expectations, perceptions and memories of the human travelers.  The more agreement these memories share the greater stability arises.  This has a snowball effect when put to practice: areas of stability display a higher degree of agreement between observers on what was observed, which leads to a more coherent local memory of the area, which leads to greater stability, and so on.  Thus an island of stability grows from a small seed of maintained observation over a long period time.
