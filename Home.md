@@ -22,7 +22,7 @@ To learn more, please read the rest of the Wiki.
 * [[Histories: Otherworld and the Rise of Magic]]
 * [[Important People and Places in the Paris of Noir]]
 * [[Understanding Magic and the Otherworld]]
-* [[The Protagonist Characters Explained]]
+* [[The Protagonist Characters]]
 * [[Important Themes and Narratives in Noir]]
 
 ### **[[How to Play Noir]]**
