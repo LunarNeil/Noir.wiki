@@ -17,10 +17,23 @@ We can understand the Otherworld in a metaphorical sense as the "personal hell" 
 
 This said, we should not just view it as a metaphorical realm, but also consider it as an actual place within the world of _**Noir**_.  Even if the explanation for any question about how it works could be answered with "it's magic and I don't need to explain anything," we will have a more coherent and engaging narrative if we stretch the suspension of disbelief more gingerly.
 
+### _The Structure of the Otherworld_
+Given the shifting nature of space and reality in the Otherworld it would be tempting to think of it as an endless expanse governed only by the rules of imagination, but that is sloppy and incorrect.  Instead, the structure of the Otherworld exists as a series of higher orders of organization:
+
+**The Void** is the most fundamental stuff in the Otherworld, a featureless and chaotic nothing that exists beyond the 'stable' realms.  It has no shape or size, as it is the lack of shape or size which makes the void what it is.  Void boils into wisps of luminous aether where it gets too close to physical space.
+
+**The Haze** is a swollen atmosphere of luminous aether fog that churns where the regions of physical reality and formless void brush up, vast region like our atmosphere where the division between "something" and "not something" gets more and more difficult to define.
+
+**The Aetheric Sea** is the basis for the physical realm, a huge fluid mass of aether sucked from the void by interaction with matter and memory.  The sea is now almost self-sustaining, fed by the condensed mists of the Haze which drift down like fog or form droplets and fall like rain.
+
+**The Wilds** are the first firm terrain to arise from the Aetheric Sea, often a kind of soggy bog or loose forest that barely have any spatial relationships to the rest of the Otherworld.  Explorations into the Wilds can be dangerous, as the topography shifts and warps with the slightest ripples of perception.  This is the border between the stable regions of the Otherworld and the chaotic Aetheric Sea.
+
+**The Ports** are regions where vast amount of human observation and shared perception keep the topography and population fixed in stability and safety.  These are generally inhabited, or otherwise regularly traveled, and nearly every Port includes an easily traversed gateway to the Waking World.  These gateways are the reason why these specific areas receive so much attention, and a frequently opened gateway allows some Waking World reality to bleed over.
+
 ### _The Birth of the Aetheric Sea_
 The Aetheric Sea is now a shuddering mass of slush that forms the basis for the physical regions of Otherworld space, but the natural state of the Otherworld is a chaotic void as mutable as a dream.  This void still exists beyond the 'stable' areas of the Otherworld, and understanding how this void gave birth to a vast realm of its own is important to understanding how the same process continues in the Otherworld.
 
-When human minds wandered (as they sometimes do) to this strange space they brought dreams with them, perturbing the featureless void just slightly.  But even these slight peturbations are enough to create changes, and where human minds touch the void they leave a memory and structure in the otherwise perfect chaos, around which the void crystallizes and begins to take a physical shape.  These changes last only for a moment, but they leave behind an aether haze for some time.  In time, this haze too dissipates.  But if the haze grows dense, where a dreamer visits often or a memory finds root, droplets may form from mist.  
+When human minds wandered (as they sometimes do) to this strange space they brought dreams with them, perturbing the featureless void just slightly.  But even these slight peturbations are enough to create changes, and where human minds touch the void they leave a memory and structure in the otherwise perfect chaos, around which the void crystallizes and begins to take a physical shape.  These changes last only for a moment, but they leave behind an aether haze for some time.  In time, this haze too dissipates.  But if the haze grows dense, where a dreamer visits often or a memory finds root, droplets condense from mist.  
 
 This is how the Aetheric Sea was born, droplet by droplet.
 
