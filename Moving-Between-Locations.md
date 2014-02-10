@@ -28,9 +28,9 @@ There may not be many opportunities to travel by mass transportation, but the ex
 It goes without saying that a fight on a train is always exciting, as is a fight on top of a train at night, in the rain, with long trenchcoats whipping in the wind and lighting flashing behind... when the train is not rocketing through a pitch-black tunnel that is.
 
 ### _Magic-Assisted Travel between Locations_
-The last option for travel is the use of magic to travel between locations.  Magic will not work in nearly any form while in the Waking World, which obviously includes the Paris streets.  However, there may be some opportunity to make use of magic in Paris, and it will be a much more common occurrence in the Otherworld.
+The last option for travel is the use of spellcraft to travel between locations.  [[Ritual Magic]] will not work in nearly any form while in the Waking World, which obviously includes the Paris streets.  However, there may be some opportunity to make use of magic in Paris, and it will be a much more common occurrence in the Otherworld.
 
-Magic can always be divided up between [[White Magic]] and [[Black Magic]], with the former being simpler and less convenient.
+Ritual Magic can always be divided up between [[White Magic]] and [[Black Magic]], with the former being simpler and less convenient.
 
 [[White Magic]] Transit comes in two flavors. First is [[Projection]], where the player astrally projects themselves to a location to interact with it in an extremely limited fashion.  This is a form of transit, but only in the simplest sense.  Second is [[Guidance]], where the player is able to see and choose paths that are normally unavailable.  It will also be a faster path, and if you do not know your route well it will also be more reliable than navigating yourself.  This can also be essential to navigating to areas not normally on the map.
 
