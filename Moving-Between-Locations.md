@@ -14,7 +14,7 @@ There are some huge benefits of a well-done foot travel system, especially for d
 Some of the notable foot paths include abandoned sections of the Petite Ceinture rail line and the catacombs of Paris, which are actually connected.
 
 ### _Driving and Taxi Travel between Locations_
-Driving is the fastest way of getting from one place to another, and if you do not own a car you can rely upon the huge numbers of easily available taxis.  There were even more taxis in the early 1930's than there are in modern Paris, though this number will dwindle slowly as the economy stumbles towards 1937, when a huge hike in gas prices will finally decimate the taxi drivers of Paris.  The Otherworld locations will have no taxi service to speak of.
+Driving is the fastest way of getting from one place to another, and if you do not own a car you can rely upon the huge numbers of easily available taxis.  There were even more taxis in the early 1930's than there are in modern Paris, though this number will dwindle slowly as the economy stumbles towards 1937, when a huge hike in gas prices will finally decimate the taxi drivers of Paris.  The Otherworld locations will have no taxi service to speak of, though we may choose to include a crude carriage service between some locations.
 
 We can provide players with readily available taxis in several locations, such as cafes and brothels, which will make finding a taxi simple.  Choosing a destination in a taxi is as simple as picking a location on your map, though there are places a taxi will not be able (or perhaps willing) to enter.  In those cases the player will be suggested a nearby alternative, and will have to walk the further distance.
 
