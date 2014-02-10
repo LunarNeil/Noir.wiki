@@ -1,4 +1,4 @@
-> _"Hell hath no limits, nor is circumscribed."_
+> _"Hell hath no limits, nor is circumscribed in one self place."_
 >
 > **_Christopher Marlowe_**
 
@@ -7,7 +7,11 @@ The world of _**Noir**_ has many influences on it to make the game world more ex
 ## _The Otherworld_
 First, a brief introduction to the "behind the scenes" concept of the Otherworld as narrative device.
 
-We can understand the Otherworld in a metaphorical sense as the 'other world' of extreme poverty, violent crime, substance abuse and human corruption that always seems so far away and strange.
+In the genre of Film Noir you often see the mean streets bumping up against nice, pleasant people in unpleasant ways, but there's always the sense that the underbelly of a city or society is still somehow disconnected from the world the rest of us live in.  The Detective in these stories is usually a good man, or at least the best man in his terrible environment, whose greatest struggles are with his moral compass.  Even when he's a dangerous and savory person, like Sam Spade is in _The Maltese Falcon_, he has a code of conduct that keeps him civilized and separate from the human beasts he goes against.
+
+Many times you can see that other world of crime and corruption in the film represented by the dark, brooding city street at night.  It's not a friendly sight. It is the kind of street you only see at night.  That is, in great part, what our Otherworld is.  It is a dreamland held in place by human memory, desire, and perception.  It is a realm limited only by the imagination, including all the greed, hate, lust, loathing and depravity you normally keep hidden behind a facade of constructed civility.  Cities like Paris are beautiful because we made them beautiful, but the mind of a desperate man on the edge of survival is not a beautiful thing.
+
+We can understand the Otherworld in a metaphorical sense as the "personal hell" created by extreme poverty, violent crime, substance abuse and corruption that always seems so alien to the people who do not mentally "live" there every day.  The Otherworld is not just another place where terrible things happen, you see, it is a way to discuss how a person themselves experiences these terrible things and how they mentally try to survive.  Explorations of the Otherworld are always of a personal nature.
 
 This said, we should not just view it as a metaphorical realm, but also consider it as an actual place within the world of _**Noir**_.  Even if the explination for any question about how it works could be answered with "it's magic and I don't need to explain anything," we will have a more coherent and engaging narrative if we stretch the suspension of disbelief more gingerly.
 
