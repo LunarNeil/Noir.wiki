@@ -38,5 +38,3 @@ Ritual Magic can always be divided up between [[White Magic]] and [[Black Magic]
 
 ## _Map as Location Marker_
 The best way to represent locations is to give the player a map that shows where things are in rough proportion to each other.  During the transition between one location and another the player can have their movement shown on the map, and the map will also make it easier for players to plot their movement.  If we wish we can even allow them to designate an intended location and then provide markers to make following the path easier.
-
-[[Moving-Between-Locations#wiki-walking-and-foot-travel-between-locations]]
