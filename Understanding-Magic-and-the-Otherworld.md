@@ -4,7 +4,7 @@
 
 The world of _**Noir**_ has many influences on it to make the game world more exciting to play through, and the biggest deviation from a normal Film Noir universe is the inclusion of magic and a disturbing Otherworld that sits nearly disconnected from our own.  We will not dive into the timeline of the Otherworld here or detail the game commands that control magic, as those are separate articles.  The purpose of this article is to help you understand the concepts behind the design of the Otherworld, both for your own benefit and so it will be easier to get the most out of its inclusion in our game.
 
-The Otherworld is connected to, but otherwise independent from, the universe as we know it: the Waking World.
+The Otherworld is connected to, but otherwise independent from, the universe as we we know it, known as the Waking World.
 
 ## _The Otherworld_
 First, a brief introduction to the "behind the scenes" concept of the Otherworld as narrative device.
