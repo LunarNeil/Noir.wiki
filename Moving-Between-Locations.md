@@ -14,13 +14,13 @@ There are some huge benefits of a well-done foot travel system, especially for d
 Some of the notable foot paths include abandoned sections of the Petite Ceinture rail line and the catacombs of Paris, which are actually connected.
 
 ### _Driving and Taxi Travel between Locations_
-Driving is the fastest way of getting from one place to another, and if you do not own a car you can rely upon the huge numbers of easily available taxis.  There were even more taxis in the early 1930's than there are in modern Paris, though this number will dwindle slowly as the economy stumbles towards 1937, when a huge hike in gas prices will finally decimate the taxi drivers of Paris.
+Driving is the fastest way of getting from one place to another, and if you do not own a car you can rely upon the huge numbers of easily available taxis.  There were even more taxis in the early 1930's than there are in modern Paris, though this number will dwindle slowly as the economy stumbles towards 1937, when a huge hike in gas prices will finally decimate the taxi drivers of Paris.  The Otherworld locations will have no taxi service to speak of.
 
 We can provide players with readily available taxis in several locations, such as cafes and brothels, which will make finding a taxi simple.  Choosing a destination in a taxi is as simple as picking a location on your map, though there are places a taxi will not be able (or perhaps willing) to enter.  In those cases the player will be suggested a nearby alternative, and will have to walk the further distance.
 
 This system would probably work as a form of fast travel, where you pick a destination and appear there moments later.  If the player ever owns a car then the system would work the same as a taxi, though there would be no need to pay a fare at the end.
 
-It would be interesting to deviate from the standard fast travel system by giving the player an opportunity to see the streets of Paris flying by behind them.  This suits our design goal to provide no safe harbors for the player, and allows us a chance to include dramatic and simplistic "shoot from the car" sequences without breaking too far from the look and feel of a normal car ride.  These sequences would be rare, but having them as an option gives us a great tool for making travel sometimes tense. 
+It would be interesting to deviate from the standard fast travel system by giving the player an opportunity to see the streets of Paris flying by behind them.  This suits our design goal to provide no safe harbors for the player, and allows us a chance to include dramatic and simplistic "shoot from the car" sequences without breaking too far from the look and feel of a normal car ride.  These sequences would be rare, but having them as an option gives us a great tool for making travel sometimes tense.
 
 ### _Moving Between Locations: World Map_
 
