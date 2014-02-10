@@ -14,7 +14,7 @@ There are some huge benefits of a well-done foot travel system, especially for d
 Some of the notable foot paths include abandoned sections of the Petite Ceinture rail line and the catacombs of Paris, which are actually connected.
 
 ### _Driving and Taxi Travel between Locations_
-Driving is the fastest way of getting from one place to another, and if you do not own a car you can rely upon the huge numbers of easily available taxis.  There were even more taxis in the early 1930's than there are in modern Paris, though this number will dwindle slowly as the economy stumbles towards 1937, when a huge hike in gas prices will finally decimate the taxi drivers of Paris.  The Otherworld locations will have no taxi service to speak of, though we may choose to include a crude carriage service between some locations.
+Driving is the fastest way of getting from one place to another, and if you do not own a car you can rely upon the huge numbers of easily available taxis.  There were even more taxis in the early 1930's than there are in modern Paris, though this number will dwindle slowly as the economy stumbles towards 1937, when a huge hike in gas prices will finally decimate the taxi drivers of Paris.  Buses are also an option.  The Otherworld locations will have no taxi service to speak of, though we may choose to include a crude carriage service between some locations.
 
 We can provide players with readily available taxis in several locations, such as cafes and brothels, which will make finding a taxi simple.  Choosing a destination in a taxi is as simple as picking a location on your map, though there are places a taxi will not be able (or perhaps willing) to enter.  In those cases the player will be suggested a nearby alternative, and will have to walk the further distance.
 
@@ -22,22 +22,10 @@ This system would probably work as a form of fast travel, where you pick a desti
 
 It would be interesting to deviate from the standard fast travel system by giving the player an opportunity to see the streets of Paris flying by behind them.  This suits our design goal to provide no safe harbors for the player, and allows us a chance to include dramatic and simplistic "shoot from the car" sequences without breaking too far from the look and feel of a normal car ride.  These sequences would be rare, but having them as an option gives us a great tool for making travel sometimes tense.
 
-### _Moving Between Locations: World Map_
+### _Tram, Train and Plane Travel between Locations_
+There may not be many opportunities to travel by mass transportation, but the existance of these travel options should not be ignored entirely.  The reason we would include these much at all is because they allow us to transport the player from Paris out to the country.  Picturing these travel locations may not be necessary, though train stations can be exciting locations and the Paris Metro is an interesting area.
 
-### _Moving Between Locations: Otherworld Wilds_
-
-
-
-
-Eventually we will fill this space up with a big list of all the cool locations we can go to.
-
-Right now just take it on authority that there will be several.
-
-The main locations are Paris and the Otherworld.
-
-Paris is a large and relatively detailed set of locations because we have the benefit of photography and old maps to help us draw an exciting set of locations out for our use.
-
-Otherworld is vaguely defined right now, and always will be somewhat vaguely defined because of the changeable nature of the place.  However, there will be some major locations that are permanent fixtures, and as such will be documented.  Others can be procedurally generated.
+It goes without saying that a fight on a train is always exciting, as is a fight on top of a train at night, in the rain, with long trenchcoats whipping in the wind and lighting flashing behind... when the train is not rocketing through a pitch-black tunnel that is.
 
 ### _Map as Location Marker_
 The best way to represent locations is to give the player a map that shows where things are in rough proportion to each other.  During the transition between one location and another the player can have their movement shown on the map, and the map will also make it easier for players to plot their movement.  If we wish we can even allow them to designate an intended location and then provide markers to make following the path easier.
