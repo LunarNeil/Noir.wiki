@@ -27,5 +27,14 @@ There may not be many opportunities to travel by mass transportation, but the ex
 
 It goes without saying that a fight on a train is always exciting, as is a fight on top of a train at night, in the rain, with long trenchcoats whipping in the wind and lighting flashing behind... when the train is not rocketing through a pitch-black tunnel that is.
 
+### _Magic-Assisted Travel between Locations_
+The last option for travel is the use of magic to travel between locations.  Magic will not work in nearly any form while in the Waking World, which obviously includes the Paris streets.  However, there may be some opportunity to make use of magic in Paris, and it will be a much more common occurrence in the Otherworld.
+
+Magic can always be divided up between [[White Magic]] and [[Black Magic]], with the former being simpler and less convenient.
+
+[[White Magic]] Transit comes in two flavors. First is [[Projection]], where the player astrally projects themselves to a location to interact with it in an extremely limited fashion.  This is a form of transit, but only in the simplest sense.  Second is [[Guidance]], where the player is able to see and choose paths that are normally unavailable.  It will also be a faster path, and if you do not know your route well it will also be more reliable than navigating yourself.  This can also be essential to navigating to areas not normally on the map.
+
+[[Black Magic]] Transit allows one unique travel ability, which is the super-useful [[Black Door]] ability.  You can turn any doorway or portal into a magically empowered link to another attuned gateway, giving you the ability to step between distant locations so long as certain criteria are met.  This is obviously the easiest way to get between two points, even letting you bypass locks and guards with ease.
+
 ### _Map as Location Marker_
 The best way to represent locations is to give the player a map that shows where things are in rough proportion to each other.  During the transition between one location and another the player can have their movement shown on the map, and the map will also make it easier for players to plot their movement.  If we wish we can even allow them to designate an intended location and then provide markers to make following the path easier.
