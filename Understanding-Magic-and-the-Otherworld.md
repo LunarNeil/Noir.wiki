@@ -2,9 +2,9 @@
 >
 > **_Christopher Marlowe_**
 
-The world of _**Noir**_ has many influences on it to make the game world more exciting to play through, and the biggest deviation from a normal Film Noir universe is the inclusion of magic and a disturbing Otherworld that sits nearly disconnected from our own.  We will not dive into the timeline of the Otherworld here or detail the game commands that control magic, as those are separate articles.  The purpose of this article is to help you understand the concepts behind the design of the Otherworld, both for your own benefit and so it will be easier to get the most out of its inclusion in our game.
+The world of _**Noir**_ has many influences on it to make the game world more exciting to play through, and the biggest deviation from a normal Film Noir universe is the inclusion of magic and a disturbing Otherworld given shape by dreams and desires.  The purpose of this article is to help you understand the concepts behind the design of the Otherworld, both for your own benefit and so we can implement it well and with a high degree of consistency.
 
-The Otherworld is connected to, but otherwise independent from, the universe as we we know it, known as the Waking World.
+The Otherworld is connected to, but otherwise independent from, the Waking World of our own universe.
 
 ## _The Otherworld_
 First, a brief introduction to the "behind the scenes" concept of the Otherworld as narrative device.
@@ -47,3 +47,10 @@ Solid terrain arises from the Aetheric Sea in a similar way, though it takes a g
 The only permanent features in the Otherworld are those held in place by the effect of repeated human observation and perception, and without these few anchors of human reality the entirity of the Otherworld would be formless void.  These few islands of stability are generally built up like coral around the Ports, locations that are so static that they project an aura of stability outward.  These Ports are so named for the way they shelter travelers and allow for the conduct of trade through stable gateways.  Stable gateways between the Waking World and the Otherworld are natural places for humans to congregate, so their transition to a Port is all but inevitable.
 
 The island of stability around a Port can extend for quite some distance, beyond which are the Wilds.  Spatial relationships grow more difficult the farther you travel from a Port, making accurate mapping of the wilds (and thus a more predictable layout) extremely difficult. Furthermore, the shifting nature of these Wilds means that two travelers may report and remember the same stretch of terrain differently, so even exploration may leave the a dissonant memory at the location.
+
+### _The Environment of the Otherworld_
+The natural matter that makes up the Otherworld is not native to our own universe, nor can the laws of our universe support it if you were to take it here, but mundane material from the Waking World can pass through the gateways into the Otherworld.  Once there, the energic foam of the aether-matter may replicate the matter if given enough time and contact.  It is not surprising that this unique behavior of the Otherverse matter took some time to discover, by which time a great deal of detris (dirt, stones, various forms of trash) had been left to self-propagate.
+
+Atmospheric matter is replicated in a similar, though less striking fashion. The weak gravity of the Otherworld does not hold an atmosphere well, though the Haze does help trap gasses below.  The Haze is denser than air and helps form a cushion between the atmosphere of the Otherworld and the pressureless void beyond.  Predictably the Ports have the greatest atmospheric density, with the Wilds and beyond having much thinner and less healthy air.  Certain areas of the Wilds have become overrun with forestation, which helps create an oxygen-rich environment in those areas with substantial enough material for trees and vegetation to grow in.
+
+The strange environment, with the warping of dimensions and unusual natural resources, have also lead to a bizarre impact on the creatures that have accidentally made their way here.  Some of the only creatures that have been able to successfully adapt to the unusual climates of the Otherworld are spiders, and human reactions to arachnid life only reinforces the vitality and variety of these lifeforms.  Arachnids make up over 90% of the native creatures in the Otherworld, filling most of the ecological niches with splendid and sometimes terrifying adaptation.
