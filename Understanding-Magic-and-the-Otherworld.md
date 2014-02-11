@@ -34,6 +34,20 @@ These areas are not firmly defined, there are stable areas outside of the Ports 
 
 This has a snowball effect when put to practice: areas of stability display a higher degree of agreement between observers on what was observed, which leads to a more coherent local memory of the area, which leads to greater stability, and so on.  Thus an island of stability grows from a small seed of maintained observation over a long period time.
 
+### _Spatial Relationships in the Otherworld_
+To the best guess of everyone that has attempted to map it, the Otherworld has flexible spatial relationships to other points within it, and seems to have (at best) a hyperbolic non-Eculidian geometry.  This is a multiplicative effect, making far distances extremely far to the casual observer.  Observing the distance at all can be dangerous to a first-time traveler though.  Guides and transportation are advised.
+
+### _Self Awareness of the Otherworld_
+The Otherworld itself, all parts considered as one whole, has an intelligence and ability to comprehend the interactions between human memory and the changing form of the physical substances in the Otherworld.  What is purposely less clear is to what degree this intelligence understands the activities of humanity, and to what degree it actively seeks interaction.
+
+Though the motivations of the "Intelligence" may be incomprehensible to the characters in the game, in truth the Otherworld is designed to mimic the effect of two different kinds of intelligent agency: The Designers (that would be us) and the Players (though not specifically the playing player).
+
+* The Designer intelligence of the Otherworld wants the players to explore the depth of the game world, and works in slow subtle ways.  It is pleased when the player spends time to accomplish tasks that require emotional investment in the experience of creating a rich narrative for the characters.  It has a single voice, and rewards and punishes at a languid pace, nudging the characters along a chain of fate that it knows will be rewarding in the end.  It works in mysterious ways, often cruel, always in the future and never attentive in the present.  It also seeks to encourage the use of [[White Magic]] and scorns at the use of [[Black Magic]].  The Designer usually only intervenes to allow the player to explore content.
+
+* The Player intelligence wants the players to seek rewards, to accomplish and move on, to win and destroy and test limits.  It is pleased when the player takes the quicker option, moves ahead, or does something that subverts the intention of the Designer intelligence.  It is a force for antagonism and delights in the humiliation of the characters.  It has a preference for the flash and convenience of [[Black Magic]] and has no patience for the sluggish progression afforded by [[White Magic]].  The Player will intervene when it becomes bored and wants to torment the player character.
+
+We can see these two competing intelligence as allegorical representations of the game industry.  On the one hand you have artistic developers who want to tell a rich story, break down boundaries, and invite players to play along in a thoughtful way... and then on the other you have the current climate of quick reward game design, pushed by players and producers to make a quick buck.
+
 ### _The Birth of the Aetheric Sea_
 The Aetheric Sea is now a shuddering mass of slush that forms the basis for the physical regions of Otherworld space, but the natural state of the Otherworld is a chaotic void as mutable as a dream.  This void still exists beyond the 'stable' areas of the Otherworld, and understanding how this void gave birth to a vast realm of its own is important to understanding how the same process continues in the Otherworld.
 
