@@ -4,10 +4,14 @@
 
 The world of _**Noir**_ has many influences on it to make the game world more exciting to play through, and the biggest deviation from a normal Film Noir universe is the inclusion of magic and a disturbing Otherworld given shape by dreams and desires.  The purpose of this article is to help you understand the concepts behind the design of the Otherworld, both for your own benefit and so we can implement it well and with a high degree of consistency.
 
-The Otherworld is connected to, but otherwise independent from, the Waking World of our own universe.
+What is the Otherworld?
 
-## _The Otherworld_
-First, a brief introduction to the "behind the scenes" concept of the Otherworld as narrative device.
+It is a chaotic magical realm of tangible dreams connected to, but otherwise independent from, the Waking World of our own universe.
+
+
+
+## _The Otherworld as Narrative Device_
+We can understand the Otherworld in two ways: first, a real location in the game, and second, a metaphorical or metaphysical realm used as a mechanism to tell stories within our larger narrative.  The majority of this article will deal with the first sense, that of a real location that the player will seek to understand and predict well enough to navigate it.  The second sense, that of a metaphysical or metaphorical realm designed primarily as a storytelling vehicle, is something that we will talk about here so that it does not dominate discussion elsewhere.
 
 In the genre of Film Noir you often see the mean streets bumping up against nice, pleasant people in unpleasant ways, but there's always the sense that the underbelly of a city or society is still somehow disconnected from the world the rest of us live in.  The Detective in these stories is usually a good man, or at least the best man in his terrible environment, whose greatest struggles are with his moral compass.  Even when he's a dangerous and savory person, like Sam Spade is in _The Maltese Falcon_, he has a code of conduct that keeps him civilized and separate from the human beasts he goes against.
 
