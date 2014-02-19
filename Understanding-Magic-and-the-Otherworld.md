@@ -8,6 +8,7 @@ What is the Otherworld?
 
 It is a chaotic magical realm of tangible dreams connected to, but otherwise independent from, the Waking World of our own universe.
 
+Pause for sleep--edit in the morning.
 
 
 ## _The Otherworld as Narrative Device_
