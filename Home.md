@@ -40,5 +40,5 @@ To learn more, please read the rest of the Wiki.
 * [[Text Parser: Using Keywords to Solve Puzzles]]
 * [[Small Chatter: Steering Dialog via Emotions]]
 * [[Inventory Tetris: Limiting and Organizing your Items]]
-* [[Dark and Light: Interactive and Ambient Light Levels]]
+* [[Dark and Light: Interactive Light Levels]]
 * [[Fate: Using Bad Magic is Bad For You]]
