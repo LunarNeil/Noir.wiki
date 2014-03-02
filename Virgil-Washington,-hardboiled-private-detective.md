@@ -6,7 +6,7 @@ Wash has an inherited drinking problem that defies moderation and a history with
 
 Virgil does not suffer great psychological trauma from his experience in the War, though he speaks little of it because it is simply not a thing people speak about.  He was wounded, but recovered after an extended convalescence.  It is easy to mistake his compulsive drinking as "trying to forget" the horrors of the War, but Virgil is technically an alcoholic who abstains entirely when he can manage it.  Victims of post-traumatic stress disorder did exist at this time, though the disorder was called "Soldier's Heart" in this era.
 
-***Back History***
+## Story So Far
 Virgil Washington was born turn-of-the-century in a Midwestern town near Chicago. Of African descent, he had a rough childhood in the states, but good parents and an extended family that included Grandparents old enough to recall events from the civil war.  It might be interesting if his grandfather had been one of the very few black soldiers of the Civil War, and gave the family a sense of pride in their patriotic history.  Certainly this would have been one of the things on his mind when young Virgil heard about the coming of another great war on the distant European continent.
 
 When the United States began accepting recruits for the War he applied, but was turned down on account of color, as they had already filled their quota of black soldiers within a week of recruitment.  He would have been just of age to serve at this point in his life, but when the draft was instituted he was recalled. Summoned back and put into service in 1917, he was eventually sent to war in France with the 371st Infantry.
