@@ -1,4 +1,4 @@
 There are two main protagonist characters, Justine and Virgil.  There is a small number of secondary protagonist characters that the player does not control (at least at release) but do have a positive impact on the story progression.  Positive as in they help the player.
 
 [[Virgil Washington, hardboiled private detective]]
-[[Justine Delacroix, adventurous femme fatale]]
+[[Justine Ledoux, adventurous femme fatale]]
