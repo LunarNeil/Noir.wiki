@@ -21,9 +21,11 @@ To learn more, please read the rest of the Wiki.
 * [[Histories: Paris and the Fall of the Republic]]
 * [[Histories: Otherworld and the Rise of Magic]]
 * [[Important People and Places in the Paris of Noir]]
+* [[Important Themes and Narratives in Noir]]
 * [[Understanding Magic and the Otherworld]]
 * [[The Protagonist Characters]]
-* [[Important Themes and Narratives in Noir]]
+* [[The Main Plot Arc]]
+
 
 ### **[[How to Play Noir]]**
 * [[Basics: Moving Around and Interacting]]
