@@ -3,3 +3,5 @@
 It is hard to imagine this as common game design practice at one point, but the world of Adventure games got so insular and strange that eventually it did seem common practice to vacuum up everything that wasn't bolted down and use it on every other item or on every problem to see what insane logic the designer was using.  The insanity of the solution was part of the fun, but it was also a source of incredible frustration for a player trying to actually play.
 
 Our episodic format should eliminate this entirely, but it suffices to say that there should never be anything that is crucial and able to be lost ever.  While it is fine to have some special clues and pieces of evidence that can be lost forever if they are missed, we should make sure that any puzzle that requires three clues should have somewhere around ten clues available.  If half of those can be missed and lost forever, the player still has almost twice as many clues they will never lose access to.
+
+We should also stress that reducing the amount of item puzzles will make it much easier to avoid this.
