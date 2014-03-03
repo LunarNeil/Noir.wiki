@@ -7,7 +7,7 @@ Virgil returned home after the war, but only a few years later arrived back in F
 
 Dupin is happily married, but does not talk about his home life much.  He seeks to put as much of a barrier as he can between the things he cares about and the ravages of fate.  Marcel is continually plagued by the events of the day, and the player learns much of the recent events of the 1930's through dialog with Dupin.  He simply wants to live on a comfortable salary without having to do too much work himself, though the events of the future do not have this in store with him.
 
-To understand Dupin's poor luck, we need to understand the timeline for what has and will occur.
+To understand Dupin's poor luck, we need to understand the timeline for what has and will occur.  For more information on the timeline of the incredible series of affairs and governmental collapse that will serve as a backdrop for much of the game's timeline, please read the article on [[Histories: Scandals and Riot of February 6]]
 
 France began to feel the effects of the global Great Depression in 1931, a bit later than America and some other nations. The economic and social crisis particularly affected the middle classes, traditional supporters of the Third Republic (in particular of the Radical-Socialist Party) and obliterated the tourist and expatriate communities that created such an economic windfall for Paris.  With huge debts and mounting instability in the economic sectors, parliamentary instability followed.  Paris police were involved in many confrontations in the street, Marcel often tasked with tracking down dissidents and bludgeoning order into them.
 
