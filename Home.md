@@ -17,6 +17,7 @@ To learn more, please read the rest of the Wiki.
 ### **[[The World of Noir]]**
 * [[On Writing of Detective Fiction]]
 * [[Histories: Paris and the Fall of the Republic]]
+* [[Histories: Scandals and Riot of February 6]]
 * [[Histories: Otherworld and the Rise of Magic]]
 * [[Important People and Places in the Paris of Noir]]
 * [[Important Themes and Narratives in Noir]]
