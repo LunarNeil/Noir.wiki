@@ -10,7 +10,7 @@ Players are not free to kill enemies, even those who fire first.  Firearms must 
 Players who are put on the defensive by an aggressive enemy will normally be given the freedom to defend themselves in a less violent manner, such as hiding, but also including some pretty rough fist-fighting.  The rule of thumb is that if they are coming for you, you are allowed to do anything except kill them.  The real problem is that people can die very easily to a firearm.  To this end both Justine and Virgil are able to make unarmed attacks or strike enemies with improvised weapons, like a crowbar or the butt of their pistol.
 
 ## _Ramifications of Killing_
-Players will never be allowed to indiscriminately kill Parisians, and players who use lethal force without extremely good reason is often given "Game Over by Trial" ending.  Violence in other areas of France, as well as in the Otherworld, has different risks associated with it.  Paris, being the main "civilized" location, has the stiffest penalties.
+Players will never be allowed to indiscriminately kill Parisians, and players who use lethal force without extremely good reason is often given "Game Over by Trial" ending.  Violence in other areas of France, as well as in the Otherworld, has different risks associated with it.  Paris, being the main "civilized" location, has the harshest penalties.  Players will have some opportunities to "clean house" with their firearms, but these are only interesting if they are rare.
 
 This limits the use of firearms and creates an appropriate level of tension when the player is faced with a life threatening situation.  Using a gun in a realistic setting is not something you do lightly, and this limitation will also make the gun a more potent symbol of power.
 
