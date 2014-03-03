@@ -27,4 +27,4 @@ Two months later, in July, things turned from ugly to unrecognizable. Chicago wa
 
 This was just one of the race riots of the "Red Summer" of 1919, named because of the blood spilled that year. Virgil struggled to reconcile his feelings with the brutal rejection of his homeland, and like many others was spurred to return to France.  He settled in Paris with the wave of American expatriates looking for an escape. Unlike the writers who basked in the glow of a Parisian artistic Golden Age, Virgil took up hard jobs in the mean streets of Paris after dark. His good friend Mardel Dupin, now a Paris police officer, enlisted him as a private detective to investigate matters within the expatriate community and the dangerous dark alleys where the outsiders congregate.
 
-This is where we meet him in the beginning of Noir.
+This is where we meet him in the beginning of Noir, though he starts off as an antagonist.
