@@ -12,7 +12,7 @@ Players who are put on the defensive by an aggressive enemy will normally be giv
 ## _Ramifications of Killing_
 Players will never be allowed to indiscriminately kill Parisians, and players who use lethal force without extremely good reason is often given "Game Over by Trial" ending.  Violence in other areas of France, as well as in the Otherworld, has different risks associated with it.  Paris, being the main "civilized" location, has the stiffest penalties.
 
-This limits the use of firearms and creates an appropriate level of tension when the player is faced with a life threatening situation.  Using a gun in a realistic setting is not something you do lightly, and it should be only a last resort.  It will also make the gun a more potent symbol of forbidden power.
+This limits the use of firearms and creates an appropriate level of tension when the player is faced with a life threatening situation.  Using a gun in a realistic setting is not something you do lightly, and this limitation will also make the gun a more potent symbol of power.
 
 ## _Using the Gun_
 Firearms are lethal weapons, but they are also useful tools.  They can be used to interact with the environment in a variety of ways, though generally the gun is used either from a close up context interaction or as a projectile thrower to interact with the environment.
