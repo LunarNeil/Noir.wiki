@@ -1,0 +1,5 @@
+> _"The object of these games is to have fun. Figure out what the player is trying to do. If it is what the game wants, then help the player along and let it happen. The most common place this fails is in playing a meta-game called "second guess the parser." If there is an object on the screen that looks like a box, but the parser is waiting for it to be called a mailbox, the player is going to spend a lot of time trying to get the game to do a task that should be transparent."_
+
+Given that we are avoiding as many found item puzzles as we can, we have no reason to make it difficult for the player to pick out the item they want or to use the parser as a keyword input instead of as some kind of Sphinx that punishes you for incorrect syntax.
+
+The greater message here is to make the "right answer" different enough from any of the wrong answers that the game will never be confused about the player's intention.
