@@ -8,4 +8,3 @@ There are two main protagonist characters, Justine and Virgil.  There is a small
 
 * [[Marcel Dupin, ambitious detective and trustworthy friend]]
 * [[Arkady Tseitlin, purged communist hiding in the otherworld]]
-* [[Sylvia Beach, owner of a popular bookstore]]
