@@ -1,6 +1,6 @@
 Combat in Noir is messy and fast, and the player experiences combat in much the same way as a real person does: as a strange and alarming departure from the normal rules of interaction.  We offer two distinct combat systems, the simple point-and-click brutality of firearm combat and the more nuanced emotional conflicts of a fistfight.  In both cases one concern is getting in one piece, and the other is not killing the other guy.  Killing someone, even in self defense, is a heinous crime.
 
-There are not a lot of special combat mechanics in Noir.  The following combat mechanics includes the uses for the gun in general, as well as specifically how to engage in combat, including unarmed combat.
+There are not a lot of special combat mechanics in Noir.  The gunfight mechanics use normal platforming and item use commands, and the fightfight mechanics use the dialog commands. The following combat mechanics includes the uses for the gun in general, as well as specifically how to engage in combat, including unarmed combat.
 
 ## _Entering Combat_
 The moment when the player enters combat is entirely organic, but almost only occurs during platforming/exploration segments where the player has freedom of movement and no bystanders.  There is no division between normal platforming segments and combat segments, not even a musical cue outside of the normal changes caused by a heightened anxiety level.  This keeps the player from thinking about combat as distinct from other threats, and helps break the habit of murdering everyone who threatens you.
