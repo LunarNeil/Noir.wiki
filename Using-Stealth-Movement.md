@@ -1,5 +1,5 @@
-Stealth in Noir is simplistic, but the point of the game is not stealth action.  It is not a sneaking mission.  The stealth mechanics in Noir are used to give the player an opportunity to explore dangerous environments in an interesting way, without relying on combat or destruction.  Stealthy movement in the shadows is also a very common part of the Film Noir experience.
+Stealth in Noir is simplistic, but the point of the game is not stealth action.  It is not a sneaking mission.  The stealth mechanics in Noir are used to give the player an opportunity to explore dangerous environments in an interesting way, without relying on combat.
 
-Stealthy movement will let you get the drop on someone, or avoid being spotted.  You can also move slowly and pop in and out of stealth to follow a target without being spotted.  
+Stealthy movement in the shadows is also a very common part of the Film Noir experience.  Stealthy movement will let you get the drop on someone, or avoid being spotted.  You can also move slowly and pop in and out of stealth to follow a target without being spotted.  
 
 ## _Entering Combat_
