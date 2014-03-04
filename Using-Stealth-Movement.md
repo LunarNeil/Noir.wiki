@@ -2,4 +2,9 @@ Stealth in Noir is simplistic, but the point of the game is not stealth action. 
 
 Stealthy movement in the shadows is also a very common part of the Film Noir experience.  Stealthy movement will let you get the drop on someone, or avoid being spotted.  You can also move slowly and pop in and out of stealth to follow a target without being spotted.  
 
-## _Entering Combat_
+## _Getting Noticed_
+The most important way to stay stealthy is to avoid the triggers that increase your visibility.  This is simple advice, but the least complicated stealth system is the one that gives the player a predictable assortment of stealth breaking events they can intentionally avoid.
+
+
+
+## _Hiding from Sight_
