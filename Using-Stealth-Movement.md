@@ -1,10 +1,12 @@
-Stealth in Noir is simplistic, but the point of the game is not stealth action.  It is not a sneaking mission.  The stealth mechanics in Noir are used to give the player an opportunity to explore dangerous environments in an interesting way, without relying on combat.
+Stealth in Noir is simple and to the point.  The purpose of including stealth mechanics in Noir is to allow the player to explore dangerous environments in an interesting way, without relying on combat, and to allow them to play out genre-appropriate investigations under the nose of your enemies.  Using stealth comes in two flavors: first, avoiding the things that make enemies aware of you, and second, hiding to avoid being spotted easily.  Combined it creates a dynamic and exciting stealth system that requires the minimum of effort on our part.
 
-Stealthy movement in the shadows is also a very common part of the Film Noir experience.  Stealthy movement will let you get the drop on someone, or avoid being spotted.  You can also move slowly and pop in and out of stealth to follow a target without being spotted.  
+Stealth is not the primary way you move around, so we do not need to make intricate stealth puzzles like in Thief.  Our goal is to create a world that automatically allows for stealth movement, without us having to create specific opportunities for it to function.
 
 ## _Getting Noticed_
-The most important way to stay stealthy is to avoid the triggers that increase your visibility.  This is simple advice, but the least complicated stealth system is the one that gives the player a predictable assortment of stealth breaking events they can intentionally avoid.
+In most situations the player will either have no need to avoid being noticed, or there will be nobody around to notice them anyway.  However, there are situations where the player will need to infiltrate an area to investigate it covertly, and these moments will ask the player to minimize their visibility to the enemy.  The "not being noticed" mechanics are also how a player can shake a tail, shadow a target or hide to escape a fight.  We should not use stealth as a puzzle, just as a mechanic.  Guards that pace back and forth are not a design goal for us.
 
+When an area actually is guarded we should treat the guards as a reasonable deterrent to violence, not as a series of annoyances to be eliminated.  The player characters are not covert agents.  The only times where a hostile can be removed quietly would be a surprise attack, including the famous "walk up and put your gun against their back" types of ambush.  Even in these cases would unconscious body will attract attention from someone else wandering by, and the wounded enemy can wake up on their own to raise the alarm.  There are no body hiding mechanics.
 
+There are specific triggers which increase your visibility or alert nearby enemies to your presence.  In a broad sense these are things that either Make Noise or Cast Light.  Being noisy or being in the light will make you easier for an enemy to notice, so being quiet and being in the dark makes it much easier to avoid being spotted.
 
 ## _Hiding from Sight_
