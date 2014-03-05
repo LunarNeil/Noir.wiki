@@ -4,4 +4,4 @@ _Platforming and exploration in Noir follow the same kinds of precedents as in m
 
 _The point of platforming at all is to give the game world more dynamic energy, as you will be able to run down streets or leap from rooftop to rooftop on a hot pursuit.  These mechanics are basically built into a huge amount of pre-made game engines, so there should be no reason to be concerned about including them._
 
-_Investigation and Exploration just involve the player moving through environments, interacting with some of the things there.  What the player will do most of the time is look around for something they think should be there (based upon previous investigating) and then leave._
+_Investigation and Exploration just involve the player moving through environments, interacting with some of the things there.  What the player will do most of the time is look around for something they think should be there (based upon previous investigating), find it, and leave._
