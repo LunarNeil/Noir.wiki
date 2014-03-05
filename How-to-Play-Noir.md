@@ -1,7 +1,0 @@
-* [[Basics: Moving Around and Interacting]]
-* [[Platforming and Exploration]]
-* [[Moving Between Locations]]
-* [[Investigation and Clue Research]]
-* [[Conducting Combat]]
-* [[Using Stealth Movement]]
-* [[Performing Magic]]
