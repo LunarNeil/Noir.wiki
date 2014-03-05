@@ -14,6 +14,8 @@ Paris in the early 1930's is the primary location of the game, though a substant
 
 To learn more, please read the rest of the Wiki.
 
+### **[[How to Play]]**
+
 ### **[[The World of Noir]]**
 * [[On Writing of Detective Fiction]]
 * [[On Designing Good Adventure Games]]
@@ -25,15 +27,6 @@ To learn more, please read the rest of the Wiki.
 * [[Understanding Magic and the Otherworld]]
 * [[The Protagonist Characters]]
 * [[The Main Plot Arc]]
-
-
-### **[[How to Play Noir]]**
-* [[Basics: Moving Around and Interacting]]
-* [[Platforming and Exploration]]
-* [[Moving Between Locations]]
-* [[Investigation and Clue Research]]
-* [[Conducting Combat]]
-* [[Performing Magic]]
 
 ### **[[Under the Hood]]**
 * [[Anxiety Meter: Mapping Player and Character Anxiety]]
