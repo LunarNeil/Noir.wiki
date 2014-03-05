@@ -15,6 +15,8 @@ Paris in the early 1930's is the primary location of the game, though a substant
 To learn more, please read the rest of the Wiki.
 
 ### **[[The World of Noir]]**
+Here is where we should put the lore and story about the game.
+
 * [[On Writing of Detective Fiction]]
 * [[On Designing Good Adventure Games]]
 * [[Histories: Paris and the Fall of the Republic]]
