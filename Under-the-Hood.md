@@ -1,5 +1,7 @@
 This is where we discuss the mechanics of the game, including the question of why these mechanics are important.  The player will get to experience all these things, but we first need to play with the concepts so that they make sense and feel natural.
 
+The entries below make up the majority of the mechanical concerns for the game.
+
 * [[Anxiety Meter: Mapping Player and Character Anxiety]]
 * [[Orange Soapstone: Leaving Messages for Other Players]]
 * [[Prince of Paris: Platforming Mechanics]]
