@@ -1,4 +1,6 @@
-This is where we discuss the mechanics of the game, including the question of why these mechanics are important.  The player will get to experience all these things, but we first need to play with the concepts so that they make sense and feel natural.
+This is where we discuss the mechanics of the game, including the question of why these mechanics are important.  We should keep the focus of this discussion on the Developer end of game production, and though player experience is part of that, we should keep that discussion to [[**How To Play**]] rather than here.  
+
+The player will get to experience all these things, but we first need to play with the concepts so that they make sense and feel natural.
 
 The entries below make up the majority of the mechanical concerns for the game.
 
