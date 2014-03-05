@@ -1,7 +1,0 @@
-_Rapid Summary:_
-
-_Players will have the opportunity to perform magic rituals or use magical artifacts.  Ritual magic is very similar in mechanism to the puzzles and clue investigation mechanics, so it can be seen as a kind of puzzle you can perform when you want and will create a valuable effect of some sort.  Magical artifacts are items or equipment, just magical in nature.  The only real difference between a key that opens a locked door and a magical trinket which reveals a hidden magic pathway is how we describe it to the player._
-
-_In every instance, the player will know that the use of black magic is a bad thing and that white magic is at best a dangerous necessity.  Black magic artifacts are much more powerful and direct in their use, and the rituals that govern it are extremely easy to perform successfully.  Using black magic rarely has any immediate negative effect, but the bad fate is cumulative and will be paid back inevitably.  We can view the costs of black magic as "back loaded" as compared to white magic._
-
-_White magic is still fun, but the rituals are more elaborate, much more fragile, and often have a substantial associated cost.  The player will be one of the few individuals to bother, and will only do so because they get better endings and maintain more self control.  Black magic always bites the hand that feeds it, and it likes to be fed often once you start._
