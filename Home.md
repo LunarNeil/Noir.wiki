@@ -42,6 +42,7 @@ Here is where we should put the lore and story about the game.
 * [[Orange Soapstone: Leaving Messages for Other Players]]
 * [[Prince of Paris: Platforming Mechanics]]
 * [[Map Movement: Getting Between Locations]]
+* [[Sleuthing: Clue Management and Mystery Solving]]
 * [[Text Parser: Using Keywords to Solve Puzzles]]
 * [[Small Chatter: Steering Dialog via Emotions]]
 * [[Inventory Tetris: Limiting and Organizing your Items]]
