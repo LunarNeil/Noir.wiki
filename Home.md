@@ -45,6 +45,7 @@ Here is where we should put the lore and story about the game.
 * [[Sleuthing: Clue Management and Mystery Solving]]
 * [[Text Parser: Using Keywords to Solve Puzzles]]
 * [[Small Chatter: Steering Dialog via Emotions]]
+* [[Fighting: Simple Combat System]]
 * [[Inventory Tetris: Limiting and Organizing your Items]]
 * [[Dark and Light: Interactive Light Levels]]
 * [[Walk Soft and Hide: Simple Stealth Mechanics]]
