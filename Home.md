@@ -49,4 +49,4 @@ Here is where we should put the lore and story about the game.
 * [[Inventory Tetris: Limiting and Organizing your Items]]
 * [[Dark and Light: Interactive Light Levels]]
 * [[Walk Soft and Hide: Simple Stealth Mechanics]]
-* [[Fate: Using Bad Magic is Bad For You]]
+* [[Magic and Fate: Using Bad Magic is Bad For You]]
