@@ -1,0 +1,3 @@
+We need to make sure the user experience with Noir is excellent.  This is the place where we should take all the mechanical and narrative concerns for the project and make sure they are delivered to the player in a consistent and sensible fashion.  While the mechanics of the game may govern what happens, the player can only experience that through the lens of the play.
+
+We should not do things merely because they are convention, but because they serve our design goals and the player's best interests.
