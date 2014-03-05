@@ -43,4 +43,5 @@ To learn more, please read the rest of the Wiki.
 * [[Small Chatter: Steering Dialog via Emotions]]
 * [[Inventory Tetris: Limiting and Organizing your Items]]
 * [[Dark and Light: Interactive Light Levels]]
+* [[Walk Soft and Hide: Simple Stealth Mechanics]]
 * [[Fate: Using Bad Magic is Bad For You]]
