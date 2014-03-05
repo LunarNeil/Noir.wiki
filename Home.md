@@ -15,8 +15,6 @@ Paris in the early 1930's is the primary location of the game, though a substant
 To learn more, please read the rest of the Wiki.
 
 ### **[[The World of Noir]]**
-_Here is where we should put the lore and story about the game._
-
 * [[On Writing of Detective Fiction]]
 * [[On Designing Good Adventure Games]]
 * [[Histories: Paris and the Fall of the Republic]]
@@ -30,7 +28,6 @@ _Here is where we should put the lore and story about the game._
 
 
 ### **[[How to Play Noir]]**
-_Here is where we should talk about player experience, including controls and user interfaces and such_
 * [[Basics: Moving Around and Interacting]]
 * [[Platforming and Exploration]]
 * [[Moving Between Locations]]
@@ -39,7 +36,6 @@ _Here is where we should talk about player experience, including controls and us
 * [[Performing Magic]]
 
 ### **[[Under the Hood]]**
-_Here is where we should talk about game mechanics from our perspective as Developers_
 * [[Anxiety Meter: Mapping Player and Character Anxiety]]
 * [[Orange Soapstone: Leaving Messages for Other Players]]
 * [[Prince of Paris: Platforming Mechanics]]
