@@ -33,7 +33,6 @@ To learn more, please read the rest of the Wiki.
 * [[Moving Between Locations]]
 * [[Investigation and Clue Research]]
 * [[Conducting Combat]]
-* [[Using Stealth Movement]]
 * [[Performing Magic]]
 
 ### **[[Under the Hood]]**
