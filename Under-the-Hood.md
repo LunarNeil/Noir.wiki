@@ -1,7 +1,14 @@
+This is where we discuss the mechanics of the game, including the question of why these mechanics are important.  The player will get to experience all these things, but we first need to play with the concepts so that they make sense and feel natural.
+
 * [[Anxiety Meter: Mapping Player and Character Anxiety]]
 * [[Orange Soapstone: Leaving Messages for Other Players]]
+* [[Prince of Paris: Platforming Mechanics]]
+* [[Map Movement: Getting Between Locations]]
+* [[Sleuthing: Clue Management and Mystery Solving]]
 * [[Text Parser: Using Keywords to Solve Puzzles]]
 * [[Small Chatter: Steering Dialog via Emotions]]
-* [[Inventory Tetris: Limiting and Organizing your Items]]
-* [[Dark and Light: Interactive and Ambient Light Levels]]
-* [[Fate: Using Bad Magic is Bad For You]]
+* [[Fighting: Simple Combat System]]
+* [[Inventory Space: Organizing your Items]]
+* [[Dark and Light: Interactive Light Levels]]
+* [[Walk Soft and Hide: Simple Stealth Mechanics]]
+* [[Magic and Fate: Using Bad Magic is Bad For You]]
