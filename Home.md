@@ -38,6 +38,7 @@ To learn more, please read the rest of the Wiki.
 ### **[[Under the Hood]]**
 * [[Anxiety Meter: Mapping Player and Character Anxiety]]
 * [[Orange Soapstone: Leaving Messages for Other Players]]
+* [[Prince of Paris: Platforming Mechanics]]
 * [[Text Parser: Using Keywords to Solve Puzzles]]
 * [[Small Chatter: Steering Dialog via Emotions]]
 * [[Inventory Tetris: Limiting and Organizing your Items]]
