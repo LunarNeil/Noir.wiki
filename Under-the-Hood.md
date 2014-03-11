@@ -18,3 +18,4 @@ The entries below make up the majority of the mechanical concerns for the game.
 * [[Dark and Light: Interactive Light Levels]]
 * [[Walk Soft and Hide: Simple Stealth Mechanics]]
 * [[Magic and Fate: Using Bad Magic is Bad For You]]
+* [[Sounds Scary: Low Frequency Sounds for Tension Creation]]
