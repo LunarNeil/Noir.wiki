@@ -8,9 +8,12 @@ Below you will find links to the different sections of this chapter.  Each deals
 
 ## _Links_
 * [[On Writing of Detective Fiction]]
+* [[On Designing Good Adventure Games]]
 * [[Histories: Paris and the Fall of the Republic]]
+* [[Histories: Scandals and Riot of February 6]]
 * [[Histories: Otherworld and the Rise of Magic]]
 * [[Important People and Places in the Paris of Noir]]
-* [[Understanding Magic and the Otherworld]]
-* [[The Protagonist Characters Explained]]
 * [[Important Themes and Narratives in Noir]]
+* [[Understanding Magic and the Otherworld]]
+* [[The Protagonist Characters]]
+* [[The Main Plot Arc]]
