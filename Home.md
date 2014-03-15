@@ -29,6 +29,7 @@ To learn more, please read the rest of the Wiki.
 * [[The Main Plot Arc]]
 
 ### **[[Under the Hood]]**
+* [[Plot Generator: Procedural Story Generation]]
 * [[Anxiety Meter: Mapping Player and Character Anxiety]]
 * [[Orange Soapstone: Leaving Messages for Other Players]]
 * [[Prince of Paris: Platforming Mechanics]]
