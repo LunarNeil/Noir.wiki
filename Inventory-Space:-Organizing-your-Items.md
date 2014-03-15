@@ -19,11 +19,11 @@ In both cases, the reloading of a pistol requires putting a new magazine into it
 
 However, magic bullets will have to be fired from a revolver.  Loading the big revolver with the magic bullets will require the player to pick the bullet up and drag it to the hand, which will change to represent the 6 rotary chambers of the revolver facing the screen.  Push the bullet icon over the chamber to load it.  Now you can fire, but loading like this quickly takes talent.  Doing this wrong at high Anxiety, when your hand jitters, can cause you to drop thee cartridge.  This adds a bit of added tension to those moments when you're desperately trying to load up your anti-monster gun.
 
-##_Fragile Items_
-Sometimes the items you're carrying will be fragile, maybe even dangerous contents inside of fragile containers.  You can put this in your pocket but things bouncing against it might damage it, which is certainly no good.  This is a bit of fun to encourage players to put that in a safe pocket.  The character can remind themselves (that is to say, the game can tell the player) if they're putting something delicate into a pocket full of loose change.
-
 ##_Creepy Item Behavior_
 Certain items may have minds of their own.  It would be easy to imagine an item like the One Ring in a game of Noir being an item that always finds itself in the most convenient and visible spot of your pocket, or accidentally equipped to your hand every time you reach for something in there.  "Oh, how'd I get this?  I was reaching for a quarter."  Some times may not want to be used, and will find ways to hide themselves when you dig around for them, and may jiggle harder to get released. 
 
 ##_Items that Behave Oddly Together_
 If you have found a piece of a cult amulet that must never be joined with the other two pieces, putting them all in your pocket is a recipe for disaster.  Some items may not want to be near each other, and may act nastily if they are.  Some may need to be paired to keep one of them from being hostile, such as putting a protection charm in the pocket that holds the Monkey Paw.  Odd behaviors, especially if you have several of these items, are an interesting way that your magical relics can interact with your inventory.
+
+##_Fragile Items_
+Sometimes the items you're carrying will be fragile, maybe even dangerous contents inside of fragile containers.  You can put this in your pocket but things bouncing against it might damage it, which is certainly no good.  This is a bit of fun to encourage players to put that in a safe pocket.  The character can remind themselves (that is to say, the game can tell the player) if they're putting something delicate into a pocket full of loose change.
