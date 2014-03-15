@@ -6,6 +6,7 @@ The player will get to experience all these things, but we first need to play wi
 
 The entries below make up the majority of the mechanical concerns for the game.
 
+* [[Plot Generator: Procedural Story Generation]]
 * [[Anxiety Meter: Mapping Player and Character Anxiety]]
 * [[Orange Soapstone: Leaving Messages for Other Players]]
 * [[Prince of Paris: Platforming Mechanics]]
@@ -18,4 +19,3 @@ The entries below make up the majority of the mechanical concerns for the game.
 * [[Dark and Light: Interactive Light Levels]]
 * [[Walk Soft and Hide: Simple Stealth Mechanics]]
 * [[Magic and Fate: Using Bad Magic is Bad For You]]
-* [[Sounds Scary: Low Frequency Sounds for Tension Creation]]
