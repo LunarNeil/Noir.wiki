@@ -28,3 +28,7 @@ The key here is anticipation, and then giving the player what their actions seem
 One example would be players who are being stalked by a monstrous creature.  Several cues can lead to the game being aware of the player expectations of danger, and adapting accordingly.  The player pauses to load their revolver with Magic Bullets: they are preparing for attack.  Result? Anxiety level goes up during the loading procedure, and the Otherworld grows darker.  The player begins running, stopping, running again: this erratic behavior means the player may be scared.  Result?  The monster becomes more alert to the player's location.  The player runs: they are trying to avoid a confrontation.  Result?  The ground caverns open, dropping the player into a menacing tunnel that they continue to sprint through.  The beast runs after them, getting close while roaring, but disappears in the blackness as the player escapes out the other side of the cave.
 
 By monitoring the player behaviors we can provide feedback via the same Anxiety Effect system.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
