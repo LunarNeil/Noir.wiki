@@ -17,3 +17,7 @@ Below you will find links to the different sections of this chapter.  Each deals
 * [[Understanding Magic and the Otherworld]]
 * [[The Protagonist Characters]]
 * [[The Main Plot Arc]]
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
