@@ -36,3 +36,7 @@ Leaping is jumping from a run.  As expected, leaps go a substantially longer dis
 
 ## _Advanced Movement_
 The Otherworld uses strange rules, so it is entirely likely that either gravity will be much reduced or the player will simply be able to make use of magic to violate the normal movement constraints.  Ideally this would allow us to add in something like a Wall Vault (where the player can either slide down a wall or leap from it) but it is not essential.  Part of the fun of the surreal Otherworld is that it lets us break the rules, and it would be fun if some of those rules included player movement.  Players should enjoy the breaks from reality that it provides, which offers additional challenges to the players (learning how to move around the Otherworld is difficult) and it helps encourage the player to understand the appeal the world has.  It may be dangerous, but you can do amazing things there.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
