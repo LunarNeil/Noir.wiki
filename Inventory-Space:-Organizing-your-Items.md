@@ -27,3 +27,7 @@ If you have found a piece of a cult amulet that must never be joined with the ot
 
 ##_Fragile Items_
 Sometimes the items you're carrying will be fragile, maybe even dangerous contents inside of fragile containers.  You can put this in your pocket but things bouncing against it might damage it, which is certainly no good.  This is a bit of fun to encourage players to put that in a safe pocket.  The character can remind themselves (that is to say, the game can tell the player) if they're putting something delicate into a pocket full of loose change.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
