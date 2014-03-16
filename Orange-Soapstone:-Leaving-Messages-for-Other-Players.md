@@ -17,3 +17,6 @@ This is like a messenger, but without the messenger.  The player cannot hold ont
 * **Scribblings that appear in your Book.**
 The player will have untrustworthy equipment with them, so one of the applications of this could be the appearance of strange messages in your notepad or magic book.  While not as troubling as opening it up to find something terrible written, it would be a creepy way to transmit a clue.
 
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
