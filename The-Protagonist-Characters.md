@@ -8,3 +8,7 @@ There are two main protagonist characters, Justine and Virgil.  There is a small
 
 * [[Marcel Dupin, ambitious detective and trustworthy friend]]
 * [[Arkady Tseitlin, purged communist hiding in the otherworld]]
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
