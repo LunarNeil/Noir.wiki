@@ -114,3 +114,7 @@ The second thing I'd change would be the price.  For between forty and fifty dol
 [[Good Design: Episode Pricing]]
 
 If any type of game is going to bridge the gap between games and storytelling, it is most likely going to be adventure games.  They will become less puzzle solving and more story telling, it is the blueprint the future will be made from.  The thing we cannot forget is that we are here to entertain, and for most people, entertainment does not consist of nights and weekends filled with frustration.  The average American spends most of the day failing at the office, the last thing he wants to do is come home and fail while trying to relax and be entertained.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
