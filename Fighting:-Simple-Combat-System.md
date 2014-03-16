@@ -51,3 +51,7 @@ In fact, fistfights can be seen, in some perverse way, as a conversation, and ar
 In addition to the normal dialog functions are the platforming commands to Duck and to Hide, allowing the player to weave out of the way of incoming attacks.  The player does need to maintain adequate spacing for a fistfight to occur, but the characters automatically choose an appropriate attack for any mid to close range distance that the combatants find themselves at.  To understand the "Emotional Context" system being used here better, please refer to the section on dialog where it is explained more fully.
 
 Pulling a gun will end the "conversation" abruptly, from the perspective of the gun user.  Characters with a firearm drawn also cannot redirect an attack the way that characters with a fistfight weapon will redirect a mis-aimed attempt, which means that using a firearm in close combat will lead to the firearm user being pounded on until they manage to shoot the fistfighter, lose their gun, or collapse from the abuse.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
