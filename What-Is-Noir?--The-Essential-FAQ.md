@@ -1,3 +1,6 @@
+Because it is important for us all to understand what the game is and what it'll look and feel like, I've made a FAQ here to pull in questions and explain the game.  The better we do at getting the same picture in our head, the better we'll be at making sure the game comes out awesomely well.  Concept art isn't available just yet, but that will be one of the next steps we make in getting us all on the same page.
+
+
 **Q: What is a Cinematic Platforming Adventure Game?**
 Noir will be a fusion of Adventure game objectives (that is, your goal is to accomplish a task or solve a mystery, and you do this by finding clues and talkiing to people) with world and controls of a Cinematic Platformer.  The Cinematic Platformer is a small but distinct subgenre of platform games, usually distinguished by their relative realism compared to traditional platformers.  These games focus on realistically vulnerable characters animated with fluid, lifelike movements and environments that do not employ the unnatural physics found in nearly all other platform games.  Jumping and movement abilities are typically roughly within the confines of an athletic human's capacity. To expand vertical exploration, many cinematic platformers feature the ability to grab onto ledges or move while crouched, and make more extensive use of bridges, doors and elevators.
 
