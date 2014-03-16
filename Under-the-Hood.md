@@ -19,3 +19,7 @@ The entries below make up the majority of the mechanical concerns for the game.
 * [[Dark and Light: Interactive Light Levels]]
 * [[Walk Soft and Hide: Simple Stealth Mechanics]]
 * [[Magic and Fate: Using Bad Magic is Bad For You]]
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
