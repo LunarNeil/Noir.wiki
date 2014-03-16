@@ -18,4 +18,6 @@ You see, many films were made in black and white, but Film Noir used the limitat
 
 Film Noir was an aesthetic and a point of view, and many people confuse hardboiled detective adaptations with Noir, or believe that the two concepts are synonymous.  We are using elements of the hardboiled detective genre too, but our main focus is on the Noir elements and not on the detective story elements.  That is a mistake that many developers make, as people cannot discern which aesthetics work well and which do not.  We do not want to pull a Tex Murphy, Hobo Detective.
 
-[[Front Page|https://github.com/LunarNeil/Noir/wiki]]
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
