@@ -4,15 +4,9 @@
 
 ---
 
-The game **_Noir_** is a 2D Platforming Adventure Game, which is to say it is an adventure game like other adventure games, but it requires you to move around the world in a _dynamic_ fashion and will task you to do things like hide in the shadows, engage in brief gunfights, and explore exciting and dangerous environments.
+The game **_Noir_** is a 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic and a psychological horror setting.  The game takes place in 1930's France, which the majority of the action taking place in Paris and in a surreal Otherworld, a dreamlike other reality that threatens to spill over into our world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of a murder investigation and form a rocky partnership to investigate the events of the game.
 
-The main aesthetic of the game is a _Film Noir_ darkness mixed with elements of psychological horror and occultism, mixed with a non-cynical outlook for the primary characters.  The struggle against terrible things does not preclude the possibility of success or redemption.
-
-The main play mode of Noir is exploration and investigation, traversing areas to search for clues, and putting those clues together in interesting ways to reveal the truths behind them.  Sherlock Holmes inspired mystery solving is not the primary focus of the game's plot, but the use of investigatory skills will be essential to advancing the story.
-
-Paris in the early 1930's is the primary location of the game, though a substantial amount of the game will also take place in an other world or magical locations outside of Paris itself.
-
-To learn more, please read the rest of the Wiki.
+**[[What Is Noir?  The Essential FAQ]]**
 
 ### **[[How to Play]]**
 
