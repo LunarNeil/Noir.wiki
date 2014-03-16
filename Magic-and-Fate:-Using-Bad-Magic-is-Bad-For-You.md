@@ -28,3 +28,7 @@ Many games that include Lovecraftian or Lynchian themes will include sanity mech
 Furthermore, I would suggest that we keep track of the kind of magic the player is using, and make the player endure more challenging experiences and more negative chances the more they dive into Dark Magic.  The idea behind this is that Dark Magic is a quick grab for power, so encountering more challenge as a longer-term result will mean that you need more and more powerful hits of magic to keep yourself going and keep the world from going crazy around you.  In truth you are only making it worse, but if you think in the short term it is successful until the costs and side-effects grow too negative.
 
 Eventually you will hit rock bottom and give yourself such a hellish experience that you will not know what is worse, going without it to get clean or trying to get another jump to make through the next part.  I want players to tell themselves that they'll stop using it to get by... _next chapter_.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
