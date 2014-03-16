@@ -38,3 +38,7 @@ Let us agree to avoid the temptation to use stealth games as a model, and to avo
 * Body Dragging Mechanics to make it easier for players to stuff every opponent into a closet
 
 In most situations the player will either have no need to avoid being noticed, or there will be nobody around to notice them anyway.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
