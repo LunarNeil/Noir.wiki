@@ -16,3 +16,7 @@ So if the player is investigating a dangerous area at night, and they should not
 
 ##_Light as Aesthetic Choice_
 Dynamic lighting also allows us to do something simple, but important: create a fun aesthetic.  Casting light on objects and characters will give us a lot more interest in our environments, and changing light levels (dark to night, streetlights to flashlights, or the headlights of taxis as they drive past) will make the game feel alive.  The concept of the high-contrast _Sin City_ style art depends on lighting effects to make it work, and we could easily do that with a dynamic lighting model.  We can go for a softer and more realistic lighting model, but I think it'll end up being a lot more work to create, and also a lot less visually striking.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
