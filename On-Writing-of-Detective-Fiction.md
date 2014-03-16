@@ -60,4 +60,5 @@ He is a relatively poor man, or he would not be a detective at all. He is a comm
 
 The story is this man's adventure in search of a hidden truth, and it would be no adventure if it did not happen to a man fit for adventure. He has a range of awareness that startles you, but it belongs to him by right, because it belongs to the world he lives in. If there were enough like him, the world would be a very safe place to live in, without becoming too dull to be worth living in."
 
----
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
