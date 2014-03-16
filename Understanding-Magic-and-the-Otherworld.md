@@ -73,3 +73,7 @@ The natural matter that makes up the Otherworld is not native to our own univers
 Atmospheric matter is replicated in a similar, though less striking fashion. The weak gravity of the Otherworld does not hold an atmosphere well, though the Haze does help trap gasses below.  The Haze is denser than air and helps form a cushion between the atmosphere of the Otherworld and the pressureless void beyond.  Predictably the Ports have the greatest atmospheric density, with the Wilds and beyond having much thinner and less healthy air.  Certain areas of the Wilds have become overrun with forestation, which helps create an oxygen-rich environment in those areas with substantial enough material for trees and vegetation to grow in.
 
 The strange environment, with the warping of dimensions and unusual natural resources, have also lead to a bizarre impact on the creatures that have accidentally made their way here.  Some of the only creatures that have been able to successfully adapt to the unusual climates of the Otherworld are spiders, and human reactions to arachnid life only reinforces the vitality and variety of these lifeforms.  Arachnids make up over 90% of the native creatures in the Otherworld, filling most of the ecological niches with splendid and sometimes terrifying adaptation.
+
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
