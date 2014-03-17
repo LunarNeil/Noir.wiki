@@ -18,8 +18,8 @@ You see, many films were made in black and white, but Film Noir used the limitat
 
 Film Noir was an aesthetic and a point of view, and many people confuse hardboiled detective adaptations with Noir, or believe that the two concepts are synonymous.  We are using elements of the hardboiled detective genre too, but our main focus is on the Noir elements and not on the detective story elements.  That is a mistake that many developers make, as people cannot discern which aesthetics work well and which do not.  We do not want to pull a Tex Murphy, Hobo Detective.
 
-**Q: What is Psychological Horror?"**
-
+**Q: What is Psychological Horror?**
+Psychological Horror is a subgenre of Horror that aims to create tension by exposing psychological and emotional fears, and focus on the mental conflict that these fears cause.  Commonly including semi-fantastical or supernatural elements, the threats are often hidden so as to allow the piece to remain somewhat realistic and familiar to the audience.  Famous examples of the Psychological Horror genre include such heavyweights as _The Shining_ and _The Silence of the Lambs_ in the film category, and among games the excellent _Amnesia: The Dark Descent_ and the _Silent Hill_ series.
 
 ***
 _[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
