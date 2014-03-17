@@ -23,5 +23,11 @@ Psychological Horror is a subgenre of Horror that aims to create tension by expo
 
 Psychological Horror is a perfect fit because it has a focus on brooding stories that dive into the nature of the mind and the psychology of a person, which is something that Film Noir thrives upon.  It is also an exciting way to keep the player and the character motivated to accomplish the same goals, as survival and exploration work well, and fear of your own mind can help to drive players and characters into situations that they would normally avoid if the threat were purely mundane.
 
+**Q: Why is the game set in Paris in the 1930's?**
+This is an exciting time with a lot of interesting personalities, and it is before World War II by a decent amount of time while also being after World War I by a decent amount of time.  You still get the fedora and trench-coat look if you want it, but you're not going to be overwhelmed by every other 1940's kind of reference.  It is a relatively unexplored area of gaming that has been given an excellent treatment in film and literature.  We will be able to easily take from reality to create exciting situations.
+
+**Q: Why is the game also set in a surreal Otherworld?**
+The creation of the Otherworld is partially to drive the supernatural elements, and partially because it will drive sales.  Players who realize the game is only set in a mundane world may grow bored, or the appeal way wear off as they stop catching easy name-drop references.  Therefore, the introduction of a more game-like world allows us to break up the story, expand the narrative, and give an easy explanation for the source of all supernatural and psychological horror elements that we add in.
+
 ***
 _[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
