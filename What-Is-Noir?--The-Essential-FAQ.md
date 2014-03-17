@@ -1,6 +1,7 @@
 Because it is important for us all to understand what the game is and what it'll look and feel like, I've made a FAQ here to pull in questions and explain the game.  The better we do at getting the same picture in our head, the better we'll be at making sure the game comes out awesomely well.  Concept art isn't available just yet, but that will be one of the next steps we make in getting us all on the same page.
 
  **Q: What is Noir?**
+
 The game _Noir_ is a 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic and a psychological horror setting.  The game takes place in 1930's France, which the majority of the action taking place in Paris and in a surreal Otherworld, a dreamlike other reality that threatens to spill over into our world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of a murder investigation and form a rocky partnership to investigate the events of the game.
 
 **Q: What is a Cinematic Platforming Adventure Game?**
