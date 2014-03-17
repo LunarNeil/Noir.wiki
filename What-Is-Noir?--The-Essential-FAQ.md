@@ -21,5 +21,7 @@ Film Noir was an aesthetic and a point of view, and many people confuse hardboil
 **Q: What is Psychological Horror?**
 Psychological Horror is a subgenre of Horror that aims to create tension by exposing psychological and emotional fears, and focus on the mental conflict that these fears cause.  Commonly including semi-fantastical or supernatural elements, the threats are often hidden so as to allow the piece to remain somewhat realistic and familiar to the audience.  Famous examples of the Psychological Horror genre include such heavyweights as _The Shining_ and _The Silence of the Lambs_ in the film category, and among games the excellent _Amnesia: The Dark Descent_ and the _Silent Hill_ series.
 
+Psychological Horror is a perfect fit because it has a focus on brooding stories that dive into the nature of the mind and the psychology of a person, which is something that Film Noir thrives upon.  It is also an exciting way to keep the player and the character motivated to accomplish the same goals, as survival and exploration work well, and fear of your own mind can help to drive players and characters into situations that they would normally avoid if the threat were purely mundane.
+
 ***
 _[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
