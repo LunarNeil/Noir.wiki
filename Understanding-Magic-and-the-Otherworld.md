@@ -7,7 +7,9 @@ The world of _**Noir**_ has many influences on it to make the game world more ex
 ## _What is the Otherworld?_
 In short: It is a surreal plane of dreamlike reality where perception and thought create physical form.  Independent from the Waking World of our own universe, the Otherworld is accessible through mental projection, but only physically accessible through a small number of gateways.
 
-So here is a small [[FAQ|Otherworld Question Sheet]] about the Otherworld basics to make sure we are all on the same page:
+Here is a [[FAQ|Otherworld Question Sheet]] covering basic questions about the Otherworld.
+
+Below are a series of sections where we dive into major topics.
 
 
 
