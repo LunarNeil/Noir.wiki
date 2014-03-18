@@ -7,7 +7,7 @@ The world of _**Noir**_ has many influences on it to make the game world more ex
 ## _What is the Otherworld?_
 In short: It is a surreal plane of dreamlike reality where perception and thought create physical form.  Independent from the Waking World of our own universe, the Otherworld is accessible through mental projection, but only physically accessible through a small number of gateways.
 
-So here is a small FAQ about the Otherworld basics to make sure we are all on the same page:
+So here is a small [[FAQ|Otherworld Question Sheet]] about the Otherworld basics to make sure we are all on the same page:
 
 **Q: Is the Otherworld a real place, or some kind of Silent Hill mental place?**
 Despite the appearance of it being purely mental, the Otherworld is a real location with very unusual physical rules.  The fact that it is a real location, and that the warping architecture is itself real as well, is more important when confronting the inevitable "is it all a dream" question.  By making it a physical location we can ask different questions than if it is a mental construct location, a dark world, or a _Silent Hill_ subconscious punishment zone.
