@@ -11,20 +11,28 @@ Here is a [[FAQ|Otherworld Question Sheet]] covering basic questions about the O
 
 Below are a series of sections where we dive into major topics.
 
-
-
 ## _The Otherworld as Narrative Device_
-We can understand the Otherworld in two ways: first, a real location in the game, and second, a metaphorical or metaphysical realm used as a mechanism to tell stories within our larger narrative.  The majority of this article will deal with the first sense, that of a real location that the player will seek to understand and predict well enough to navigate it.  The second sense, that of a metaphysical or metaphorical realm designed primarily as a storytelling vehicle, is something that we will talk about here so that it does not dominate discussion elsewhere.
+We can understand the Otherworld in two ways: first, a real location in the game, and second, a metaphorical or metaphysical realm used as a mechanism to tell stories within our larger narrative.  The rest of this article will deal with the Otherworld in a "realistic" sense as a location in the game, but this entry will get the storytelling parts out of the way first.
 
-In the genre of Film Noir you often see the mean streets bumping up against nice, pleasant people in unpleasant ways, but there's always the sense that the underbelly of a city or society is still somehow disconnected from the world the rest of us live in.  The Detective in these stories is usually a good man, or at least the best man in his terrible environment, whose greatest struggles are with his moral compass. Even when he's a dangerous and savory person, like Sam Spade is in _The Maltese Falcon_, he has a code of conduct that keeps him civilized and separate from the human beasts he goes against.
+* **Duality of "Place" is common as a metaphorical tool in Film Noir**
 
-Many times you can see that other world of crime and corruption in the film represented by the dark, brooding city street at night.  It's not a friendly sight. It is the kind of street you only see at night.  That is, in great part, what our Otherworld is.  It is a dreamland held in place by human memory, desire, and perception.  It is a realm limited only by the imagination, including all the greed, hate, lust, loathing and depravity you normally keep hidden behind a facade of constructed civility.  Cities like Paris are beautiful because we made them beautiful, but the mind of a desperate man on the edge of survival is not a beautiful thing.
+In the genre of Film Noir you often see two worlds portrayed.  First is the nice world where nice and decent people live, where it is sunny and the audience is meant to identify with.  The second are the famous "mean streets" of hardboiled fiction, where rough men do the things rough men do, and it is dank and dark and it somehow feels entirely disconnected from the rest of everything.  This dual nature of a single city is part of the larger metaphor of Film Noir works, and our Paris/Otherworld duality is absolutely in line with that.
 
-We can understand the Otherworld in a metaphorical sense as the "personal hell" created by the mind in response to trauma: extreme poverty, depression, violent crime, substance abuse and corruption creates whole other 'worlds' that seem alien to the people who do not "live" there every day.  Most people are not introspective enough to plumb the depths of their own psyche, and none of us can easily see what the world looks like through another's eyes.  The Otherworld is a chance to offer players that, and to open up the minds of the main characters and explore the themes and events of the game (especially Paris) in an allegorical context.
+Film Noir takes this a step further with the extreme kinds of film language they use to divide the mean streets from the nice town.  Film Noir also makes use of the black and white coloring to help accentuate this, with lots of black and shadow to portray the dangerous areas.  These contrasts are very important to creating the potent visual atmosphere that makes these films so popular.
 
-This said, we should not just view it as a metaphorical realm, but also consider it as an actual place within the world of _**Noir**_.  Even if the explanation for any question about how it works could be answered with "it's magic and I don't need to explain anything," we will have a more coherent and engaging narrative if we stretch the suspension of disbelief more gingerly.
+The Otherworld allows us to contrast with Paris on several levels, and establish several kinds of dualities to tell the story: the way Paris exhibits an person's outward control and the Otherworld mirrors an inward turmoil.  The way we see the manufactured beauty and ancient glory of Paris decaying as a new and rough world of chaos and danger is growing into wonderful and terrifying newness.  Deeds versus Desires.  It goes on and on because it is a versatile tool for creating parallels, and that's a great narrative device.
 
-### _The Structure of the Otherworld_
+* **Otherworld as a tool for Character introspection**
+
+We should not simply define the Otherworld as the "personal hell" of a character.  That is too similar to the world of Silent Hill.  It also ignores the fact that the Otherworld does not punish intentionally, nor is it a personal world that others do not experience.  It is not a real tool for self reflection.  However, it can be a way to see the kind of mind the character has.  Just like how the state of their house and clothes can reveal clues to their personality, so would the world they create for themselves.
+
+We can explore those kinds of themes here, especially in a way that we could not in Paris.  Movies and literature make much of revealing the psyche of someone on the edge, and it can be one of the high points of the story when it happens.  Games do not suit the kind of passive observation that is used by other media to achieve the same kinds of awareness.  By turning the introspective aspect into something you achieve during play, we are linking the goals of the narrative and the goals of the game to make both of them more interesting.
+
+* **Otherworld as an allegory for Games**
+
+
+
+## _The Structure of the Otherworld_
 Given the shifting nature of space and reality in the Otherworld it would be tempting to think of it as an endless expanse governed only by the rules of imagination, but that is sloppy and incorrect.  Instead, the structure of the Otherworld exists as a series of higher orders of organization:
 
 * **The Void** is the most fundamental stuff in the Otherworld, a featureless and chaotic nothing that exists beyond the 'stable' realms.  It has no shape or size, as it is the lack of shape or size which makes the void what it is.  Void boils into wisps of luminous aether where it gets too close to physical space.
