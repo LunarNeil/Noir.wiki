@@ -32,3 +32,6 @@ The majority of visitors only manifest as dimly-aware Astral Projections, and do
 
 **Q: Did you just mention Astral Projection?**
 I figured that was not only a very convenient way to explain some things, but it was also a period-appropriate concept for how someone might travel vast distances through time and space.  One notable example of this was John Carter of Mars, who traveled to Mars via Astral Projection rather than something more mundane like a rocketship or a teleportation device.  The idea of including it here can be chalked up to convenience of theme, but I would also like to make a few nods here and there to it being a popular concept used by speculative fiction of the era.  Period-specific cliches are part of the fun of a historical theme.
+
+***
+_[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
