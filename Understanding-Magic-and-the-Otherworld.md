@@ -41,6 +41,8 @@ Specifically, we can look at the way that the major identifiers of societal norm
 Isolation and desperation turns people mean.  They also spawn whole worlds that go all but unseen by the world at large.  This is the time when George Orwell wrote his famous essay "Down and Out in Paris and London" to help publicize the terrors of life at the fringes of society.  The daily misery of these inhuman lives was so profound that people had difficulty believing it was not fiction.  Society still creates hidden "Otherworlds" where the forgotten people go.
 
 ## _The Structure of the Otherworld_
+To the best guess of everyone that has attempted to map it, the Otherworld has flexible spatial relationships to other points within it, and seems to have (at best) a hyperbolic non-Eculidian geometry.  This is a multiplicative effect, making far distances extremely far to the casual observer.  Observing the distance at all can be dangerous to a first-time traveler though.  Guides and transportation are advised.
+
 Given the shifting nature of space and reality in the Otherworld it would be tempting to think of it as an endless expanse governed only by the rules of imagination, but that is sloppy and robs us of some important narrative hooks.  Instead, the structure of the Otherworld exists as a series of higher orders of organization:
 
 * **The Void** is the most fundamental stuff in the Otherworld, a featureless and chaotic nothing that exists beyond the 'stable' realms.  It has no shape or size, as it is the lack of shape or size which makes the void what it is.  Void boils into wisps of luminous aether where it gets too close to physical space.
@@ -57,10 +59,7 @@ These areas are not firmly defined, there are stable areas outside of the Ports 
 
 This has a snowball effect when put to practice: areas of stability display a higher degree of agreement between observers on what was observed, which leads to a more coherent local memory of the area, which leads to greater stability, and so on.  Thus an island of stability grows from a small seed of maintained observation over a long period time.
 
-## _Spatial Relationships in the Otherworld_
-To the best guess of everyone that has attempted to map it, the Otherworld has flexible spatial relationships to other points within it, and seems to have (at best) a hyperbolic non-Eculidian geometry.  This is a multiplicative effect, making far distances extremely far to the casual observer.  Observing the distance at all can be dangerous to a first-time traveler though.  Guides and transportation are advised.
-
-### _The Environment of the Otherworld_
+## _The Environment of the Otherworld_
 The natural matter that makes up the Otherworld is not native to our own universe, nor can the laws of our universe support it if you were to take it here, but mundane material from the Waking World can pass through the gateways into the Otherworld.  Once there, the energic foam of the aether-matter may replicate the matter if given enough time and contact.  It is not surprising that this unique behavior of the Otherverse matter took some time to discover, by which time a great deal of detris (dirt, stones, various forms of trash) had been left to self-propagate.
 
 Atmospheric matter is replicated in a similar, though less striking fashion. The weak gravity of the Otherworld does not hold an atmosphere well, though the Haze does help trap gasses below.  The Haze is denser than air and helps form a cushion between the atmosphere of the Otherworld and the pressureless void beyond.  Predictably the Ports have the greatest atmospheric density, with the Wilds and beyond having much thinner and less healthy air.  Certain areas of the Wilds have become overrun with forestation, which helps create an oxygen-rich environment in those areas with substantial enough material for trees and vegetation to grow in.
