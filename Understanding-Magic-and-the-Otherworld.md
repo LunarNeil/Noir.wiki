@@ -6,10 +6,7 @@ The world of _**Noir**_ has many influences on it to make the game world more ex
 
 What is the Otherworld?
 
-It is a chaotic magical realm of tangible dreams connected to, but otherwise independent from, the Waking World of our own universe.
-
-Pause for sleep--edit in the morning.
-
+In short: It is a surreal plane of dreamlike reality where perception and thought create physical form.  Independent from the Waking World of our own universe, the Otherworld is accessible through mental projection, but only physically accessible through a small number of gateways on Earth.
 
 ## _The Otherworld as Narrative Device_
 We can understand the Otherworld in two ways: first, a real location in the game, and second, a metaphorical or metaphysical realm used as a mechanism to tell stories within our larger narrative.  The majority of this article will deal with the first sense, that of a real location that the player will seek to understand and predict well enough to navigate it.  The second sense, that of a metaphysical or metaphorical realm designed primarily as a storytelling vehicle, is something that we will talk about here so that it does not dominate discussion elsewhere.
