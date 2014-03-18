@@ -14,6 +14,8 @@ Below are a series of sections where we dive into major topics.
 ## _The Otherworld as Narrative Device_
 We can understand the Otherworld in two ways: first, a real location in the game, and second, a metaphorical or metaphysical realm used as a mechanism to tell stories within our larger narrative.  The rest of this article will deal with the Otherworld in a "realistic" sense as a location in the game, but this entry will get the storytelling parts out of the way first.
 
+First things first though: whenever we say we are going to use the Otherworld to "talk" about a subject we want to make sure that _talking_ is the least common way we actually address it.  There are few things less satisfying than a long bit of exposition about some theme the developer cares about.  We want to make sure that when we dive into a subject we are doing it without explaining to the audience how they should feel about the subject.  We can pull every other trick to tell them how we think they should feel about _that moment_ in the story, but we need to trust our players to understand our messages without hand-holding.
+
 * **Otherworld as "Duality of Place" in the Film Noir tradition**
 
 In the genre of Film Noir you often see two worlds portrayed.  First is the nice world where nice and decent people live, where it is sunny and the audience is meant to identify with.  The second are the famous "mean streets" of hardboiled fiction, where rough men do the things rough men do, and it is dank and dark and it somehow feels entirely disconnected from the rest of everything.  This dual nature of a single city is part of the larger metaphor of Film Noir works, and our Paris/Otherworld duality is absolutely in line with that.
@@ -27,10 +29,6 @@ The Otherworld allows us to contrast with Paris on several levels, and establish
 We should not simply define the Otherworld as the "personal hell" of a character.  That is too similar to the world of Silent Hill.  It also ignores the fact that the Otherworld does not punish intentionally, nor is it a personal world that others do not experience.  It is not a real tool for self reflection.  However, it can be a way to see the kind of mind the character has.  Just like how the state of their house and clothes can reveal clues to their personality, so would the world they create for themselves.
 
 We can explore those kinds of themes here, especially in a way that we could not in Paris.  Movies and literature make much of revealing the psyche of someone on the edge, and it can be one of the high points of the story when it happens.  Games do not suit the kind of passive observation that is used by other media to achieve the same kinds of awareness.  By turning the introspective aspect into something you achieve during play, we are linking the goals of the narrative and the goals of the game to make both of them more interesting.
-
-* **Otherworld as a metaphor for Games**
-
-The surreal rules of the Otherworld allow us to paint some fairly broad pictures.  Among those that would be fun to explore is the allegorical representation of the Otherworld as a gaming space.  Games are about understanding strange, often arbitrary rules, accepting ourselves as different people, projecting our fears and hopes into a fictional realm and trying to warp that world to suit our own ends.
 
 * **Otherworld as a metaphor for Identity**
 
