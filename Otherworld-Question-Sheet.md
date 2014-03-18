@@ -1,3 +1,4 @@
+This section is where I will attempt to answer some basic questions before they get asked, so they can be more concisely explained.  This is also a good place to answer questions that have really nothing to do with the larger world of Noir.  Much of the Otherworld exists because it is good for narrative and storytelling purposes and not because there's a particular reason to be.
 
 **Q: Is the Otherworld a real place, or some kind of Silent Hill mental place?**
 Despite the appearance of it being purely mental, the Otherworld is a real location with very unusual physical rules.  The fact that it is a real location, and that the warping architecture is itself real as well, is more important when confronting the inevitable "is it all a dream" question.  By making it a physical location we can ask different questions than if it is a mental construct location, a dark world, or a _Silent Hill_ subconscious punishment zone.
