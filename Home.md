@@ -13,6 +13,7 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 ### **[[How to Play]]**
 
 ### **[[The World of Noir]]**
+* [[Recommended Reading List for Noir]]
 * [[On Writing of Detective Fiction]]
 * [[On Designing Good Adventure Games]]
 * [[Histories: Paris and the Fall of the Republic]]
