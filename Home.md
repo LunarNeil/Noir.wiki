@@ -22,6 +22,8 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 * [[Important People and Places in the Paris of Noir]]
 * [[Important Themes and Narratives in Noir]]
 * [[Understanding Magic and the Otherworld]]
+* [[Understanding the Otherworld]]
+* [[Understanding Magic]]
 * [[The Protagonist Characters]]
 * [[The Main Plot Arc]]
 
