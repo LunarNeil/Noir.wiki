@@ -9,29 +9,6 @@ In short: It is a surreal plane of dreamlike reality where perception and though
 
 So here is a small [[FAQ|Otherworld Question Sheet]] about the Otherworld basics to make sure we are all on the same page:
 
-**Q: Is the Otherworld a real place, or some kind of Silent Hill mental place?**
-Despite the appearance of it being purely mental, the Otherworld is a real location with very unusual physical rules.  The fact that it is a real location, and that the warping architecture is itself real as well, is more important when confronting the inevitable "is it all a dream" question.  By making it a physical location we can ask different questions than if it is a mental construct location, a dark world, or a _Silent Hill_ subconscious punishment zone.
-
-**Q: What is the difference between a real dreamworld and a mental construct?**
-The Otherworld differs from locations like _Silent Hill_ greatly because it is ambivalent to the needs or desires of the character, and does not seek to capture certain individuals or pick specific images to present them with.  In the media where they appear, projections of your mind are cherry-picked images or concepts pulled from your mind in an intentional or subconscious desire to punish, challenge or fulfill some desire of the projector.  Furthermore, those media often give the projector sole access to those images, whereas the Otherworld has one shared reality.
-
-**Q: Is it magic, based on some strange philosophy, or just a blatant plot device?**
-Within the context of the game as a game, it is a blatant plot device.  To the characters it would most accurately be described as a kind of Eldritch alternate dimension.  Human interaction with the Otherworld is often done along lines that prompt claims of "magic" origins, but the magic is merely a human concept run amok.
-
-**Q: What is the Magic of the Otherworld?**
-Magic in the Otherworld, and the "magic" that has seeped its way out into the real world, is a form of memetic structuring which allows the strange behavior of the Otherworld to be given more predictable results.  It is essentially the same thing as the rest of the memetic structuring that goes on, except the reinforcement of magic provokes interactions and effects as well as an alteration of physical space.
-
-**Q: What is Structuring?**
-Memetic structuring is the Developer-side buzzword to explain what happens when the Otherworld is given form.  The Otherworld is a world of great fluidity, but it can be kept in relative stability by giving a large number of observers the same perception of it.  One way to do this is to have an area become highly populated, as a good number of human observers will eventually observe and internalize the image in a consistent manner.  That mental image will help fix the location, even when one observer is no longer local.  Memory is important.  Mechanical observation works to a lesser degree, such as pictures or film, but the observationally intensive process of drawing or painting an environment is more effective.  Writing is also an effective means of structuring an enviroment, especially if the written descriptions are read by a good number of individuals.  Objects that provide structure have greater power the closer they are.
-
-**Q: How does this process work?**
-This process of structuring through shared concepts is the most important aspect of the Otherworld.  Imagine the Otherworld the way it was when you first learned it existed in the game.  What shape did it have?  What experiences would the player have?  Was it a friendly place or a dangerous place?  Those are your first thoughts.  As you read this document you learn more of what I want it to be.  You accept it because you're in an accepting frame of mind, and then the Otherworld in your head changes to be more like the Otherworld in mine.  Eventually we might be able to make the Otherworld in both our minds look basically the same, like it will once players play the game, know the locations we put there, experience the things we put there for them to experience, and so on.  The memetic structuring of the realm is that put into practice: the repeating of an idea until it exists in both minds, allowing the chaotic Otherworld to take the shape agreed-upon or expected-by many different minds.
-
-**Q: Does the Magic of the Otherworld work in the real world?**
-No, but there is a workaround.  The blatant plot device aspect of the Otherworld comes into play here.  The Otherworld must be understood to be a realm realm with its own rules, so we can imagine that a bit of the "stuff" that makes it up is going to retain a little bit of that nature.  Therefore the magic of the Otherworld cannot impact the real world directly, but it can be used on Otherworld "stuff" taken into the real world.  It can also operate to diminished degree on the real world parts that are in direct contact with a gateway to the Otherworld, as there is a bit of bleed over in both directions.  Magic relics or artifacts are good way to help magic practitioners "focus" on something and get some magical effects into the real world.
-
-**Q: What are Magical Artifacts**
-Magic relics or artifacts are bits of Otherworld stuff that are used to perform magic.  The least effective version of this would be a bag of Otherworld dirt or a jar of Otherworld air.  That kind of stuff is already pretending to be dirt or air, which means it is tied up in a concept already, and not a terribly useful one.  Naturally formed artifacts that have seemingly impossible structures are more valuable, as are intentionally created relics invested with the concept of magical potency.
 
 
 ## _The Otherworld as Narrative Device_
