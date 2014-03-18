@@ -14,7 +14,7 @@ Below are a series of sections where we dive into major topics.
 ## _The Otherworld as Narrative Device_
 We can understand the Otherworld in two ways: first, a real location in the game, and second, a metaphorical or metaphysical realm used as a mechanism to tell stories within our larger narrative.  The rest of this article will deal with the Otherworld in a "realistic" sense as a location in the game, but this entry will get the storytelling parts out of the way first.
 
-* **Duality of "Place" is common as a metaphorical tool in Film Noir**
+* **Otherworld as "Duality of Place" in the Film Noir tradition**
 
 In the genre of Film Noir you often see two worlds portrayed.  First is the nice world where nice and decent people live, where it is sunny and the audience is meant to identify with.  The second are the famous "mean streets" of hardboiled fiction, where rough men do the things rough men do, and it is dank and dark and it somehow feels entirely disconnected from the rest of everything.  This dual nature of a single city is part of the larger metaphor of Film Noir works, and our Paris/Otherworld duality is absolutely in line with that.
 
@@ -22,15 +22,25 @@ Film Noir takes this a step further with the extreme kinds of film language they
 
 The Otherworld allows us to contrast with Paris on several levels, and establish several kinds of dualities to tell the story: the way Paris exhibits an person's outward control and the Otherworld mirrors an inward turmoil.  The way we see the manufactured beauty and ancient glory of Paris decaying as a new and rough world of chaos and danger is growing into wonderful and terrifying newness.  Deeds versus Desires.  It goes on and on because it is a versatile tool for creating parallels, and that's a great narrative device.
 
-* **Otherworld as a tool for Character introspection**
+* **Otherworld as a Gameified vehicle for Character Introspection**
 
 We should not simply define the Otherworld as the "personal hell" of a character.  That is too similar to the world of Silent Hill.  It also ignores the fact that the Otherworld does not punish intentionally, nor is it a personal world that others do not experience.  It is not a real tool for self reflection.  However, it can be a way to see the kind of mind the character has.  Just like how the state of their house and clothes can reveal clues to their personality, so would the world they create for themselves.
 
 We can explore those kinds of themes here, especially in a way that we could not in Paris.  Movies and literature make much of revealing the psyche of someone on the edge, and it can be one of the high points of the story when it happens.  Games do not suit the kind of passive observation that is used by other media to achieve the same kinds of awareness.  By turning the introspective aspect into something you achieve during play, we are linking the goals of the narrative and the goals of the game to make both of them more interesting.
 
-* **Otherworld as an allegory for Games**
+* **Otherworld as a metaphor for Games**
 
+The surreal rules of the Otherworld allow us to paint some fairly broad pictures.  Among those that would be fun to explore is the allegorical representation of the Otherworld as a gaming space.  Games are about understanding strange, often arbitrary rules, accepting ourselves as different people, projecting our fears and hopes into a fictional realm and trying to warp that world to suit our own ends.
 
+* **Otherworld as a metaphor for Identity**
+
+The way that the world is defined by perceptions is mirrored in the inhabitants.  What happens to a place when it is ignored for a long time?  It becomes a forgotten place, and as it decays out of memory it decays out of reality, and takes on a strange new character.  What happens to a person when they are ignored?  They become a forgotten person, and they decay as well.  This is a very topical theme for the 30's and still a good one for storytelling today.
+
+It also allows us to dive into the obviously huge target that the story paints by having people of color in a time when they were actively being denied rights and discriminated against.  Identity is surely going to be a huge aspect of the over-arching narrative or meta-narrative, and the Otherworld is the best place for those kinds of subtexts to come up in visual ways.  Rather than attack this hamfistedly in Paris we can explore it more thoroughly in the Otherworld.
+
+Specifically, we can look at the way that the major identifiers of societal norms help to exclude others, and create their own separate worlds.  Ghettos and slums are places where the poor and the unwanted are put in order to isolate them from the rest of the world, and though these may not become "mean streets" on their own they can become meaner the longer they are kept aside.  Isolation and desperation turns people mean.
+
+They also spawn whole worlds that go all but unseen by the world at large.  This is the time when George Orwell wrote his famous essay "Down and Out in Paris and London" to help publicize the terrors of life at the fringes of society.  The daily misery of these inhuman lives was so profound that people had difficulty believing it was not fiction.  Society still creates hidden "Otherworlds" where the forgotten people go.
 
 ## _The Structure of the Otherworld_
 Given the shifting nature of space and reality in the Otherworld it would be tempting to think of it as an endless expanse governed only by the rules of imagination, but that is sloppy and incorrect.  Instead, the structure of the Otherworld exists as a series of higher orders of organization:
