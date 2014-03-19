@@ -14,6 +14,7 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 
 ### **[[The World of Noir]]**
 * [[Recommended: Books, Movies, Games and Music for Noir Development]]
+* [[Recommended: Articles on Game Design for Noir Development]]
 * [[On Writing of Detective Fiction]]
 * [[On Designing Good Adventure Games]]
 * [[Histories: Paris and the Fall of the Republic]]
