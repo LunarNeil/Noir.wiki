@@ -16,6 +16,7 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 * [[Recommended: Books, Movies, Games and Music for Noir Development]]
 * [[Recommended: Articles on Game Design for Noir Development]]
 * [[On Writing of Detective Fiction]]
+* [[On Using the Film Noir Genre]]
 * [[On Designing Good Adventure Games]]
 * [[Histories: Paris and the Fall of the Republic]]
 * [[Histories: Scandals and Riot of February 6]]
