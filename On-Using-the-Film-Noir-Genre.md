@@ -1,0 +1,3 @@
+> _"In Dark City I say Noir is a cycle of films released between 1940 and 1959. This does not solve the problem of identifying which films are and which aren't Noirs. When it comes to that, I am not a "strict constructionist. Most Noirs contain an element of crime but they are not all crime movies. Many great Noirs are drenched with stylistic characteristics, as are a lot of others. But style is only part of the story. The darkness of Noir is also very much a depiction of the dark side of life and society. Noir thematics play out in a variety of ways, but the darkness is always present in the script and in the conception of characters."_
+>
+> **_Spencer Selby_**
