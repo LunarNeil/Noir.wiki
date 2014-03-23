@@ -33,5 +33,6 @@ Other games use this kind of a mechanic in a sloppy or accidental manner, like L
 > _"The hearing aid (turned off so there is no sound but only visuals on the screen) defines the sensual aspect of film art as form, as opposed to content. The viewer's attention is directed to the form-content polarity because it holds a special significance for the Film Noir. The cynical content of these films often seemed to be overbalanced by an aesthetic formal beauty which encompassed intricate narrative structures, expressionistic visuals, and audacious musical soundtracks . . . By accentuating the formal aspects of the medium, the ugliness of the society could be conveyed with a stunning beauty that transformed its grim reality into stylized art."_
 >
 > **_Spencer Selby_**
+***
 
 Basically, the best thing we can do for a Film Noir game is to tread lightly, and think about why these techniques were used, and what they were supposed to make the audience feel.  We want to evoke the same feelings, but we have to do it from the perspective of a "save and reload" game world and a huge amount of interaction between the setting and the viewer.  Game Noir will need to work differently than film, but I think we've got this in the bag.
