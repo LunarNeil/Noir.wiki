@@ -27,6 +27,7 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 * [[Understanding Magic]]
 * [[The Protagonist Characters]]
 * [[The Main Plot Arc]]
+* [[Kickstarter Ideas]]
 
 ### **[[Under the Hood]]**
 * [[Plot Generator: Procedural Story Generation]]
