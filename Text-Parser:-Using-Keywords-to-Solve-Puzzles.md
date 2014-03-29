@@ -10,5 +10,14 @@ I go back and forth on Parsers.  For the people who don't know this old mechanic
 * On the other hand, nothing feels better than using a clue you wrote down yourself, without the game prompting you to or holding your hand.  Text parsers allow players a tremendous amount of control, and reward them for the kinds of deductive reasoning and attention to detail that mysteries thrive upon.
 
 Using a text parser has to be done carefully, in full appreciation of both the benefits and the handicaps that they entail.  Implementing it as a half-measure will only make the parser feel like an unnecessary addition, but relying on players to wrestle with complex parser lingo will make the game a nightmare.
+
+## _Why Use Parser?_
+Using a text parser will unify a number of mechanical questions, such as:
+* How do players choose dialog topics in a system without dialog trees?
+* How do players convert character observations into a Clue object?
+* How do players provide meaningful input into the Clue connections and denouement moments?
+
+Using the parser lets us do all of these things the same way, which reinforces player behavior.  It also makes the game much more dependent upon player activity for the main fun parts, which is fun.  Player control and the actual creativity of solving mysteries with clues will make Noir a much more engaging experience than other, bigger, and more expensive games can do with traditional mechanics.
+
 ***
 _[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
