@@ -1,10 +1,12 @@
 If we have a Text Parser, it will be designed to use single words as keywords to solve puzzles (ie, to give a password) or to open specific conversation topics.  The use of a parser is controversial, and it is not easy to create a fun parser.  However, they are very effective at reducing the "Multiple Choice Answer" style of problem solving that so often makes it stupidly easy.
 
 ## _Strengths and Weaknesses of Text Parsers_
-Parsers are very useful for starting conversations with other characters, as they allow us to ask the character a question without needing the player to earn a verb or a dialog topic first.  If you want to ask someone about something, but that topic has not yet been added to your notepad, you would not be able to ask them.  This is a perennial problem for all systems aside from the per-character Dialog Trees used by Bioware games.  But those systems are clunky enough that the negatives of using it outweighs the positives of ease.
+I go back and forth on Parsers.  For the people who don't know this old mechanic very well, text parsers are essentially simple text editors that allow players to write in phrases or keywords.  Like everything, they have both good and bad points.
 
-So the text parser solves that problem.  Personally, I like the idea of an effective Parser.  But I think the amount of effort required to make an effective text parser that does the job adequately could be better applied to finding alternatives to a text parser for the solutions it is best at.  We are sure to be able to find ways of insuring that players do not need to work hard to earn sensible dialog topics.  Effective clue generation should accomplish this.  We should also always include enough "obvious" questions that the player has no reason to feel frustrated at the need to unlock a dialog option.
+Nothing is worse than trying to "TAKE POTION" when the parser wanted you to "GET POTION."  Or it would let you TAKE or GET, but wanted you to call it a BOTTLE, leading you to believe the potion wasn't a real object and you bang your head against the wall without being able to progress.
 
+On the other hand, nothing feels better than using a clue you wrote down yourself, without the game prompting you to or holding your hand.  Text parsers allow players a tremendous amount of control, and reward them for the kinds of deductive reasoning and attention to detail that mysteries thrive upon.
 
+Using a text parser has to be done carefully, in full appreciation of both the benefits and the handicaps that they entail.  Implementing it as a half-measure will only make the parser feel like an unnecessary addition, but relying on players to wrestle with complex parser lingo will make the game a nightmare.
 ***
 _[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
