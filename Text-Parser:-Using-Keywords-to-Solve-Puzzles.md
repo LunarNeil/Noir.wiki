@@ -1,4 +1,4 @@
-If we have a Text Parser, it will be designed to use single words as keywords to solve puzzles (ie, to give a password) or to open specific conversation topics.  The use of a parser is controversial, and it is not easy to create a fun parser.  However, they are very effective at reducing the "Multiple Choice Answer" style of problem solving that so often makes it stupidly easy.
+If we have a Text Parser, it will be designed to use single words as keywords to solve puzzles (ie, to give a password) or to open specific conversation topics.  The use of a parser is controversial, and it is not easy to create a fun parser.  However, they are very effective at reducing the "Multiple Choice Answer" style of problem solving that so often makes it stupidly easy.  Parsers are also a good way to integrate text-based interactions, as it puts text back into the "game" space as something that can be manipulated in the game.
 
 They are also a throwback to the old generation of games, and may trigger some nostalgic feelings.
 
