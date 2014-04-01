@@ -1,11 +1,11 @@
-The game is not entirely about detectives and mysteries, but before the player can fulfill any of their [[Needs|Maslow's Hierarchy of Gaming Needs]] they are going to have to figure out where they should go, what they should be looking for, and who they can trust.  It is also really important to the story that the player learn about what is going on out there, as dirty deeds and double-crosses feature heavily into the several genres that the game is based on.
+The game is mostly about detectives and mystery solving, but before the player can fulfill any of their [[Needs|Maslow's Hierarchy of Gaming Needs]] they are going to have to figure out where they should go, what they should be looking for, and who they can trust.  It is also really important to the story that the player learn about what is going on out there, as dirty deeds and double-crosses feature heavily into the several genres that the game is based on.
 
 One of the biggest selling points for our players is that we're going to actually given them a chance to do some detective work without the game holding their hand the entire way.  There is zero reason for a player to find every clue, especially if they can still solve the mystery with only one fifth of the available clues.  By the law of averages we're going to have different people find different clues and follow them up different ways.  By scattering the world with fair but not-telegraphed clues, not automatically connecting the dots for the players, and not automatically steering them where we want them to go, people will feel much more clever and way more like a detective.  Harder, shorter episodes are the way to go.
 
 The way you discover this hidden information is by using the **Investigation and Clue Research** mechanics.
 
 ##_Investigation_
-The main reason players want to investigate an area, interrogate an individual, or just snoop around is to collect [[Clues]] about a mystery you're running down. Clues are little hints about the things out there that you can discover, but usually not the things themselves.  Big important things are rarely going to be conventional clues.  Clues can be thought of as molecular building blocks of a larger and more complex plot element, something which the clue article itself will go into more depth about.
+The main reason players want to investigate an area, interrogate an individual, or just snoop around is to collect [[Clues]] about a mystery you're running down. Clues are little pieces of a bigger picture, and rarely anything of major consequence on their own.  Most clues are physical objects of some sort, or can be given a physical representation via the Notebook or the Camera tool.  
 
 > **_Developer Note:_**
 
