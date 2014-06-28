@@ -12,6 +12,9 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 
 ### **[[How to Play]]**
 
+### **[[The Story of Noir]]**
+* [[The Seven Step Breakdown: The Whole Story Overviewed]]
+
 ### **[[The World of Noir]]**
 * [[Recommended: Books, Movies, Games and Music for Noir Development]]
 * [[Recommended: Articles on Game Design for Noir Development]]
