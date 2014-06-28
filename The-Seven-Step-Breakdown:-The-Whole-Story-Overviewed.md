@@ -15,6 +15,6 @@ The Seven Key Steps of Story Structure is a broad breakdown of major story eleme
 * Battle: _skip_
 * Psychological Revelation: Justine and Virgil realize they need each other, and need the assistance of their friends, and that they have something worth fighting for.  They let go of their mistrusts and allow themselves to be aided, loved, and to love each other.  They can now move on from their pasts and create meaningful lives.
 * Moral Revelations: Justine and Virgil reach their moral self-revelation earlier on than their psychological self-revelation, which allows them to come together.
-  * Justine realizes that she is happiest when she is herself, which requires trust and love from others.  To be trustworthy she must stop mistreating others and hope that love can last.
-  * Virgil discovers that his honor is abusive, and makes it impossible to create real justice.  To find fairness and goodness in the world requires trusting the goodness in others.
+  * Justine realizes that she is happiest when she is herself, which requires trust and love from others.  To be trustworthy she must stop mistreating others and believe that love actually can last.
+  * Virgil discovers that his honor is abusive, and makes it impossible to create real justice or find happiness.  To find fairness and goodness in the world requires trusting the goodness in others.
 * New Equilibrium: The heroes, having found each other and able to form meaningful relationships with other people, rejoin the world and leave Paris.  The pair who once thought only of each other now look for what is best for the both of them, and for the world, and try to create a positive legacy with their lives.
