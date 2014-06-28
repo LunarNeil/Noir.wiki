@@ -1,6 +1,6 @@
 The Seven Key Steps of Story Structure is a broad breakdown of major story elements.  Understanding the Seven Step Structure of Noir as a whole allows each chapter to fit into a larger thematic and storytelling context.  The story will be told through individual episodes, each of which has their own story structure, but the big picture will unite the entire series into a single story.
 
-## _Noir: Dark Nights in the City of Lights, collected stories_
+## _Noir: Dark Nights in the City of Lights_
 
 * Main Protagonists: Justine and Virgil
 * Personal Weaknesses: Justine and Virgil both suffer from the same personal weaknesses.  Most importantly, they are insecure, isolated emotionally, and have no trust in others or societies.  These combine to a crippling central weakness, a lack of forgiveness.  This gives them a number of secondary weaknesses: they resort to violence or trickery to get what they want, and have a narrow, small, and short-term worldview that puts their own interests first.  Their lives to this point has left them weakened internally as well: they are desperate for change, do not love themselves, and lack appropriate self control.
