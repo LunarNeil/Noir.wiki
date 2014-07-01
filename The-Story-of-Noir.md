@@ -8,28 +8,29 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 
 ## _Noir: Dark Nights in the City of Lights_
 
-* **Main Protagonists for the Series:** Justine and Virgil
+* **Main Protagonists for the Series:** Justine Ledoux and Virgil Washington.
 
 #### 1: Plot Frame
 * **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world, and only by breaking through to establish a bond with others will they be able to be happy.
-* **Psychological Needs:** To learn to trust and have faith in the goodness of others, to believe in the capacity to love another, to forgive and let go of the past.
-* **Moral Needs:** Justine and Virgil have different moral needs because they redirect their weaknesses in different ways.
-  * Justine manipulates others to make her life more comfortable, and feels smug at the ease of it.  She sabotages every possible friendship or love and derides affection as a weakness, while desperately needing someone to love and accept her.  She needs to stop using people for money and pleasure, and to stop abandoning allies when she begins to care for them, or punishing others for reaching out to her.
-  * Virgil is relentless in pursuing and punishing those who fall below his code of honor, and feels superior because of the abuse he has taken in defense of others.  He escalates situations and causes violence by expecting violence, and always throws the first punch.  He needs to lower his guard, seek justice and not vengeance, and form relationships based on trust and care instead of security.
-* **Initial Goal:** Justine wants to gain a fortune.  Virgil wants to have Justine arrested.
-* **Initial Error:** They believe they can simply hide from the world, erase the past, and create an invented persona which will change who they really are.
-* **Initial Problems:** At the beginning of the first episode, Justine has the problem of being broke, desperate, and caught up in the middle of terrible crimes.  Her story is what thrusts the two of them together and starts their adventures.
+* **Initial Desire:** Justine wants to gain a fortune.  Virgil wants to have Justine arrested.
+* **Initial Error:** Justine thinks all a winner needs is herself, and other people will only hold her down.
+* **Initial Conflict:** At the beginning of the first episode, Justine has the problem of being broke, desperate, and caught up in the middle of terrible crimes.  Her story is what thrusts the two of them together and starts their adventures.
 
 #### 2: Ghost and Story World
 * **The Ghosts of the Past:** Virgil and Justine have had their faith in others shattered by previous events.  Justine has been hurt by love and learned to use others before she can be used by them, and Virgil had fought for a country that hates him for his color.  They believe that people forsake you when they no longer need you.  Human kindness is a fleeting and illusory thing.
 * **Story World of Reality:** The heart of France in the 1930's is Paris, a city with a beautiful exterior and a rotten soul.  Paris is fractured down to the very foundations, with only a dictatorial police force keeping the peace and protecting the aging marble facades of the city.  This control is exerted at the cost of the people, who war among each other and lose more of their collective faith every day.  France builds walls and fortifications to keep out the world, but these walls will ultimately prove useless against a loss of spirit.
 * **Story World of Dreams:** Mirrored alongside the real world is the world of dreams and desires, a world of contradictory isolation and integration.  This world symbolizes the unbreakable bond between the community of humanity and our human world, and demonstrates the corruption of community that the world and the heroes are experiencing.
 
-#### 3: Critical Weakness
+#### 3: Critical Weakness and Needs
 * **Critical Weakness:** _skip_
+* **Psychological Needs:** To learn to trust and have faith in the goodness of others, to believe in the capacity to love another, to forgive and let go of the past.
+* **Moral Needs:** Justine and Virgil have different moral needs because they redirect their weaknesses in different ways.
+  * Justine manipulates others to make her life more comfortable, and feels smug at the ease of it.  She sabotages every possible friendship or love and derides affection as a weakness, while desperately needing someone to love and accept her.  She needs to stop using people for money and pleasure, and to stop abandoning allies when she begins to care for them, or punishing others for reaching out to her.
+  * Virgil is relentless in pursuing and punishing those who fall below his code of honor, and feels superior because of the abuse he has taken in defense of others.  He escalates situations and causes violence by expecting violence, and always throws the first punch.  He needs to lower his guard, seek justice and not vengeance, and form relationships based on trust and care instead of security.
 
 #### 4: Inciting Event
-* **Inciting Event:** Justine and Virgil join forces to discover who was behind the crime, and why they tried to frame Justine for it.
+* **Inciting Event:** The relentless detective with contacts all over Paris becomes an ally, and promises to protect Justine until they find who framed her for murder.  The police no longer consider her a suspect.  Justine believes she has been saved, but in truth has stepped into an even more dangerous world.
+
 ### 5: Motive, Desire, and Moral Opportunity
 * **Motive:** _skip_
 * **Desire:** To solve the mystery, which is a goal that naturally repeats with each episode.
