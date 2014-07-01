@@ -18,15 +18,17 @@ Each Episode will also include a number of other lists, summaries, and breakdown
   * Virgil is relentless in pursuing and punishing those who fall below his code of honor, and feels superior because of the abuse he has taken in defense of others.  He escalates situations and causes violence by expecting violence, and always throws the first punch.  He needs to lower his guard, seek justice and not vengeance, and form relationships based on trust and care instead of security.
 * **Initial Goal:** Justine wants to gain a fortune.  Virgil wants to have Justine arrested.
 * **Initial Error:** They believe they can simply hide from the world, erase the past, and create an invented persona which will change who they really are.
+* **Initial Problems:** At the beginning of the first episode, Justine has the problem of being broke, desperate, and caught up in the middle of terrible crimes.  Her story is what thrusts the two of them together and starts their adventures.
 
 #### 2: Ghost and Story World
 * **The Ghosts of the Past:** Virgil and Justine have had their faith in others shattered by previous events.  Justine has been hurt by love and learned to use others before she can be used by them, and Virgil had fought for a country that hates him for his color.  They believe that people forsake you when they no longer need you.  Human kindness is a fleeting and illusory thing.
 * **Story World of Reality:** The heart of France in the 1930's is Paris, a city with a beautiful exterior and a rotten soul.  Paris is fractured down to the very foundations, with only a dictatorial police force keeping the peace and protecting the aging marble facades of the city.  This control is exerted at the cost of the people, who war among each other and lose more of their collective faith every day.  France builds walls and fortifications to keep out the world, but these walls will ultimately prove useless against a loss of spirit.
 * **Story World of Dreams:** Mirrored alongside the real world is the world of dreams and desires, a world of contradictory isolation and integration.  This world symbolizes the unbreakable bond between the community of humanity and our human world, and demonstrates the corruption of community that the world and the heroes are experiencing.
-### 3: Critical Weakness and Kick-Off Problems
+
+#### 3: Critical Weakness
 * **Critical Weakness:** _skip_
-* **Kick-Off Problems:** At the beginning of the first episode, Justine has the problem of being broke, desperate, and caught up in the middle of terrible crimes.  Her story is what thrusts the two of them together and starts their adventures.
-### 4: Inciting Event
+
+#### 4: Inciting Event
 * **Inciting Event:** Justine and Virgil join forces to discover who was behind the crime, and why they tried to frame Justine for it.
 ### 5: Motive, Desire, and Moral Opportunity
 * **Motive:** _skip_
