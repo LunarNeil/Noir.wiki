@@ -9,7 +9,9 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 ## _Noir: Dark Nights in the City of Lights_
 
 * **Main Protagonists for the Series:** Justine and Virgil
+
 ### 1: Plot Frame: Hidden Revelation, Exposed Needs, Initial Desire, Initial Error
+
 * **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world, and only by breaking through to establish a bond with others will they be able to be happy.
 * **Psychological Needs:** To learn to trust and have faith in the goodness of others, to believe in the capacity to love another, to forgive and let go of the past.
 * **Moral Needs:** Justine and Virgil have different moral needs because they redirect their weaknesses in different ways.
