@@ -13,7 +13,7 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 #### 1: Plot Frame
 * **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world, and only by breaking through to establish a bond with others will they be able to be happy.
 * **Initial Desire:** Justine wants to gain a fortune.  Virgil wants to have Justine arrested.
-* **Initial Error:** Justine thinks all a winner needs is herself, and other people will only hold her down.
+* **Initial Error:** The story begins with Justine as the protagonist, and Virgil as her main opponent, so the error is hers.  Justine thinks all a winner needs is herself, and other people will only hold her down.
 * **Initial Conflict:** At the beginning of the first episode, Justine has the problem of being broke, desperate, and caught up in the middle of terrible crimes.  Her story is what thrusts the two of them together and starts their adventures.
 
 #### 2: Ghost and Story World
@@ -29,22 +29,26 @@ Each Episode will also include a number of other lists, summaries, and breakdown
   * Virgil is relentless in pursuing and punishing those who fall below his code of honor, and feels superior because of the abuse he has taken in defense of others.  He escalates situations and causes violence by expecting violence, and always throws the first punch.  He needs to lower his guard, seek justice and not vengeance, and form relationships based on trust and care instead of security.
 
 #### 4: Inciting Event
-* **Inciting Event:** The relentless detective with contacts all over Paris becomes an ally, and promises to protect Justine until they find who framed her for murder.  The police no longer consider her a suspect.  Justine believes she has been saved, but in truth has stepped into an even more dangerous world.
+* **Inciting Event:** The relentless detective with contacts all over Paris becomes an ally, and promises to protect Justine until they find who framed her for murder.  The police no longer consider her a suspect.  Justine realizes she needs Virgil's assistance and believes she has been saved, but in truth has stepped into an even more dangerous adventure.
 
-### 5: Motive, Desire, and Moral Opportunity
-* **Motive:** _skip_
-* **Desire:** To solve the mystery, which is a goal that naturally repeats with each episode.
-* **Moral Opportunity:** _skip_
-### 6: Allies
+#### 5: Motivation, Desire, and Moral Opportunity
+* **Motive:** Money and Revenge against the unknown opponent, with Virgil's payment coming from Justine's supposed fortune.
+* **Desire:** To solve the mystery, which is a goal that naturally repeats with each episode to follow.
+* **Moral Opportunity:** Justine has an opportunity to deal honestly with Virgil at the beginning of their relationship, but lies to him instead.
+
+#### 6: Allies
 * **Major Allies:** Arkady and Marcel are major allies that the heroes share.  Arkady is the main ally for their forays into the dream world, and Marcel is an ally who aids them in the real world of Paris.  Both these allies act as opponents within the core heroic "group" that they form, helping to push the protagonists in the direction of growth.
 * **Minor Allies:** _skip_
 * **Temporary Allies:** During each individual story of the major plot Justine and Virgil gain short-term allies who part ways once the story ends.
-### 7: Mystery and Opponent
+
+#### 7: Mystery and Opponent
 * **Mystery:** _skip_
 * **Opponents:** Some bad person who wants to impose meaning, devalue human life, create their own community, and have their version of reality be believed in.
-### 8: Fake-Ally Opponent
+
+#### 8: Fake-Ally Opponent
 * **Fake-Ally Opponent:** _skip_
-### 9: First Revelation and Decision: Changed Desire and Motive
+
+#### 9: First Revelation and Decision: Changed Desire and Motive
 * **Revelation:** _skip_
 * **Decision:** _skip_
 * **Changed Desire:** _skip_
