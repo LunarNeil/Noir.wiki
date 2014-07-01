@@ -9,14 +9,41 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 ## _Noir: Dark Nights in the City of Lights_
 
 * **Main Protagonists for the Series:** Justine and Virgil
-* **Personal Weaknesses at the beginning of the Series:** Justine and Virgil both suffer from the same personal weaknesses.  Most importantly, they are insecure, isolated emotionally, and have no trust in others or societies.  These combine to a crippling central weakness, a lack of forgiveness.  This gives them a number of secondary weaknesses: they resort to violence or trickery to get what they want, and have a narrow, small, and short-term worldview that puts their own interests first.  Their lives to this point has left them weakened internally as well: they are desperate for change, do not love themselves, and lack appropriate self control.
-* **Psychological Needs:** Both need to learn trust others enough to open up emotionally, live confidently as themselves, and accept the possibility of human goodness.  This will also address their crippling central weaknesses by allowing them to forgive others, a key component of being able to address the negative feelings and emotions that come from being mistreated in the past.
+### 1: Plot Frame: Hidden Revelation, Exposed Needs, Initial Desire, Initial Error
+* **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world, and only by breaking through to establish a bond with others will they be able to be happy.
+* **Psychological Needs:** To learn to trust and have faith in the goodness of others, to believe in the capacity to love another, to forgive and let go of the past.
 * **Moral Needs:** Justine and Virgil have different moral needs because they redirect their weaknesses in different ways.
-  * Justine exploits other people, especially men, for money and for fun.  Her moral need is to stop using people and treating others like expendable, forgettable resources.
-  * Virgil is heartless in pursuing and punishing the fallen "Good People" according to his code of honor.  His moral need is to overcome this merciless sense of justice.
+  * Justine manipulates others to make her life more comfortable, and feels smug at the ease of it.  She sabotages every possible friendship or love and derides affection as a weakness, while desperately needing someone to love and accept her.  She needs to stop using people for money and pleasure, and to stop abandoning allies when she begins to care for them, or punishing others for reaching out to her.
+  * Virgil is relentless in pursuing and punishing those who fall below his code of honor, and feels superior because of the abuse he has taken in defense of others.  He escalates situations and causes violence by expecting violence, and always throws the first punch.  He needs to lower his guard, seek justice and not vengeance, and form relationships based on trust and care instead of security.
+* **Initial Goal:** Justine wants to gain a fortune.  Virgil wants to have Justine arrested.
+* **Initial Error:** They believe they can simply hide from the world, erase the past, and create an invented persona which will change who they really are.
+### 2: Ghost and Story World
+* **The Ghosts of the Past:** Virgil and Justine have had their faith in others shattered by previous events.  Justine has been hurt by love and learned to use others before she can be used by them, and Virgil had fought for a country that hates him for his color.  They believe that people forsake you when they no longer need you.  Human kindness is a fleeting and illusory thing.
+* **Story World of Reality:** The heart of France in the 1930's is Paris, a city with a beautiful exterior and a rotten soul.  Paris is fractured down to the very foundations, with only a dictatorial police force keeping the peace and protecting the aging marble facades of the city.  This control is exerted at the cost of the people, who war among each other and lose more of their collective faith every day.  France builds walls and fortifications to keep out the world, but these walls will ultimately prove useless against a loss of spirit.
+* **Story World of Dreams:** Mirrored alongside the real world is the world of dreams and desires, a world of contradictory isolation and integration.  This world symbolizes the unbreakable bond between the community of humanity and our human world, and demonstrates the corruption of community that the world and the heroes are experiencing.
+### 3: Critical Weakness and Kick-Off Problems
+* **Critical Weakness:** _skip_
 * **Kick-Off Problems:** At the beginning of the first episode, Justine has the problem of being broke, desperate, and caught up in the middle of terrible crimes.  Her story is what thrusts the two of them together and starts their adventures.
-* **Audience-Identified Desires:** Justine and Virgil must work together to solve mysteries.
+### 4: Inciting Event
+* **Inciting Event:** Justine and Virgil join forces to discover who was behind the crime, and why they tried to frame Justine for it.
+### 5: Motive, Desire, and Moral Opportunity
+* **Motive:** _skip_
+* **Desire:** To solve the mystery, which is a goal that naturally repeats with each episode.
+* **Moral Opportunity:** _skip_
+### 6: Allies
+* **Major Allies:** Arkady and Marcel are major allies that the heroes share.  Arkady is the main ally for their forays into the dream world, and Marcel is an ally who aids them in the real world of Paris.  Both these allies act as opponents within the core heroic "group" that they form, helping to push the protagonists in the direction of growth.
+* **Minor Allies:** _skip_
+* **Temporary Allies:** During each individual story of the major plot Justine and Virgil gain short-term allies who part ways once the story ends.
+### 7: Mystery and Opponent
+* **Mystery:** _skip_
 * **Opponents:** Some bad person who wants to impose meaning, devalue human life, create their own community, and have their version of reality be believed in.
+### 8: Fake-Ally Opponent
+* **Fake-Ally Opponent:** _skip_
+### 9: First Revelation and Decision: Changed Desire and Motive
+* **Revelation:** _skip_
+* **Decision:** _skip_
+* **Changed Desire:** _skip_
+* **Changed Motive:** _skip_
 * **Opponent-Defeating Plan:** The recurring plan for victory is to follow the clues, in the real world and dream world, until they uncover some truths.
 * **Battle:** _skip_
 * **Moral Revelations:** Justine and Virgil reach their moral self-revelation earlier on than their psychological self-revelation, which allows them to come together.
