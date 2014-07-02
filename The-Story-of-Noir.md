@@ -41,7 +41,7 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 
 #### 7: Mystery and Opponents
 * **Mystery:** _skip_
-* **Main Opponent:** Justine frames this story more perfectly than Virgil, so the main opponent they face is just barely more related to Justine.  The ancient head of the Sauveterre family...
+* **Main Opponent:** Justine frames this story more perfectly than Virgil, so the main opponent they face is just barely more related to Justine.  The ancient head of the Sauveterre family is a witch-like monstrosity that has endured for hundreds of years, possessed of great powers and a
 * **Opponent Web**
 
 Some bad person who wants to impose meaning, devalue human life, create their own community, and have their version of reality be believed in.
