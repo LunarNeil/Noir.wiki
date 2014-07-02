@@ -20,9 +20,9 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Story World of Dreams:** Mirrored alongside the real world is the world of dreams and desires, a world of contradictory isolation and integration.  This world symbolizes the unbreakable bond between the community of humanity and our human world, and demonstrates the corruption of community that the world and the heroes are experiencing.
 
 #### 3: Critical Weakness and Needs
-* **Critical Weakness:** _skip_
+* **Critical Weakness:** Justine and Virgil suffer from critical blind-spots in their reasoning because they believe in redemption through reinvention, and also that meaning and value can be found in material things, or physical space.  They lie to themselves or seek things to change themselves, all while ignoring the things that make them who they are.  They even forget their own past, or misinterpret it, and are almost oblivious to the changes in the world around them.  The idea that you can simply put on a new identity to change your reality is a critical weakness related to their shared quest for money, escape, or isolation.  This is a mundane flaw (an Achilles Heel) that allows the main opponent to open up their defenses.
 * **Psychological Needs:** To learn to trust and have faith in the goodness of others, to believe in the capacity to love another, to forgive and let go of the past.
-* **Moral Needs:** Justine and Virgil have different moral needs because they redirect their weaknesses in different ways.
+* **Moral Needs:** Justine and Virgil hurt others in different ways because they redirect their weaknesses differently.
   * Justine manipulates others to make her life more comfortable, and feels smug at the ease of it.  She sabotages every possible friendship or love and derides affection as a weakness, while desperately needing someone to love and accept her.  She needs to stop using people for money and pleasure, and to stop abandoning allies when she begins to care for them, or punishing others for reaching out to her.
   * Virgil is relentless in pursuing and punishing those who fall below his code of honor, and feels superior because of the abuse he has taken in defense of others.  He escalates situations and causes violence by expecting violence, and always throws the first punch.  He needs to lower his guard, seek justice and not vengeance, and form relationships based on trust and care instead of security.
 
@@ -39,9 +39,12 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Minor Allies:** _skip_
 * **Temporary Allies:** During each individual story of the major plot Justine and Virgil gain short-term allies who part ways once the story ends.
 
-#### 7: Mystery and Opponent
+#### 7: Mystery and Opponents
 * **Mystery:** _skip_
-* **Opponents:** Some bad person who wants to impose meaning, devalue human life, create their own community, and have their version of reality be believed in.
+* **Main Opponent:** Justine frames this story more perfectly than Virgil, so the main opponent they face is just barely more related to Justine.  The ancient head of the Sauveterre family...
+* **Opponent Web**
+
+Some bad person who wants to impose meaning, devalue human life, create their own community, and have their version of reality be believed in.
 
 #### 8: Fake-Ally Opponent
 * **Fake-Ally Opponent:** _skip_
