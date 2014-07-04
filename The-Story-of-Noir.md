@@ -42,7 +42,7 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 #### 7: Mystery and Opponents
 * **Mystery:** _skip_
 * **Main Opponent:** Justine frames this story more perfectly than Virgil, so the main opponent they face is just barely more related to Justine.  The ancient head of the Sauveterre family is a witch-like monstrosity that has endured for hundreds of years, possessed of great powers and a nasty ambition: to restore a monarchy to France through collaboration with the Germans, who she sees as a means to an end.  Like Virgil and Justine, she seeks to join a community, but her ancient hatreds make it impossible.  Her family of occultists and arms manufacturers plan to assist an impending Nazi invasion of France so that they may rule the remains of the Republic as a new Empire.  The human and social cost is nothing to her, and she is so isolated from the people she seeks to rule that the concept of an Empire under foreign occupation does nothing to phase her.  Like the worst view of Justine and Virgil, she has created a false identity (that of an Empress in waiting) that has consumed her true self and made it impossible for her to ever be happy.  Her pains and hatred define her, not just hold her back.
-* **Opponent Web**
+* **Opponent Web:**
 
 #### 8: Fake-Ally Opponent
 * **Fake-Ally Opponent:** Justine's Father
