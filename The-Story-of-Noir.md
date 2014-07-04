@@ -58,16 +58,33 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 #### 11: Opponent's Plan and Main Counterattack
 
 #### 12: Drive
+* **Drive Sequence:** _skip_
+  * 1
+  * 2
+  * 3
+* **Revelation:** _skip_
+* **Decision:** _skip_
+* **Changed Desire:** _skip_
+* **Changed Motive:** _skip_
+
 
 #### 13: Attack by Ally
 
 #### 14: Apparent Defeat
 
 #### 15: Second Revelation and Decision
+* **Revelation:** _skip_
+* **Decision:** _skip_
+* **Changed Desire:** _skip_
+* **Changed Motive:** _skip_
 
 #### 16: Audience Revelation
 
 #### 17: Third Revelation and Decision
+* **Revelation:** _skip_
+* **Decision:** _skip_
+* **Changed Desire:** _skip_
+* **Changed Motive:** _skip_
 
 #### 18: Gate, Gauntlet and Visit to Death
 
