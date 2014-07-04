@@ -45,14 +45,42 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Opponent Web**
 
 #### 8: Fake-Ally Opponent
-* **Fake-Ally Opponent:** _skip_
+* **Fake-Ally Opponent:** Justine's Father
 
 #### 9: First Revelation and Decision: Changed Desire and Motive
 * **Revelation:** _skip_
 * **Decision:** _skip_
 * **Changed Desire:** _skip_
 * **Changed Motive:** _skip_
+
+#### 10: Hero's Plan
+
+#### 11: Opponent's Plan and Main Counterattack
+
+#### 12: Drive
+
+#### 13: Attack by Ally
+
+#### 14: Apparent Defeat
+
+#### 15: Second Revelation and Decision
+
+#### 16: Audience Revelation
+
+#### 17: Third Revelation and Decision
+
+#### 18: Gate, Gauntlet and Visit to Death
+
+#### 19: Battle
+
+#### 20: Self-Revelation
+
+#### 21: Moral Decision
+
+#### 22: New Equilibrium
+
 * **Opponent-Defeating Plan:** The recurring plan for victory is to follow the clues, in the real world and dream world, until they uncover some truths.
+
 * **Battle:** _skip_
 * **Moral Revelations:** Justine and Virgil reach their moral self-revelation earlier on than their psychological self-revelation, which allows them to come together.
   * Justine realizes that she is happiest when she is herself, which requires trust and love from others.  To be trustworthy she must stop mistreating others and believe that love actually can last.
