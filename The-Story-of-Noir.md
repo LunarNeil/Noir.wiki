@@ -67,8 +67,9 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Changed Desire:** _skip_
 * **Changed Motive:** _skip_
 
-
 #### 13: Attack by Ally
+* **Ally's Criticism:** _skip_
+* **Hero's Justification:** _skip_
 
 #### 14: Apparent Defeat
 
@@ -91,6 +92,8 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 #### 19: Battle
 
 #### 20: Self-Revelation
+* **Psychological Self-Revelation:**
+* **Moral Self-Revelation:**
 
 #### 21: Moral Decision
 
