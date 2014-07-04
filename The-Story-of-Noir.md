@@ -98,6 +98,7 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 #### 21: Moral Decision
 
 #### 22: New Equilibrium
+Justine and Virgil have freed themselves from a doomed fate and found love in each other.  Together they are able to re-join the world and become fighters for the freedom of others.  The world may descend into chaos around them, but they will create a positive meaning to their lives instead of falling to despair or self-harm.
 
 * **Opponent-Defeating Plan:** The recurring plan for victory is to follow the clues, in the real world and dream world, until they uncover some truths.
 
