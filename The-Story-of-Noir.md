@@ -29,10 +29,10 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 #### 4: Inciting Event
 * **Inciting Event:** The relentless detective with contacts all over Paris becomes an ally, and promises to protect Justine until they find who framed her for murder.  The police no longer consider her a suspect.  Justine realizes she needs Virgil's assistance and believes she has been saved, but in truth has stepped into an even more dangerous adventure.
 
-#### 5: Motivation, Desire, and Moral Opportunity
-* **Motive:** Getting a chunk of money and  getting revenge against the unknown opponent. Virgil's payment for these adventures is planned to come from Justine's supposed fortune.
-* **Desire:** To solve the mystery, which is a goal that naturally repeats with each episode to follow.
-* **Moral Opportunity:** Justine has an opportunity to deal honestly with Virgil at the beginning of their relationship, but lies to him instead.
+#### 5: Desire, Motive and Moral Decision
+* **Desire:** Solve the mystery of the MacGuffin Killer.
+* **Motive:** Make it possible for Justine to claim her inheritance, become wealthy, and pay Virgil to get off her back.
+* **Moral Decision:** Justine has an opportunity to deal honestly with Virgil at the beginning of their relationship, but lies to him instead.  She has no money and lives beyond her means.  She is also much more involved in the murder than she lets on.
 
 #### 6: Allies
 * **Major Allies:** Arkady and Marcel are major allies that the heroes share.  Arkady is the main ally for their forays into the dream world, and Marcel is an ally who aids them in the real world of Paris.  Both these allies act as opponents within the core heroic "group" that they form, helping to push the protagonists in the direction of growth.
@@ -48,10 +48,10 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Fake-Ally Opponent:** Justine's Father
 
 #### 9: First Revelation and Decision: Changed Desire and Motive
-* **Revelation:** _skip_
-* **Decision:** _skip_
-* **Changed Desire:** _skip_
-* **Changed Motive:** _skip_
+* **Revelation:** The man who had been aiding Justine in claiming her family inheritance turns up dead, leaving her without a clear line to her fortune.  She is broke and unable to recoup the costs Virgil has accrued in his investigation so far.
+* **Decision:** Justine convinces Virgil to follow the clues for her, and to protect her. Virgil agrees to work with Justine to secure his payment, but does so on his terms.  
+* **Changed Desire:** Locate the Suaveterre estate.  Justine and Virgil finally share desires completely, as both of them are under threat of death while their debts are large and their enemies so strong.
+* **Changed Motive:** Survival.
 
 #### 10: Hero's Plan
 
