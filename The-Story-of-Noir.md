@@ -10,9 +10,9 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 
 #### 1: Plot Frame
 * **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world, and only by breaking through to establish a bond with others will they be able to be happy.
-* **Initial Desire:** Justine wants to gain a fortune.  Virgil wants to have Justine arrested.
-* **Initial Error:** The story begins with Justine as the protagonist, and Virgil as her main opponent, so the error is hers.  Justine thinks all a winner needs is herself, and other people will only hold her down.
-* **Initial Conflict:** At the beginning of the first episode, Justine has the problem of being broke, desperate, and caught up in the middle of terrible crimes.  Her story is what thrusts the two of them together and starts their adventures.
+* **Initial Desire:** Justine wants to find her contact, establish her legitimacy, and claim her fortune.  Virgil wants to have Justine arrested.
+* **Initial Error:** The story begins with Justine as the protagonist, and Virgil as her main opponent, so the error is hers.  Justine thinks all a winner needs is herself, and other people will only hold her down.  She also thinks that she can simply claim an inheritance without acknowledging the history behind it.
+* **Initial Conflict:** Justine has invested nearly all the remaining savings to get to Paris and make a claim for part of a family inheritance, but shortly after arriving she finds herself waist-deep in crime.
 
 #### 2: Ghost and Story World
 * **The Ghosts of the Past:** Virgil and Justine have had their faith in others shattered by previous events.  Justine has been hurt by love and learned to use others before she can be used by them, and Virgil had fought for a country that hates him for his color.  They believe that people forsake you when they no longer need you.  Human kindness is a fleeting and illusory thing.
@@ -27,25 +27,24 @@ Each Episode will also include a number of other lists, summaries, and breakdown
   * Virgil is relentless in pursuing and punishing those who fall below his code of honor, and feels superior because of the abuse he has taken in defense of others.  He escalates situations and causes violence by expecting violence, and always throws the first punch.  He needs to lower his guard, seek justice and not vengeance, and form relationships based on trust and care instead of security.
 
 #### 4: Inciting Event
-* **Inciting Event:** The relentless detective with contacts all over Paris becomes an ally, and promises to protect Justine until they find who framed her for murder.  The police no longer consider her a suspect.  Justine realizes she needs Virgil's assistance and believes she has been saved, but in truth has stepped into an even more dangerous adventure.
+* **Inciting Event:** Virgil tracks Justine down to a crucial location in her investigation.  Held at gunpoint by Virgil, she delivers all the information needed to exonerate herself.  Virgil is able to add in some information of his own, but they will need to work together and trust each other to snare the killer before they escape.  Justine believes her troubles are nearly over.
 
 #### 5: Desire, Motive and Moral Decision
-* **Desire:** Solve the mystery of the MacGuffin Killer.
-* **Motive:** Make it possible for Justine to claim her inheritance, become wealthy, and pay Virgil to get off her back.
-* **Moral Decision:** Justine has an opportunity to deal honestly with Virgil at the beginning of their relationship, but lies to him instead.  She has no money and lives beyond her means.  She is also much more involved in the murder than she lets on.
+* **Desire:** Innocence proven, Justine and Virgil now try to find the one responsible.
+* **Motive:** By finding the actual killer, justice will be done.
+* **Moral Decision:** She keeps Virgil in the dark on several subjects, which makes him unable to help her when she needs it, and almost gets him killed.  The killer gets away.
 
 #### 6: Allies
-* **Major Allies:** Arkady and Marcel are major allies that the heroes share.  Arkady is the main ally for their forays into the dream world, and Marcel is an ally who aids them in the real world of Paris.  Both these allies act as opponents within the core heroic "group" that they form, helping to push the protagonists in the direction of growth.
-* **Minor Allies:** _skip_
+* **Major Allies:** Arkady and Marcel are major allies that the heroes share.  Arkady is the main ally for their forays into the dream world, and Marcel is an ally who aids them in the real world of Paris.  Both these allies act as opponents within the core heroic "group" that they form, helping to push the protagonists in the direction of growth.  Marcel also becomes a Fake-Ally Opponent later on, when he is put into a situation where he must make a choice for self-interest against the heroes.
+* **Minor Allies:** Charles Sauveterre, the father of Justine, is a minor ally that makes no appearances.
 * **Temporary Allies:** During each individual story of the major plot Justine and Virgil gain short-term allies who part ways once the story ends.
 
 #### 7: Mystery and Opponents
 * **Mystery:** _skip_
-* **Main Opponent:** Justine frames this story more perfectly than Virgil, so the main opponent they face is just barely more related to Justine.  The ancient head of the Sauveterre family is a witch-like monstrosity that has endured for hundreds of years, possessed of great powers and a nasty ambition: to restore a monarchy to France through collaboration with the Germans, who she sees as a means to an end.  Like Virgil and Justine, she seeks to join a community, but her ancient hatreds make it impossible.  Her family of occultists and arms manufacturers plan to assist an impending Nazi invasion of France so that they may rule the remains of the Republic as a new Empire.  The human and social cost is nothing to her, and she is so isolated from the people she seeks to rule that the concept of an Empire under foreign occupation does nothing to phase her.  Like the worst view of Justine and Virgil, she has created a false identity (that of an Empress in waiting) that has consumed her true self and made it impossible for her to ever be happy.  Her pains and hatred define her, not just hold her back.
-* **Opponent Web:**
+* **Main Opponent:** Justine frames this story more perfectly than Virgil, so the main opponent they face is just barely more related to Justine.  The matriarch of the Sauveterre family is a royalist witch seeking to put her family back on the throne of an Imperial France.  She plans to use the impending Second World War as a means to that end, aiding the foreign powers in order to topple what remains of the Third Republic and place her family--or herself--in control of the new Monarchy.
 
 #### 8: Fake-Ally Opponent
-* **Fake-Ally Opponent:** Justine's Father
+* **Fake-Ally Opponent:** Marcel, the police Inspector that Virgil works closely with, becomes an opponent later on.  Like most of the police force, he will be tasked with impeding Justine and Virgil, the latter of which is a good friend of his.  He is revealed as an opponent very close to the end of the series, and then makes a reversal to the heroic side again.
 
 #### 9: First Revelation and Decision: Changed Desire and Motive
 * **Revelation:** The man who had been aiding Justine in claiming her family inheritance turns up dead, leaving her without a clear line to her fortune.  She is broke and unable to recoup the costs Virgil has accrued in his investigation so far.
@@ -92,22 +91,15 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 #### 19: Battle
 
 #### 20: Self-Revelation
-* **Psychological Self-Revelation:**
-* **Moral Self-Revelation:**
+* **Psychological Self-Revelation:** Justine and Virgil regain their belief in the possibility of goodness, even in an absurd world without morality, and gain a sense of what meaning their lives can have through community.
+* **Moral Self-Revelation:** Justine and Virgil realize the misery they have put themselves and each other through by living such selfish and defensive lives, and see how their inability to open up to others has hurt everyone else they have interacted with, and jeopardized the lives of their long-suffering friends.
+* **Revelation and Double Reversal:** Marcel is shattered by the realization of how he has betrayed the only allegiances that matter to him, and joins forces with the heroes for the final act, despite the jeopardy it puts him in.  In a more minor sense, Arkady discovers that there are limits to a "long view," and joins the heroes in taking decisive action in the here and now.
 
 #### 21: Moral Decision
+Justine and Virgil make their great moral decision just before the climatic battle against Mother Sauveterre, when they decide to sacrifice themselves to stop the Sauveterre Plot.  Given the option to leave and take everything they wanted with them, including each other, they decide to ignore it and fight.  This is a leap of faith (in others and themselves, not in a philosophical sense of trusting to outside power) that trusts in their allies to come through for them, and proves what they have learned in their self-revelation, and shows them to heroes who can create meaningful and positive impacts while accepting that there is no objective moral or ethical code to the universe that will reward them.
+* **Thematic Revelation:** The heroes are given choices, which is also a choice for the player that allows the player to see the ramifications of action in a world where there is no external judge or reward for choosing a harder path.  Suicide is an option, both in a physical and a metaphorical fashion of banishing one's self from the world entirely.  There is also the option to enact a grotesque "ends justify the means" solution and attempt to defeat the Sauveterres and the inevitability of world war through an equally horrific assault on humanity that they may hope is borne out as better in the future.  That would be the "Orange Tang" ending option.  These are failures to accept the world as it is, to live in the reality of the present, and only lead to personal or societal misery--and are much easier to do.  The last option is to take a Sisyphean stand against the inevitability of war and fight on in what ways they can despite the probably futility of it, and to rely upon community rather than power, hope, or an escape to metaphysical superiority.  They can leave Paris and make a difference to others, to add meaning to their lives, to become stronger because of their opposition rather than weaker from the struggle.  Like the world of dreams, our own world "is henceforth without master” and is our world to form however we shall please.
 
 #### 22: New Equilibrium
-Justine and Virgil have freed themselves from a doomed fate and found love in each other.  Together they are able to re-join the world and become fighters for the freedom of others.  The world may descend into chaos around them, but they will create a positive meaning to their lives instead of falling to despair or self-harm.
+With the assistance of those they trusted to come through for them, Justine and Virgil have freed themselves from a doomed sense of fate and found a true love in each other.  Together they are able to re-join the world and become fighters for the freedom of others, and against oppressive but assailable forces that enslave humanity.
 
-* **Opponent-Defeating Plan:** The recurring plan for victory is to follow the clues, in the real world and dream world, until they uncover some truths.
-
-* **Battle:** _skip_
-* **Moral Revelations:** Justine and Virgil reach their moral self-revelation earlier on than their psychological self-revelation, which allows them to come together.
-  * Justine realizes that she is happiest when she is herself, which requires trust and love from others.  To be trustworthy she must stop mistreating others and believe that love actually can last.
-  * Virgil discovers that his honor is abusive, and makes it impossible to create real justice or find happiness.  To find fairness and goodness in the world requires trusting the goodness in others.
-* **Psychological Revelation:** Justine and Virgil realize they need each other, and need the assistance of their friends, and that they have something worth fighting for.  They let go of their mistrusts and allow themselves to be aided, loved, and to love each other.  They can now move on from their pasts and create meaningful lives.
-* **New Equilibrium:** The heroes, having found each other and able to form meaningful relationships with other people, rejoin the world and leave Paris.  The pair who once thought only of themselves now look for what is best for the both of them, and for the world, and try to create a positive legacy with their lives.
-
-
-So yes, in the simplest sense, the truth is that Noir is a love story.  It's a love story between two beat-up people in a world going crazy, where the only real truth is that the world is absurd and the only real meaning you find is in other people.  The community of two that lovers make and the community of the world that all humanity share can give structure and meaning to the events in someone's life, even if there is no external reason for life to exist at all.  Noir starts in a Paris that seems beautiful and acts ugly, with angry characters who have been hurt repeatedly, and hurt them time and again until they realize that everything around them is a facade and the only thing that is real are the people.  Like a good Noir it undermines the status quo, but it doesn't allow the hero to sink back into self-destruction.  This is not a subversion of Noir theme.  We are just allowing our detectives to be competent enough, and philosophical enough, to come through a dark time instead of drowning in it.
+So yes, in the simplest sense, the truth is that Noir is a love story wrapped up in a philosophical argument.  It's a love story between two beat-up people in a world going crazy, where the only real truth is that the world is absurd and the only real meaning you find is in other people.  The community of two that lovers make and the community of the world that all humanity share can give structure and meaning to the events in someone's life, even if there is no external reason for life to exist at all.  Noir starts in a Paris that seems beautiful and acts ugly, with angry characters who have been hurt repeatedly, and hurt them time and again until they realize that everything around them is a facade and the only thing that is real are the people.  Like a good Noir it undermines the status quo, but it doesn't allow the hero to sink back into self-destruction.  This is not a subversion of Noir theme.  We are just allowing our detectives to be competent enough, and philosophical enough, to come through a dark time instead of drowning in it.
