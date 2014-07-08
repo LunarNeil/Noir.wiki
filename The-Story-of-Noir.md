@@ -53,32 +53,25 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Changed Motive:** Save the French from a foreign power, and reap rewards.
 
 #### 10: Hero's Plan
-Like in all detective fiction, the heroes try to follow the evidence.  Each episode of the game will have a "plan" to find out who did it for that episode, and lead to a larger truth.  The overall "plan" is to shut down the collaborator network and save France from an oncoming war.
+* **Plan:**Like in all detective fiction, the heroes try to follow the evidence.  Each episode of the game will have a "plan" to find out who did it for that episode, and lead to a larger truth.  The overall "plan" is to shut down the collaborator network and save France from an oncoming war.
 
 #### 11: Opponent's Plan and Main Counterattack
-The opponent at the heart of this debacle is Mother Sauveterre, who has a plan to use German agents to funnel information about French defenses out, and to use family money and influence to keep reports of German troop movements from being attended.  Her plans do not include Justine and Virgil as more than one small loose end to tie up, mostly out of spite, until the two get much closer to her plans.  Then her main counterattack is to use the Paris police, one of Virgil's best assets for keeping out of danger, against Virgil and Justine so they can be exposed to those who would kill them, or at least drive them out of the country.
+* **Counterattack:** The opponent at the heart of this debacle is Mother Sauveterre, who has a plan to use German agents to funnel information about French defenses out, and to use family money and influence to keep reports of German troop movements from being attended.  Her plans do not include Justine and Virgil as more than one small loose end to tie up, mostly out of spite, until the two get much closer to her plans.  Then her main counterattack is to use the Paris police, one of Virgil's best assets for keeping out of danger, against Virgil and Justine so they can be exposed to those who would kill them, or at least drive them out of the country.
 
 #### 12: Drive
-* **Drive Sequence:** _skip_
-  * 1
-  * 2
-  * 3
-* **Revelation:** _skip_
-* **Decision:** _skip_
-* **Changed Desire:** _skip_
-* **Changed Motive:** _skip_
+* **Drive Sequence:** The drive sequence is the mid-part of the story, broken down into several episodes where the heroes begin attacking the opponent directly in an increasingly desperate fight.  It starts with the first revelation that there is a foreign power setting the stage for a new World War, and continues all the way to the point when the heroes have the France turn against them.
 
 #### 13: Attack by Ally
 * **Ally's Criticism:** Marcel and Arkady both protest the desperation of the "fight on equal terms" theory that underlies the actions of the heroes leading up to the very final story arc.  In different ways they tell the heroes to build a strong community, not a strong weapon or a strong wall.
 * **Hero's Justification:** The heroes justify their manipulations and deceptions by saying that their goal is good, and the ends will justify the means.
 
 #### 14: Apparent Defeat
-* **Apparent Defeat:** The pressure gets too great and Marcel can no longer shield Virgil.  The heroes lose and the whole of France turns against them.  Justine and Virgil must flee as their home is ransacked and their assets seized.  Their drive to victory is disrupted.  Allies disappear.  Enemies come out from the shadows.  With the help of Marcel, they escape the worst of it.
+* **Apparent Defeat:** The apparent defeat happens fairly late into the story, only when the heroes begin revealing the greater truths behind the conspiracy.  The pressure gets too great and Marcel can no longer shield Virgil.  The heroes lose and the whole of France turns against them.  Justine and Virgil must flee as their home is ransacked and their assets seized.  Their drive to victory is disrupted.  Allies disappear.  Enemies come out from the shadows.  With the help of Marcel, they escape the worst of it.
 
 #### 15: Second Revelation and Decision
 * **Revelation:** The Sauveterre family is behind the massive conspiracy, not only working with the Germans but able to pull the strings of the Paris police.
 * **Decision:** The conspiracy of the Sauveterre family must be stopped.
-* **Changed Desire:** Track down the leader of the conspiracy and bring them to justice.
+* **Changed Desire:** Take down the power center of the Sauveterre family.
 * **Changed Motive:** Survival, and saving their world.
 
 #### 16: Audience Revelation
@@ -87,7 +80,7 @@ The opponent at the heart of this debacle is Mother Sauveterre, who has a plan t
 #### 17: Third Revelation and Decision
 * **Revelation:** The force behind the Sauveterre conspiracy is the ancient Mother Sauveterre, a witch of incredible power and influence.
 * **Decision:** To stop the conspiracy, Mother Sauveterre must be dealt with.
-* **Changed Desire:** Strip the power from Mother Sauveterre somehow.
+* **Changed Desire:** Kill Mother Sauveterre.
 * **Changed Motive:** The world will be plunged into murderous chaos if the conspiracy is not stopped.
 
 #### 18: Gate, Gauntlet and Visit to Death
@@ -97,7 +90,7 @@ The opponent at the heart of this debacle is Mother Sauveterre, who has a plan t
 * **Visit to Death:** Mother Sauveterre beckons the heroes to her, offering the players a vision of their future in the form of a literal vision.  Here her motivations are explained and the heroes are shown just how hopelessly they are out-matched by her.  Virgil and Justine come through this encounter shaken, but realize that if their lives are to have any meaning, they must take a stand for what they believe in.
 
 #### 19: Battle
-* **Battle:** The final battle is a cross-cut between the heroes chasing down Mother Sauveterre and their allies taking out the heads of the other operations.
+* **Battle:** The final battle is a cross-cut between the heroes chasing down Mother Sauveterre and their allies taking out the heads of the other operations.  If possible this should be cut in such a way that it achieves a greater meaning (similar to the cross-cut in Godfather where it was overlaid with religious content) and allows the moment to resonate through the end.  This is a convergence of values, where all the remaining character and plot lines come to fruition.
 
 #### 20: Self-Revelation
 * **Psychological Self-Revelation:** Hinted before the battle, but achieved during the battle story, Justine and Virgil regain their belief in the necessity of goodness and integrity, even in a world without a judge, and gain a sense of what meaning their lives can have through community.
