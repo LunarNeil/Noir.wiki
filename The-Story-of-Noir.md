@@ -103,5 +103,3 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 
 #### 22: New Equilibrium
 * **New Equilibrium:** With the assistance of those they trusted to come through for them, Justine and Virgil have freed themselves from a doomed sense of fate and found a true love in each other.  Together they are able to re-join the world and become fighters for the freedom of others, and against oppressive but assailable forces that enslave humanity.
-
-So yes, in the simplest sense, the truth is that Noir is a love story wrapped up in a philosophical argument.  The story ends with the world about to be plunged into the worst war it has ever seen, Paris will fall, and the French people will be literally enslaved by the Nazi occupation.  This is the "noir" ending of the whole story: the thing that dies at the end is the world, not the hero.
