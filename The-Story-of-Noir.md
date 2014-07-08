@@ -27,9 +27,9 @@ Each Episode will also include a number of other lists, summaries, and breakdown
   * Virgil is relentless in pursuing and punishing those who fall below his code of honor, and feels superior because of the abuse he has taken in defense of others.  He escalates situations and causes violence by expecting violence, and always throws the first punch.  He needs to lower his guard, seek justice and not vengeance, and form relationships based on trust and care instead of security.
 
 #### 4: Inciting Event
-* **Inciting Event:** Virgil tracks Justine down to a crucial location in her investigation.  Held at gunpoint by Virgil, she delivers all the information needed to exonerate herself.  Virgil is able to add in some information of his own, but they will need to work together and trust each other to snare the killer before they escape.  Justine believes her troubles are nearly over.
+* **Inciting Event:** Virgil tracks Justine down to a crucial location in her investigation.  Held at gunpoint by Virgil, she delivers all the information needed to exonerate herself.  Virgil is able to add in some information of his own, but they will need to work together and trust each other to snare the killer before they escape.  Justine believes her troubles are nearly over.  Instead, she has just ran across a love that will shake her weakness, batter at her needs, and entirely change the way she views the world.  Same for him too, and he becomes a playable character.
 
-#### 5: Desire, Motive and Moral Decision
+#### 5: Inciting Desire, Motive and Moral Decision
 * **Desire:** Innocence proven, Justine and Virgil now try to find the one responsible.
 * **Motive:** By finding the actual killer, justice will be done.
 * **Moral Decision:** She keeps Virgil in the dark on several subjects, which makes him unable to help her when she needs it, and almost gets him killed.  The killer gets away.
@@ -47,16 +47,16 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Fake-Ally Opponent:** Marcel, the police Inspector that Virgil works closely with, becomes an opponent later on.  Like most of the police force, he will be tasked with impeding Justine and Virgil, the latter of which is a good friend of his.  He is revealed as an opponent very close to the end of the series, and then makes a reversal to the heroic side again.
 
 #### 9: First Revelation and Decision: Changed Desire and Motive
-* **Revelation:** The man who had been aiding Justine in claiming her family inheritance turns up dead, leaving her without a clear line to her fortune.  She is broke and unable to recoup the costs Virgil has accrued in his investigation so far.
-* **Decision:** Justine convinces Virgil to follow the clues for her, and to protect her. Virgil agrees to work with Justine to secure his payment, but does so on his terms.  
-* **Changed Desire:** Locate the Suaveterre estate.  Justine and Virgil finally share desires completely, as both of them are under threat of death while their debts are large and their enemies so strong.
-* **Changed Motive:** Survival.
+* **Revelation:** The killers are German agents working deep undercover in Paris.
+* **Decision:** Justine and Virgil decide to protect their bubble of safety against the Nazis by exposing this spy organization.
+* **Changed Desire:** Instead of tracking the killers, the heroes begin to look for clues to locate the leaders of the German spy ring.
+* **Changed Motive:** Save the French from a foreign power, and reap rewards.
 
 #### 10: Hero's Plan
-_skip_
+Like in all detective fiction, the heroes try to follow the evidence.  Each episode of the game will have a "plan" to find out who did it for that episode, and lead to a larger truth.  The overall "plan" is to shut down the collaborator network and save France from an oncoming war.
 
 #### 11: Opponent's Plan and Main Counterattack
-_skip_
+The opponent at the heart of this debacle is Mother Sauveterre, who has a plan to use German agents to funnel information about French defenses out, and to use family money and influence to keep reports of German troop movements from being attended.  Her plans do not include Justine and Virgil as more than one small loose end to tie up, mostly out of spite, until the two get much closer to her plans.  Then her main counterattack is to use the Paris police, one of Virgil's best assets for keeping out of danger, against Virgil and Justine so they can be exposed to those who would kill them, or at least drive them out of the country.
 
 #### 12: Drive
 * **Drive Sequence:** _skip_
@@ -69,46 +69,46 @@ _skip_
 * **Changed Motive:** _skip_
 
 #### 13: Attack by Ally
-* **Ally's Criticism:** _skip_
-* **Hero's Justification:** _skip_
+* **Ally's Criticism:** Marcel and Arkady both protest the desperation of the "fight on equal terms" theory that underlies the actions of the heroes leading up to the very final story arc.  In different ways they tell the heroes to build a strong community, not a strong weapon or a strong wall.
+* **Hero's Justification:** The heroes justify their manipulations and deceptions by saying that their goal is good, and the ends will justify the means.
 
 #### 14: Apparent Defeat
-_skip_
+* **Apparent Defeat:** The pressure gets too great and Marcel can no longer shield Virgil.  The heroes lose and the whole of France turns against them.  Justine and Virgil must flee as their home is ransacked and their assets seized.  Their drive to victory is disrupted.  Allies disappear.  Enemies come out from the shadows.  With the help of Marcel, they escape the worst of it.
 
 #### 15: Second Revelation and Decision
-* **Revelation:** _skip_
-* **Decision:** _skip_
-* **Changed Desire:** _skip_
-* **Changed Motive:** _skip_
+* **Revelation:** The Sauveterre family is behind the massive conspiracy, not only working with the Germans but able to pull the strings of the Paris police.
+* **Decision:** The conspiracy of the Sauveterre family must be stopped.
+* **Changed Desire:** Track down the leader of the conspiracy and bring them to justice.
+* **Changed Motive:** Survival, and saving their world.
 
 #### 16: Audience Revelation
-_skip_
+* **Audience Revelation:** The players learn through cut-scene moments that Marcel is no longer an ally, but the informant who has been aiding the enemy side for some time now.  The reasons are clear: money and security, and the allegiance to the police.
 
 #### 17: Third Revelation and Decision
-* **Revelation:** _skip_
-* **Decision:** _skip_
-* **Changed Desire:** _skip_
-* **Changed Motive:** _skip_
+* **Revelation:** The force behind the Sauveterre conspiracy is the ancient Mother Sauveterre, a witch of incredible power and influence.
+* **Decision:** To stop the conspiracy, Mother Sauveterre must be dealt with.
+* **Changed Desire:** Strip the power from Mother Sauveterre somehow.
+* **Changed Motive:** The world will be plunged into murderous chaos if the conspiracy is not stopped.
 
 #### 18: Gate, Gauntlet and Visit to Death
-There are many gates and gauntlets, but in terms of the major plot movements, the crucial one occurs late into the progression.  It serves as a way to reveal the major opponent, and set a prelude for the final acts of the story.  The metaphorical shrinking of pathways that this section deals with happens as the plot reveals a crucial step in the mystery: the motivation of the opponent.  From here the plot narrows greatly, as the heroes now begin a final drive towards the end.
+* **The Path to the Gate:** There are many gates and gauntlets, but in terms of the major plot movements, the crucial one occurs as the players seek to confront Mother Sauveterre for the first time.  It serves as a way to reveal the major opponent, and set a prelude for the final acts of the story.  The metaphorical shrinking of pathways that this section deals with happens as the plot reveals a crucial step in the mystery: the motivation of the opponent.  From here the plot narrows greatly, as the heroes now begin a final drive towards the end.
 * **Gate:** The Gate to the Underworld is one of the gates to the ruined Sauveterre Mansion dreamworld, where the heroes are forced to enter an increasingly small series of ruined passageways both before and after the transition.  These gates not only offer resistance because they are difficult to traverse, but because they serve to keep in a threatening force.  It should feel as if they are entering the den of a snake or spider.
 * **Gauntlet:** Within the Sauveterre Mansion dreamworld is a gauntlet of psychological attacks designed to throw the player off and eat at the confidence of the characters.  Surviving this gauntlet gives the players and characters a sense of the power of the force set against them.
 * **Visit to Death:** Mother Sauveterre beckons the heroes to her, offering the players a vision of their future in the form of a literal vision.  Here her motivations are explained and the heroes are shown just how hopelessly they are out-matched by her.  Virgil and Justine come through this encounter shaken, but realize that if their lives are to have any meaning, they must take a stand for what they believe in.
 
 #### 19: Battle
-_skip_
+* **Battle:** The final battle is a cross-cut between the heroes chasing down Mother Sauveterre and their allies taking out the heads of the other operations.
 
 #### 20: Self-Revelation
-* **Psychological Self-Revelation:** Justine and Virgil regain their belief in the possibility of goodness, even in an absurd world without morality, and gain a sense of what meaning their lives can have through community.
+* **Psychological Self-Revelation:** Hinted before the battle, but achieved during the battle story, Justine and Virgil regain their belief in the necessity of goodness and integrity, even in a world without a judge, and gain a sense of what meaning their lives can have through community.
 * **Moral Self-Revelation:** Justine and Virgil realize the misery they have put themselves and each other through by living such selfish and defensive lives, and see how their inability to open up to others has hurt everyone else they have interacted with, and jeopardized the lives of their long-suffering friends.
-* **Revelation and Double Reversal:** Marcel is shattered by the realization of how he has betrayed the only allegiances that matter to him, and joins forces with the heroes for the final act, despite the jeopardy it puts him in.  In a more minor sense, Arkady discovers that there are limits to a "long view," and joins the heroes in taking decisive action in the here and now.
+* **Revelation and Double Reversal:** Marcel is shattered by the realization of how he has betrayed the only allegiances that matter to him, and joins forces with the heroes for the final battle, despite the jeopardy it puts him in.  In a more minor sense, Arkady discovers that there are limits to a "long view," and joins the heroes in taking decisive action in the here and now.
 
 #### 21: Moral Decision
-Justine and Virgil make their great moral decision just before the climatic battle against Mother Sauveterre, when they decide to sacrifice themselves to stop the Sauveterre Plot.  Given the option to leave and take everything they wanted with them, including each other, they decide to ignore it and fight.  This is a leap of faith (in others and themselves, not in a philosophical sense of trusting to outside power) that trusts in their allies to come through for them, and proves what they have learned in their self-revelation, and shows them to heroes who can create meaningful and positive impacts while accepting that there is no objective moral or ethical code to the universe that will reward them.
+* **Moral Decision:** Justine and Virgil make their great moral decision just before the climatic battle against Mother Sauveterre, when they decide to sacrifice themselves to stop the Sauveterre Plot.  Given the option to leave and take everything they wanted with them, including each other, they decide to ignore it and fight.  This is a leap of faith (in others and themselves, not in a philosophical sense of trusting to outside power) that trusts in their allies to come through for them, and proves what they have learned in their self-revelation, and shows them to heroes who can create meaningful and positive impacts while accepting that there is no objective moral or ethical code to the universe that will reward them.
 * **Thematic Revelation:** The heroes are given choices, which is also a choice for the player that allows the player to see the ramifications of action in a world where there is no external judge or reward for choosing a harder path.  Suicide is an option, both in a physical and a metaphorical fashion of banishing one's self from the world entirely.  There is also the option to enact a grotesque "ends justify the means" solution and attempt to defeat the Sauveterres and the inevitability of world war through an equally horrific assault on humanity that they may hope is borne out as better in the future.  That would be the "Orange Tang" ending option.  These are failures to accept the world as it is, to live in the reality of the present, and only lead to personal or societal misery--and are much easier to do.  The last option is to take a Sisyphean stand against the inevitability of war and fight on in what ways they can despite the probably futility of it, and to rely upon community rather than power, hope, or an escape to metaphysical superiority.  They can leave Paris and make a difference to others, to add meaning to their lives, to become stronger because of their opposition rather than weaker from the struggle.  Like the world of dreams, our own world "is henceforth without master” and is our world to form however we shall please.
 
 #### 22: New Equilibrium
-With the assistance of those they trusted to come through for them, Justine and Virgil have freed themselves from a doomed sense of fate and found a true love in each other.  Together they are able to re-join the world and become fighters for the freedom of others, and against oppressive but assailable forces that enslave humanity.
+* **New Equilibrium:** With the assistance of those they trusted to come through for them, Justine and Virgil have freed themselves from a doomed sense of fate and found a true love in each other.  Together they are able to re-join the world and become fighters for the freedom of others, and against oppressive but assailable forces that enslave humanity.
 
 So yes, in the simplest sense, the truth is that Noir is a love story wrapped up in a philosophical argument.  It's a love story between two beat-up people in a world going crazy, where the only real truth is that the world is absurd and the only real meaning you find is in other people.  The community of two that lovers make and the community of the world that all humanity share can give structure and meaning to the events in someone's life, even if there is no external reason for life to exist at all.  Noir starts in a Paris that seems beautiful and acts ugly, with angry characters who have been hurt repeatedly, and hurt them time and again until they realize that everything around them is a facade and the only thing that is real are the people.  Like a good Noir it undermines the status quo, but it doesn't allow the hero to sink back into self-destruction.  This is not a subversion of Noir theme.  We are just allowing our detectives to be competent enough, and philosophical enough, to come through a dark time instead of drowning in it.
