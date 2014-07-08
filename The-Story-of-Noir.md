@@ -53,8 +53,10 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Changed Motive:** Survival.
 
 #### 10: Hero's Plan
+_skip_
 
 #### 11: Opponent's Plan and Main Counterattack
+_skip_
 
 #### 12: Drive
 * **Drive Sequence:** _skip_
@@ -71,6 +73,7 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Hero's Justification:** _skip_
 
 #### 14: Apparent Defeat
+_skip_
 
 #### 15: Second Revelation and Decision
 * **Revelation:** _skip_
@@ -79,6 +82,7 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Changed Motive:** _skip_
 
 #### 16: Audience Revelation
+_skip_
 
 #### 17: Third Revelation and Decision
 * **Revelation:** _skip_
@@ -87,8 +91,13 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Changed Motive:** _skip_
 
 #### 18: Gate, Gauntlet and Visit to Death
+There are many gates and gauntlets, but in terms of the major plot movements, the crucial one occurs late into the progression.  It serves as a way to reveal the major opponent, and set a prelude for the final acts of the story.  The metaphorical shrinking of pathways that this section deals with happens as the plot reveals a crucial step in the mystery: the motivation of the opponent.  From here the plot narrows greatly, as the heroes now begin a final drive towards the end.
+* **Gate:** The Gate to the Underworld is one of the gates to the ruined Sauveterre Mansion dreamworld, where the heroes are forced to enter an increasingly small series of ruined passageways both before and after the transition.  These gates not only offer resistance because they are difficult to traverse, but because they serve to keep in a threatening force.  It should feel as if they are entering the den of a snake or spider.
+* **Gauntlet:** Within the Sauveterre Mansion dreamworld is a gauntlet of psychological attacks designed to throw the player off and eat at the confidence of the characters.  Surviving this gauntlet gives the players and characters a sense of the power of the force set against them.
+* **Visit to Death:** Mother Sauveterre beckons the heroes to her, offering the players a vision of their future in the form of a literal vision.  Here her motivations are explained and the heroes are shown just how hopelessly they are out-matched by her.  Virgil and Justine come through this encounter shaken, but realize that if their lives are to have any meaning, they must take a stand for what they believe in.
 
 #### 19: Battle
+_skip_
 
 #### 20: Self-Revelation
 * **Psychological Self-Revelation:** Justine and Virgil regain their belief in the possibility of goodness, even in an absurd world without morality, and gain a sense of what meaning their lives can have through community.
