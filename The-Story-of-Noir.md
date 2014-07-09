@@ -30,9 +30,9 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Inciting Event:** Virgil tracks Justine down to a crucial location in her investigation.  Held at gunpoint by Virgil, she delivers all the information needed to exonerate herself.  Virgil is able to add in some information of his own, but they will need to work together and trust each other to snare the killer before they escape.  Justine believes her troubles are nearly over.  Instead, she has just ran across a love that will shake her weakness, batter at her needs, and entirely change the way she views the world.  Same for him too, and he becomes a playable character.
 
 #### 5: Inciting Desire, Motive and Moral Decision
-* **Desire:** Innocence proven, Justine and Virgil now try to find the one responsible.
+* **Desire:** Innocence proven, Justine and Virgil now try to find the ones responsible.
 * **Motive:** By finding the actual killer, justice will be done.
-* **Moral Decision:** She keeps Virgil in the dark on several subjects, which makes him unable to help her when she needs it, and almost gets him killed.  The killer gets away.
+* **Moral Decision:** She keeps Virgil in the dark on several subjects, which makes him unable to help her when she needs it, and almost gets him killed.  The actual killer gets away.
 
 #### 6: Allies
 * **Major Allies:** Arkady and Marcel are major allies that the heroes share.  Arkady is the main ally for their forays into the dream world, and Marcel is an ally who aids them in the real world of Paris.  Both these allies act as opponents within the core heroic "group" that they form, helping to push the protagonists in the direction of growth.  Marcel also becomes a Fake-Ally Opponent later on, when he is put into a situation where he must make a choice for self-interest against the heroes.
