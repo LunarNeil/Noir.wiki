@@ -103,3 +103,8 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 
 #### 22: New Equilibrium
 * **New Equilibrium:** With the assistance of those they trusted to come through for them, Justine and Virgil have freed themselves from a doomed sense of fate and found a true love in each other.  Together they are able to re-join the world and become fighters for the freedom of others, and against oppressive but assailable forces that enslave humanity.
+
+#### 23: Multi-Part Series Division
+* **Movements:** The story is played out as a series of individual mysteries, rather than a single continuous struggle.  Like a movie series, this means we need to treat the whole arc as a single unit, but divide it into a series of story beats... or in terms of music, several _movements_ of the whole.  Each is self-contained but part of the larger piece.  The following is the breakdown of the story arc into a series of movements, creating the basis for a series of episodes.
+ * 1
+ * 2
