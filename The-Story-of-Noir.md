@@ -75,7 +75,7 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Apparent Defeat:** The apparent defeat happens fairly late into the story, only when the heroes begin revealing the greater truths behind the conspiracy.  The pressure gets too great and Marcel can no longer shield Virgil.  The heroes lose and the whole of France turns against them.  Justine and Virgil must flee as their home is ransacked and their assets seized.  Their drive to victory is disrupted.  Allies disappear.  Enemies come out from the shadows.  With the help of Marcel, they escape the worst of it.
 
 #### 16: Audience Revelation
-* **Audience Revelation:** The players learn through cut-scene moments that Marcel is no longer an ally, but the informant who has been aiding the enemy side for some time now.  The reasons are clear: money and security, and the allegiance to the police.
+* **Audience Revelation:** The players learn through cut-scene moments that Marcel is no longer an ally, but the informant who has been aiding the enemy side for some time now.  The reasons are clear: money and security, and the allegiance to the police.  They also learn about Mother Sauveterre long before the heroes do.
 
 #### 17: Third Revelation and Decision
 * **Revelation:** The force behind the Sauveterre conspiracy is the ancient Mother Sauveterre, a witch of incredible power and influence.
@@ -106,11 +106,12 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 
 #### 23: Multi-Part Series Division
 * **Movements:** The story is played out as a series of individual mysteries, rather than a single continuous struggle.  Like a movie series, this means we need to treat the whole arc as a single unit, but divide it into a series of story beats... or in terms of music, several _movements_ of the whole.  Each is self-contained but part of the larger piece.  The following is the breakdown of the story arc into a series of movements, creating the basis for a series of episodes.
- * Episode 1: _Justine arrives and is caught up in a criminal act.  She has to save herself from a relentless detective, expose the real killer, and clear her name.  The accomplice is killed but not the masked killer, and Justine heads off on her own._
- * Episode 2: _skip._
- * Episode x: _Justine and Virgil find a clue that links a murdered bureaucrat to the masked killer.  They pursue the clues and discover that he is a Nazi spy.  He is killed but there is still a spy cell operating._
- * Episode x: _Justine and Virgil discover that a dead man sending them a message was trying to expose a connection between the Nazis and certain Right-Wing French groups.  They follow this lead, against the better judgement of their friend Marcel, until the system closes in on them and the Right-Wing group goes free._
+ * **Episode 1:** _Justine arrives and is caught up in a criminal act.  She has to save herself from a relentless detective, expose the real killer, and clear her name.  The accomplice is killed but not the masked killer, and Justine heads off on her own._
+ * **Episode 2:** _something in the dreamworld._
+ * **Episode x:** _Justine and Virgil find a clue that links a murdered bureaucrat to the masked killer.  They pursue the clues and discover that he is a Nazi spy.  He is killed but there is still a spy cell operating._
+ * **Episode 2:** _something in the dreamworld with occult nazi operations._
+ * **Episode x:** _skip._
+ * **Episode x:** _Justine and Virgil discover that a dead man sending them a message was trying to expose a connection between the Nazis and certain Right-Wing French groups with a link to Justine's father.  They follow this lead, against the better judgement of their friend Marcel._
+ * **Episode x:** _Justine and Virgil go undercover to expose the conspiracy, but discover it to be an elaborate frame job orchestrated by the powerful Sauveterre family.  With Marcel's assistance, they escape with their lives when the police and French authorities attempt to have them tried as foreign agents._
  * Episode x: _skip._
- * Episode x: _Justine and Virgil go undercover to expose the conspiracy, but discover it to be an elaborate frame job orchestrated by the Sauveterre family.  With Marcel's assistance, they escape with their lives when the police and French authorities attempt to have them tried as foreign agents._
  * Episode x: _Justine and Virgil._
- * Episode x: _Justine and Virgil plan an elaborate heist to steal the Sauveterre arms-manufacturing fortune and seize documents to expose their deception.  The plan goes entirely wrong, but exposes Mother Sauveterre to the heroes as their real opponent._
