@@ -65,14 +65,14 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 * **Ally's Criticism:** Marcel and Arkady both protest the desperation of the "fight on equal terms" theory that underlies the actions of the heroes leading up to the very final story arc.  In different ways they tell the heroes to build a strong community, not a strong weapon or a strong wall.
 * **Hero's Justification:** The heroes justify their manipulations and deceptions by saying that their goal is good, and the ends will justify the means.
 
-#### 14: Apparent Defeat
-* **Apparent Defeat:** The apparent defeat happens fairly late into the story, only when the heroes begin revealing the greater truths behind the conspiracy.  The pressure gets too great and Marcel can no longer shield Virgil.  The heroes lose and the whole of France turns against them.  Justine and Virgil must flee as their home is ransacked and their assets seized.  Their drive to victory is disrupted.  Allies disappear.  Enemies come out from the shadows.  With the help of Marcel, they escape the worst of it.
-
-#### 15: Second Revelation and Decision
+#### 14: Second Revelation and Decision
 * **Revelation:** The Sauveterre family is behind the massive conspiracy, not only working with the Germans but able to pull the strings of the Paris police.
 * **Decision:** The conspiracy of the Sauveterre family must be stopped.
 * **Changed Desire:** Take down the power center of the Sauveterre family.
 * **Changed Motive:** Survival, and saving their world.
+
+#### 15: Apparent Defeat
+* **Apparent Defeat:** The apparent defeat happens fairly late into the story, only when the heroes begin revealing the greater truths behind the conspiracy.  The pressure gets too great and Marcel can no longer shield Virgil.  The heroes lose and the whole of France turns against them.  Justine and Virgil must flee as their home is ransacked and their assets seized.  Their drive to victory is disrupted.  Allies disappear.  Enemies come out from the shadows.  With the help of Marcel, they escape the worst of it.
 
 #### 16: Audience Revelation
 * **Audience Revelation:** The players learn through cut-scene moments that Marcel is no longer an ally, but the informant who has been aiding the enemy side for some time now.  The reasons are clear: money and security, and the allegiance to the police.
@@ -110,5 +110,6 @@ Each Episode will also include a number of other lists, summaries, and breakdown
  * Episode 2: _skip._
  * Episode x: _Justine and Virgil find a clue that links a murdered bureaucrat to the masked killer.  They pursue the clues and discover that he is a Nazi spy.  He is killed but there is still a spy cell operating._
  * Episode x: _Justine and Virgil discover that a dead man sending them a message was trying to expose a connection between the Nazis and certain Right-Wing French groups.  They follow this lead, against the better judgement of their friend Marcel, until the system closes in on them and the Right-Wing group goes free._
- * Episode x: _Justine and Virgil go undercover to expose the ones responsible for the Right-Wing plot and conspiracy, but discover it to be an elaborate frame job orchestrated by the Sauveterre family.  With Marcel's assistance, they escape with their lives when the police and French authorities attempt to have them tried as foreign agents._
- * Episode x: _Justine and Virgil are hiding out, but instead of lying low they try to find out more about the Sauveterre family connection._
+ * Episode x: _Justine and Virgil go undercover to expose the conspiracy, but discover it to be an elaborate frame job orchestrated by the Sauveterre family.  With Marcel's assistance, they escape with their lives when the police and French authorities attempt to have them tried as foreign agents._
+ * Episode x: _Justine and Virgil._
+ * Episode x: _Justine and Virgil._
