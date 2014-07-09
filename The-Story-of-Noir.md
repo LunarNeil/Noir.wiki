@@ -106,5 +106,9 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 
 #### 23: Multi-Part Series Division
 * **Movements:** The story is played out as a series of individual mysteries, rather than a single continuous struggle.  Like a movie series, this means we need to treat the whole arc as a single unit, but divide it into a series of story beats... or in terms of music, several _movements_ of the whole.  Each is self-contained but part of the larger piece.  The following is the breakdown of the story arc into a series of movements, creating the basis for a series of episodes.
- * 1
- * 2
+ * Episode 1: _Justine arrives and is caught up in a criminal act.  She has to save herself from a relentless detective, expose the real killer, and clear her name.  The accomplice is killed but not the masked killer, and Justine heads off on her own._
+ * Episode 2: _skip._
+ * Episode x: _Justine and Virgil find a clue that links a murdered bureaucrat to the masked killer.  They pursue the clues and discover that he is a Nazi spy.  He is killed but there is still a spy cell operating._
+ * Episode x: _Justine and Virgil discover that a dead man sending them a message was trying to expose a connection between the Nazis and certain Right-Wing French groups.  They follow this lead, against the better judgement of their friend Marcel, until the system closes in on them and the Right-Wing group goes free._
+ * Episode x: _Justine and Virgil go undercover to expose the ones responsible for the Right-Wing plot and conspiracy, but discover it to be an elaborate frame job orchestrated by the Sauveterre family.  With Marcel's assistance, they escape with their lives when the police and French authorities attempt to have them tried as foreign agents._
+ * Episode x: _Justine and Virgil are hiding out, but instead of lying low they try to find out more about the Sauveterre family connection._
