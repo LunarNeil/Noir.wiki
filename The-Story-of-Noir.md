@@ -110,6 +110,7 @@ Each Episode will also include a number of other lists, summaries, and breakdown
  * Episode 2: _skip._
  * Episode x: _Justine and Virgil find a clue that links a murdered bureaucrat to the masked killer.  They pursue the clues and discover that he is a Nazi spy.  He is killed but there is still a spy cell operating._
  * Episode x: _Justine and Virgil discover that a dead man sending them a message was trying to expose a connection between the Nazis and certain Right-Wing French groups.  They follow this lead, against the better judgement of their friend Marcel, until the system closes in on them and the Right-Wing group goes free._
+ * Episode x: _skip._
  * Episode x: _Justine and Virgil go undercover to expose the conspiracy, but discover it to be an elaborate frame job orchestrated by the Sauveterre family.  With Marcel's assistance, they escape with their lives when the police and French authorities attempt to have them tried as foreign agents._
  * Episode x: _Justine and Virgil._
- * Episode x: _Justine and Virgil._
+ * Episode x: _Justine and Virgil plan an elaborate heist to steal the Sauveterre arms-manufacturing fortune and seize documents to expose their deception.  The plan goes entirely wrong, but exposes Mother Sauveterre to the heroes as their real opponent._
