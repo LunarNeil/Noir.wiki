@@ -13,7 +13,15 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 ### **[[How to Play]]**
 
 ### **[[The Story of Noir]]**
-* [[The Seven Step Breakdown: The Whole Story Overviewed]]
+* [[Episode 1: _skip_]]
+* [[Episode 2: _skip_]]
+* [[Episode 3: _skip_]]
+* [[Episode 4: _skip_]]
+* [[Episode 5: _skip_]]
+* [[Episode 6: _skip_]]
+* [[Episode 7: _skip_]]
+* [[Episode 8: _skip_]]
+* [[Episode 9: _skip_]]
 
 ### **[[The World of Noir]]**
 * [[Recommended: Books, Movies, Games and Music for Noir Development]]
