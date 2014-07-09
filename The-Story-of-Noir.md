@@ -109,9 +109,9 @@ Each Episode will also include a number of other lists, summaries, and breakdown
  * **Episode 1:** _Justine arrives and is caught up in a criminal act.  She has to save herself from a relentless detective, expose the real killer, and clear her name.  The accomplice is killed but not the masked killer, and Justine heads off on her own._
  * **Episode 2:** _something in the dreamworld._
  * **Episode x:** _Justine and Virgil find a clue that links a murdered bureaucrat to the masked killer.  They pursue the clues and discover that he is a Nazi spy.  He is killed but there is still a spy cell operating._
- * **Episode 2:** _something in the dreamworld with occult nazi operations._
+ * **Episode x:** _something in the dreamworld with occult nazi operations._
  * **Episode x:** _skip._
  * **Episode x:** _Justine and Virgil discover that a dead man sending them a message was trying to expose a connection between the Nazis and certain Right-Wing French groups with a link to Justine's father.  They follow this lead, against the better judgement of their friend Marcel._
  * **Episode x:** _Justine and Virgil go undercover to expose the conspiracy, but discover it to be an elaborate frame job orchestrated by the powerful Sauveterre family.  With Marcel's assistance, they escape with their lives when the police and French authorities attempt to have them tried as foreign agents._
- * Episode x: _skip._
- * Episode x: _Justine and Virgil._
+ * **Episode x:** _skip._
+ * **Episode x:** _skip._
