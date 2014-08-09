@@ -1,1 +1,0 @@
-While I made the Gilbert Article its own entry here, because it was just such an important read, there are a good number of other articles we should link to for our own benefit.  List there here so we can give them a read.
