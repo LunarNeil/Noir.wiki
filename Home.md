@@ -1,6 +1,6 @@
-> _"The private detective of fiction is a fantastic creation who acts and speaks like a real man.  He can be completely realistic in every sense but one: that one sense being that in life as we know it such a man would not be a private detective."_
+> _"There is no fate that can not be surmounted by scorn."_
 >
-> **_Raymond Chandler_**
+> **_Camus_**
 
 ---
 
