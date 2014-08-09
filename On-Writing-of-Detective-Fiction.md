@@ -4,52 +4,35 @@
 
 ---
 
-There are a lot of detective writers out there, and I mean _a lot_, with lots of kinds of detectives.  There's some that are police officers with a totally realistic approach, scientists with doctorates and highly technical methods, hard-boiled thugs private operators, and amateur sleuths who use dazzling intuition to feel their way to a solution.
+When most people think of Films Noir they think of a detective, even though they were very rarely the focus of attention.  You can chalk most of that up to The Maltese Falcon and The Big Sleep, two hugely successful films featuring Bogart in the role of a detective, and the fact that most of them featured the police and crime in some element of the plot.  Detectives are naturals for the kind of plots these works feature, and Films Noir are often just a gritty detective fiction story warped through an expressionistic film treatment into something truly horrifying and psychological.
 
-All these are equally valid, but we're going hard-boiled for **_Noir._**
-
-Why hard-boiled?  For one, it was the kind of detective you're seeing most often in a Film Noir style work.  They often had a cynical outlook, or just a crappy lot in life, and that kept them in the underbelly of society.  The stories you get from the underbelly are a lot different than the ones you get from the glittering ivory spires, and that's compelling for a lot of people who want more than a clever mystery puzzle.
-
-However, one thing the realistic detectives and the hard-boiled detectives were pretty bad at were story.
-
-It's not that the hard-boiled stories were terrible themselves, but because they tend to be realistic you get a lot of stupid crooks making stupid mistakes, people being dead before the detective gets there, not a lot of daring shootouts and very little clever intuition.  They also tend to focus on mysteries that are not very complex, and have the simplest of simple explanations, often being explained by someone rather than figured out by the detective and leaving a kind of sick feeling at how pointless it was.  We can do a lot better than that, and borrow a lot from the other mystery writers, and give the mysteries of our game a better paced and plotted feel.
-
-We are not trying to reinvent the mystery genre here, or even the adventure genre, not on purpose anyway.  But we are trying to use a genre that has been wildly effective in the past (that applies to both Film Noir and to Adventure Games) and tell a story about the same kind of people: people who are trying to be as good as they can in a world that is increasingly rough and mean.
-
-We can tackle some hard issues without it seeming forced because it's just a rough world and that's the way things are.  We can have characters that have great depth because we can see them stretched so thin by life that you can count the ribs.  We can tell great stories because they'll be about the things that really matter, real things that count for more than all the Kingdoms or Galactic Empires out there.
-
-The game is a game, and the game should be fun.  But the game should work you over and make you feel tired, beaten up, and just plain mad sometimes.  When you get to the end of something it should be because you worked it back.  We're not looking to lean on the players or make the game too hard, just to be "honest" about the thing they're playing through.
-
-If we're honest and give the things we show a genuine feel, with some genuine risks and some gutsy storytelling, we'll be hearing the critics singing in choirs, no doubt about it.  You shovel them a game with a half-baked bit of interactive storytelling and some actual consequences and they act like you're the second coming.  If we sucker out and make it just another game trying to bank off of a moody atmosphere and a bit of trite dialogue, we'll get buried under Telltale and rightly so.  
-
-Anyway, that's my little introduction.
+We have a story all worked up, which is great for us, but as of yet not every clue, character, or downloadable side episode is yet planned out.  So going forwards, here are some good rules of thumb, from Raymond Chandler himself, on how to make detective fiction work... with a few comments of my own.
 
 ---
 
 
-_Raymond Chandler's Ten Commandments_
+## _Raymond Chandler's Ten Commandments_
+### _For the Detective Novel_
 
-_For the Detective Novel_
+1. It must be credibly motivated, both as to the original situation and the dénouement.  _I talk about this as making the "least speculative" and "shortest path" in the storytelling.  Don't add complexity to motivation or action, add the complexity to characters and obfuscate the facts a bit.  Once the detective gets through the web of lies and deception, the truth should be both fairly mundane and brutally obvious._
 
-1. It must be credibly motivated, both as to the original situation and the dénouement.
+1. It must be technically sound as to the methods of murder and detection.  _This just means we want to strain credibility as little as possible.  Specifically, as a game, we want our sleuths to use sensible detection techniques in the place of insane adventure game logic.  No action should ever be taken because "well, it's the only option left" to the player._
 
-1. It must be technically sound as to the methods of murder and detection.
+1. It must be realistic in character, setting and atmosphere. It must be about real people in a real world.  _This is less important to us, but we do want to ground our characters in the setting, which is the 1930's of France.  Making those characters feel like expressions of their environment, not just people who happen to be there, will make it seem much more alive and real._
 
-1. It must be realistic in character, setting and atmosphere. It must be about real people in a real world.
+1. It must have a sound story value apart from the mystery element: i.e., the investigation itself must be an adventure worth reading.  _For us, it must be a sound game apart from the story element, and it must be worth playing on its own.  This is why there's so much emphasis put on the platforming and investigation mechanics, so that we can reach outside the traditional adventure game markets and make something special._
 
-1. It must have a sound story value apart from the mystery element: i.e., the investigation itself must be an adventure worth reading.
+1. It must have enough essential simplicity to be explained easily when the time comes.  _When the time comes, the players will put the clues together themselves and will be expected to figure it out without too much guesswork.  They can be totally in the dark until the final clues snap into place, but we need the player to be able to easily explain in their head, without much confusion, what happened.  Otherwise there's no way they will ever be able to explain it to the computer, to prove they solved the mystery._
 
-1. It must have enough essential simplicity to be explained easily when the time comes.
+1. It must baffle a reasonably intelligent reader.  _No matter how smart or genre savvy they are, the player should struggle to guess who they want to nab at the end.  Other elements can be more easily tracked, like parts of the over-arching narrative, but the mystery should be truly mysterious until solved._
 
-1. It must baffle a reasonably intelligent reader.
+1. The solution must seem inevitable once revealed.  _This is a hugely important point.  Once the mystery is solved it should be clear, from the characters and situations involved, that there was no other likely outcome.  We should never require characters to screw up, or act irrationally, or otherwise compromise logic in order to move the main plot along.  This creates reasonable opponents, because they use logic, and it allows the player to solve the mystery using logical means._
 
-1. The solution must seem inevitable once revealed.
+1. It must not try to do everything at once. If it is a puzzle story operating in a rather cool, reasonable atmosphere, it cannot also be a violent adventure or a passionate romance.  _Each story will have a number of elements to it, but the core of the story needs to revolve around a central atmosphere.  There can be violence in a cold, intellectual puzzle setting, but it would have to be a cold, intellectual kind of violence._
 
-1. It must not try to do everything at once. If it is a puzzle story operating in a rather cool, reasonable atmosphere, it cannot also be a violent adventure or a passionate romance.
+1. It must punish the criminal in one way or another, not necessarily by operation of the law... If the detective fails to resolve the consequences of the crime, the story is an unresolved chord and leaves irritation behind it.  _This is important, because while it is reasonable to do any number of things with characters and stories, players are going to be irritated if they don't get to win, mostly.  Films Noir liked to weave in elements of helplessness where the hero doesn't win, but they always try to spread out some punishment, because at the core they are moral lessons about a terrible world._
 
-1. It must punish the criminal in one way or another, not necessarily by operation of the law... If the detective fails to resolve the consequences of the crime, the story is an unresolved chord and leaves irritation behind it.
-
-1. It must be honest with the reader.
+1. It must be honest with the reader.  _Yep._
 
 ---
 
