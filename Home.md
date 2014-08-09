@@ -36,7 +36,7 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 * [[Important Themes and Narratives in Noir]]
 * [[Understanding the Otherworld]]
 * [[Understanding Magic]]
-* [[The Protagonist Characters]]
+* [[The Major Characters]]
 * [[The Main Plot Arc]]
 * [[Kickstarter Ideas]]
 
