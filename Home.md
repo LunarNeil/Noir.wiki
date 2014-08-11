@@ -4,7 +4,7 @@
 
 ---
 
-The game **_Noir_** is a 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic and a psychological horror setting.  The game takes place in 1930's France, which the majority of the action taking place in Paris and in a surreal Dreamworld that sometimes spills over into our world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of a murder investigation and form a rocky partnership to investigate the events of the game.
+The game **_Noir_** is a 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic.  The game takes place in 1930's France, which the majority of the action taking place in Paris and in a surreal Dreamworld that sometimes spills over into our world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of a murder investigation and form a rocky partnership to investigate the events of the game.
 
 * **[[What Is Noir?  The Essential FAQ]]**
 
