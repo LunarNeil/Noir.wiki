@@ -32,7 +32,9 @@ This is an exciting time with a lot of interesting personalities, and it is befo
 
 **Q: Why is the game also set in a surreal Otherworld?**
 
-The creation of the Otherworld is partially to drive the supernatural elements, and partially because it will drive sales.  Players who realize the game is only set in a mundane world may grow bored, or the appeal way wear off as they stop catching easy name-drop references.  Therefore, the introduction of a more game-like world allows us to break up the story, expand the narrative, and give an easy explanation for the source of all supernatural and psychological horror elements that we add in.
+The creation of the Dreamworld is partially for the sake of storytelling, and partially because it will drive sales by being a fun place to play a game in.  The Dreamworld offers us a space for players to explore, to break the rules of the real world, to be scared by unnatural threats, to quickly navigate the city, to peer into the minds and motivations of other characters, and to explore their own characters more deeply.  It is both creepy and useful, with a lot of extremely handy game mechanics being linked to it, and it being a world of intense dangers.  Because so much of the story hinges upon things that are hidden, in the form of mystery, paranoia and deception, the Dreamworld gives us a counterpoint where nothing is hidden, just confusing.
+
+The Dreamworld is also a storytelling tool like many other "magical worlds" before it, straight back to mythology.  We can explore themes there, and plus, players just like an injection of fantasy when they can get one.
 
 ***
 _[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
