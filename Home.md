@@ -4,7 +4,7 @@
 
 ---
 
-The game **_Noir_** is a 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic.  The game takes place in 1930's France, which the majority of the action taking place in Paris and in a surreal Dreamworld that sometimes spills over into our world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of a murder investigation and form a rocky partnership to investigate the events of the game.
+The game **_Noir_** is a 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic.  The game takes place in 1930's France, which the majority of the action taking place in Paris and in a surreal Dreamworld that sometimes spills over into our world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of a murder investigation and form a rocky partnership to investigate a conspiracy that threatens to forever alter the course of France.
 
 * **[[What Is Noir?  The Essential FAQ]]**
 
@@ -13,11 +13,11 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 ### **[[How to Play]]**
 
 ### **[[The Story of Noir]]**
-* [[Episode 1: _skip_]]
-* [[Episode 2: _skip_]]
-* [[Episode 3: _skip_]]
-* [[Episode 4: _skip_]]
-* [[Episode 5: _skip_]]
+* [[Episode 1: _Shadow Play_]]
+* [[Episode 2: _Dead-End_]]
+* [[Episode 3: _City of Light_]]
+* [[Episode 4: _Behind the Mask_]]
+* [[Episode 5: _The Big Machine_]]
 * [[Episode 6: _skip_]]
 * [[Episode 7: _skip_]]
 * [[Episode 8: _skip_]]
