@@ -13,15 +13,15 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 ### **[[How to Play]]**
 
 ### **[[The Story of Noir]]**
-* [[Episode 1: _Shadow Play_]]
-* [[Episode 2: _Dead-End_]]
-* [[Episode 3: _City of Light_]]
-* [[Episode 4: _Behind the Mask_]]
-* [[Episode 5: _The Big Machine_]]
-* [[Episode 6: _skip_]]
-* [[Episode 7: _skip_]]
-* [[Episode 8: _skip_]]
-* [[Episode 9: _skip_]]
+* [[Episode 1: Shadow Play]]
+* [[Episode 2: Dead-End]]
+* [[Episode 3: City of Light]]
+* [[Episode 4: Behind the Mask]]
+* [[Episode 5: The Big Machine]]
+* [[Episode 6: skip]]
+* [[Episode 7: skip]]
+* [[Episode 8: skip]]
+* [[Episode 9: skip]]
 
 ### **[[The World of Noir]]**
 * [[Recommended: Books, Movies, Games and Music for Noir Development]]
