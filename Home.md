@@ -18,10 +18,11 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 * [[Episode 3: City of Light]]
 * [[Episode 4: Behind the Mask]]
 * [[Episode 5: The Big Machine]]
-* [[Episode 6: skip]]
-* [[Episode 7: skip]]
-* [[Episode 8: skip]]
-* [[Episode 9: skip]]
+* [[Episode 6: Up in Flames]]
+* [[Episode 7: Safe Haven]]
+* [[Episode 8: On a Lonely Highway]]
+* [[Episode 9: Endless Night]]
+* [[DLC: Interlude Episodes]]
 
 ### **[[The World of Noir]]**
 * [[Recommended: Books, Movies, Games and Music for Noir Development]]
