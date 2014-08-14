@@ -13,8 +13,8 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 ### **[[How to Play]]**
 
 ### **[[The Story of Noir]]**
-* [[Episode 1: Shadow Play]]
-* [[Episode 2: City of Light]]
+* [[Episode 1: City of Light]]
+* [[Episode 2: Shadow Play]]
 * [[Episode 3: Dead-End]]
 * [[Episode 4: Behind the Mask]]
 * [[Episode 5: The Big Machine]]
