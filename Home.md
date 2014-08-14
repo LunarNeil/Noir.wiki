@@ -14,8 +14,8 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 
 ### **[[The Story of Noir]]**
 * [[Episode 1: Shadow Play]]
-* [[Episode 2: Dead-End]]
-* [[Episode 3: City of Light]]
+* [[Episode 2: City of Light]]
+* [[Episode 3: Dead-End]]
 * [[Episode 4: Behind the Mask]]
 * [[Episode 5: The Big Machine]]
 * [[Episode 6: Up in Flames]]
