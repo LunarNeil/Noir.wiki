@@ -1,13 +1,3 @@
-Noir is not just one small story, but a series of stories within a larger context.  As the episodes weave together the over-arching narrative, deeper themes and character growth is revealed.  We're not doing this to be pretentious, but because it makes things popular and financially successful, no matter how mundane the rest of the experience.
-
-Mapping out the major story, and each of the individual stories, will be done according to a professional story-constructing workbook called **The Anatomy of Story**.  The focus of this workbook is constructing a story around the main characters, and seeing their growth as the essential grist in the mill of plot, theme, setting, and so on.  This story system may be conventional, in that it would not seem out of place in a popular novel or movie, but it is highly effective.  It also closely mirrors the way that a game structures story: around the character, or to be more specific, around the player avatar.
-
-Each Episode will also include a number of other lists, summaries, and breakdowns.  By comparison, because "The Story of Noir" covers so much ground between the First and Last episodes, this section will be broad and simplistic.  Simpler truths about the human condition play better across the sweep of several installments, when even the tightest plot would be swamped by the twists, turns, and reversals that occur in each of the component stories.  In any case, Noir is best when the story is simple and the plot complex, and not the reverse.
-
-## _Noir: Dark Nights in the City of Lights_
-
-* **Main Protagonists for the Series:** Justine Ledoux and Virgil Washington.
-
 #### 1: Plot Frame
 * **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world, and only by breaking through to establish a bond with others will they be able to be happy.
 * **Initial Desire:** Justine wants to find her contact, establish her legitimacy in the inheritance fight, and claim her fortune.  Virgil wants to have Justine arrested for what he suspects is her part in the murders.
