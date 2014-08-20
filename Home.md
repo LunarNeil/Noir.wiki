@@ -13,6 +13,7 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 ### **[[How to Play]]**
 
 ### **[[The Story of Noir]]**
+The Story of Noir is divided up into Nine Episodes, and after each three episode arc there is an Interlude to allow for side-missions and downloadable content that does not greatly effect the main plot arc.  Here you can read up on the whole main story, and browse concepts for the optional downloadable content.
 * [[Episode 1: City of Light]]
 * [[Episode 2: Shadow Play]]
 * [[Episode 3: Dead-End]]
@@ -23,6 +24,14 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 * [[Episode 8: On a Lonely Highway]]
 * [[Episode 9: Endless Night]]
 * [[DLC: Interlude Episodes]]
+
+### **[[Characters and Creatures]]**
+Noir is a character driven world, with a long list of supporting characters and a backup cast of thousands who just go about their business in the background while the action plays out around them.  Here you can read in depth about player characters, learn about the motivations and arc of the supporting cast that you spend the most time interacting with, and reference the mechanics and stats of the randomly generated citizens and enemies that you will encounter.
+* [[The Major Characters]]
+* [[The Player Characters]]
+* [[Supporting Characters]]
+* [[Citizens and Enemies]]
+
 
 ### **[[The World of Noir]]**
 * [[Recommended: Books, Movies, Games and Music for Noir Development]]
@@ -37,7 +46,6 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 * [[Important Themes and Narratives in Noir]]
 * [[Understanding the Otherworld]]
 * [[Understanding Magic]]
-* [[The Major Characters]]
 * [[The Main Plot Arc]]
 * [[Kickstarter Ideas]]
 
