@@ -1,7 +1,11 @@
-There are two main protagonist characters, Justine and Virgil, which the player has the option of controlling.  Both characters follow the same narrative and are mostly equal, both in ability and in content.  Minor differences in ability exist, and the bonus material the player receives also differs depending on the current character.  Justine and Virgil plan things together and rely on each-other to solve the mystery, but they do most of their investigating separately.  When characters meet back up they will compare notes, as well as give the player an opportunity to change focus.  This allows for backtracking with a different character, if desired, but players will not be required to play as both characters in order to unlock content or find all the clues.
+There are two main protagonist characters, Justine and Virgil, which the player has the option of controlling.  The two characters work together extensively throughout each Episode, sharing clues and assisting each other at the end of the episode, but during the investigation section the two characters will operate mostly independently.  These sections of independent investigation are normally preceded by a conversation between the characters where information is shared and investigatorial tasks are divvied up.
+
+The player will have the opportunity to change their focal character during these moments.  Their choice of character will determine what they will be tasked with doing in the next section of independent investigation.  During these investigation sections we can think of the focal character as the **Foreground Character**, taking the lead and performing most of the important actions to advance the plot, and the other character as the **Background Character** who performs their own tasks and any other jobs we need done, like notifying the police or rescuing you from capture.
 
 ## Character Relationships and Community
-However, taking control of a character allows the player to help alter relationships between that character and others.  Both Justine and Virgil have hard-boiled personalities that make them hard to get along with, so they drive each other crazy and regularly alienate their few friends.  They are often charming to people they've first met, so characters will often be helpful early on, but grow more and more resentful of the association with you as time increases.  This is normal for a gritty Film Noir world, but the player will have an opportunity to help ease some things over and also promote some positive personal growth.  This will not dramatically improve the way they behave, but over time these little things add up.
+While it is not essential to change character focus in order to advance the plot and win the game, alternating focus between Virgil and Justine allows the player to help alter the relationships of the characters.  Players who focus all their attention on one character will naturally make decisions all major decisions as that one character, have many opportunities to change the way others view that character, and all experience gained will go to that character.  Every time the characters split up to investigate separately they will have the plot-necessary moments of character growth on their own, but will not seek out the optional scenes that the players have the responsibility for seeking out.
+
+Both Justine and Virgil have hard-boiled personalities that make them hard to get along with, so they drive each other crazy and regularly alienate their few friends.  They are often charming to people they've first met, so characters will often be helpful early on, but grow more and more resentful of the association with you as time increases.  This is normal for a gritty Film Noir world, but the player will have an opportunity to help ease some things over and also promote some positive personal growth.  This will not dramatically improve the way they behave, but over time these little things add up.
 
 Working to improve these relationships gives no direct benefit, and greatly increases the difficulty of the game, but it positively influences the events of the story.  There will be a number of small events that play out differently depending on how you have done at improving your relationships, moments for you to check your progress.  You are designed to fail most of the time, as change is not easy, and it will take multiple attempts before change really sticks.  This is part of the play style of the game though, you are as much wrestling with your own demons as you are trying to get information out of other people.  Being a few steps away from self-destruction gives the game themes more heft, and helps demonstrate the difficulty in forming a positive community.  If it were easy to make friends and form alliances (like it is in many games) then the story would feel trite.
 
@@ -11,15 +15,9 @@ The primary relationship in this game is between Justine and Virgil, something w
 
 Secondary relationships also exist, between the player characters and a variety of non-playable characters.  Some of the more important characters, like Marcel and Arkady, have a relationship with both Justine or Virgil and can get to know them individually.  Improving your relationships with them as both Justine and Virgil will help you improve the bonds these important secondary characters have.  Characters of lesser importance see Justine and Virgil as a team, so switching to talk to them both isn't required.  Same goes for plot-sensitive non-recurring characters, who may have a major role in a single Episode but then disappear later.
 
-## Primary Player Characters:
-* [[Justine Ledoux, adventurous femme fatale]]
-* [[Virgil Washington, hardboiled private detective]]
+## [[Justine Ledoux, adventurous femme fatale]]
 
-## Secondary Supporting Characters:
-
-* [[Marcel Dupin, ambitious detective and trustworthy friend]]
-* [[Arkady Tseitlin, purged communist hiding in the otherworld]]
-
+## [[Virgil Washington, hardboiled private detective]]
 
 ***
 _[[Return to Front Page|https://github.com/LunarNeil/Noir/wiki]]_
