@@ -13,7 +13,7 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 ### **[[How to Play]]**
 
 ### **[[The Story of Noir]]**
-The Story of Noir is divided up into Nine Episodes, and after each three episode arc there is an Interlude to allow for side-missions and downloadable content that does not greatly effect the main plot arc.  Here you can read up on the whole main story, and browse concepts for the optional downloadable content.
+The Story of Noir is divided up into Nine Episodes, and after each three episode arc there is an Interlude to allow for side-missions and downloadable content that does not greatly effect the main plot arc.  In the main article you can read about the broad arc of the whole game, and below you can read about each episode individually, and browse concepts for the optional downloadable content.
 * [[Episode 1: City of Light]]
 * [[Episode 2: Shadow Play]]
 * [[Episode 3: Dead-End]]
@@ -26,11 +26,11 @@ The Story of Noir is divided up into Nine Episodes, and after each three episode
 * [[DLC: Interlude Episodes]]
 
 ### **[[Characters and Creatures]]**
-Noir is a character driven world, with a long list of supporting characters and a backup cast of thousands who just go about their business in the background while the action plays out around them.  Here you can read in depth about player characters, learn about the motivations and arc of the supporting cast that you spend the most time interacting with, and reference the mechanics and stats of the randomly generated citizens and enemies that you will encounter.
+Noir is a character driven world, with a long list of supporting characters and a backup cast of thousands who just go about their business in the background while the action plays out around them.enemies that you will encounter.  In the main article you can read about the generic characters you will meet, including enemies and monstrous creatures of the Dreamworld, and learn some of the basic character interaction mechanics.  Below you can read in-depth about the personalities of the characters you get to know, including the two player characters, Virgil and Justine, the Supporting Characters you get to know well, and the Guest Characters you only interact with for the duration of a single episode.
 * [[The Major Characters]]
 * [[The Player Characters]]
 * [[Supporting Characters]]
-* [[Citizens and Enemies]]
+* [[Guest Characters]]
 
 
 ### **[[The World of Noir]]**
