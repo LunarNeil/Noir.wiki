@@ -27,7 +27,6 @@ The Story of Noir is divided up into Nine Episodes, and after each three episode
 
 ### **[[Characters and Creatures]]**
 Noir is a character driven world, with a long list of supporting characters and a backup cast of thousands who just go about their business in the background while the action plays out around them.enemies that you will encounter.  In the main article you can read about the generic characters you will meet, including enemies and monstrous creatures of the Dreamworld, and learn some of the basic character interaction mechanics.  Below you can read in-depth about the personalities of the characters you get to know, including the two player characters, Virgil and Justine, the Supporting Characters you get to know well, and the Guest Characters you only interact with for the duration of a single episode.
-* [[The Major Characters]]
 * [[The Player Characters]]
 * [[Supporting Characters]]
 * [[Guest Characters]]
