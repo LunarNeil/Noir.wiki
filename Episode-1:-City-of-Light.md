@@ -1,3 +1,6 @@
+#### 0: Ideas
+"Nobody won the war, nobody even survived. Every hero is dead, and that war killed them. The only ones to even crawl out of there are the traitors, thieves, and the walking dead. So which are you?"
+
 #### 1: Plot Frame
 * **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world, and only by breaking through to establish a bond with others will they be able to be happy.
 * **Initial Desire:** Justine wants to find her contact, establish her legitimacy in the inheritance fight, and claim her fortune.  Virgil wants to have Justine arrested for what he suspects is her part in the murders.
