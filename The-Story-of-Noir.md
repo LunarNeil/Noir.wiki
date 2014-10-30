@@ -5,6 +5,14 @@ Mapping out the major story, and each of the individual stories, will be done ac
 Each Episode will also include a number of other lists, summaries, and breakdowns.  By comparison, because "The Story of Noir" covers so much ground between the First and Last episodes, this section will be broad and simplistic.  Simpler truths about the human condition play better across the sweep of several installments, when even the tightest plot would be swamped by the twists, turns, and reversals that occur in each of the component stories.  In any case, Noir is best when the story is simple and the plot complex, and not the reverse.
 
 ## _Noir: Dark Nights in the City of Lights_
+Noir makes a statement that life itself is meaningless, the laws that govern our reality are inhuman, and that fate is not not even merely random, but seemingly opposed to the notion of fairness, happiness, or justice. However, if these bleak facts can be accepted and understood then one can be free of the despair they cause, and through community the world can be changed for the better.
+
+Like the classic Noir detective that kills the bad guy but knows another will take their place tomorrow, our heroes will stop one evil and still be powerless to stop the coming second World War. Thus will Noir create the necessary world of misery and hopelessness required by the Film Noir style conventions, but allow players to struggle, sacrifice and even succeed in defiance of their enemy.
+
+#### -1: Props
+Two main props: notebooks and key rings. Doors, travel, finding the right keys to the right doors, needing compatibility, etc
+
+#### 0: Characters
 Both of the protagonists have a broken morality that causes them to hurt others and renders them unable to achieve happiness. Virgil and Justine both suffer from a lack of empathy created by an inability to love themselves or others. The challenges of the story will force both of them to seek allies and build community.
 
 Both protagonists reject the thing they need most: this is the result of a break between the positive ideals they need to be happy and the hard realities of a world that does not validate those ideals. The revelation they require is that 
@@ -24,21 +32,6 @@ Virgil is conflicted by a need for and a rejection of idealism. He has created a
 Virgil lived his life by ideals and ideas. While he is not an advocate of violence he understood that sometimes good things, like birth of America or the end of slavery, can only come about through steadfast resistance in the face of oppression. He internalizes this message when the Great War begins, and joins the fight in order to do his part for freedom, justice, peace, and the idealized America that represents those values.
 
 The reality of the Great War was a terrible shock to Virgil, who was treated as a second-class citizen during and after the war. The violence towards blacks in the years following the Great War shatters his idealism. Virgil is both drawn to and forced to angrily reject idealism, and is left with only a desire for justice and a justification for violence. He has turned himself into an unhappy nihilist, and expresses this outwardly as isolation, toughness, and a single-minded focus on getting the bad guy.
-
-#### 0: Main Plot Themes
-Noir makes a statement that life itself is meaningless, the laws that govern our reality are inhuman, and that fate is not not even merely random, but seemingly opposed to the notion of fairness, happiness, or justice. However, if these bleak facts can be accepted and understood then one can be free of the despair they cause, and through community the world can be changed for the better.
-
-Like the classic Noir detective that kills the bad guy but knows another will take their place tomorrow, our heroes will stop one evil and still be powerless to stop the coming second World War. Thus will Noir create the necessary world of misery and hopelessness required by the Film Noir style conventions, but allow players to struggle, sacrifice and even succeed in defiance of their enemy.
-
-* **Thing**
- * **Thing**
- * **Thing**
-* **Thing**
- * **Thing**
- * **Thing**
-* **Thing**
- * **Thing**
- * **Thing**
 
 #### 1: Plot Frame
 * **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world that seems to lack both humanity and justice. Living these lives gives them false pleasures and distracts them from the sources of their unhappiness. Key to their isolation is the cruelty and callousness with which they treat the people around them. Without care or trust in others they cannot be hurt by what others do. Only by liberating themselves from the habits that have led them to where they are now, and by embracing a new way to live, and especially by forming a meaningful bond with others, will they be able to be happy.
