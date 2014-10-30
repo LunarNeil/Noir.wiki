@@ -7,6 +7,8 @@ Each Episode will also include a number of other lists, summaries, and breakdown
 ## _Noir: Dark Nights in the City of Lights_
 Both of the protagonists have a broken morality that causes them to hurt others and renders them unable to achieve happiness. Virgil and Justine both suffer from a lack of empathy created by an inability to love themselves or others. The challenges of the story will force both of them to seek allies and build community.
 
+Both protagonists reject the thing they need most: this is the result of a break between the positive ideals they need to be happy and the hard realities of a world that does not validate those ideals. The revelation they require is that 
+
 Virgil and Justine will fail this task repeatedly, and only after much personal growth will they be capable of rebirth. This struggle for rebirth by the building of community is central to the main story of Noir.
 
 ### Justine
@@ -14,7 +16,7 @@ Justine is conflicted by a need for and a rejection of love. She fills the hollo
 
 This moral weakness began early and has shaped her entire life. Her high-class father disappeared when Justine was very young, leaving Justine and her mother without the means to support themselves. Justine saw the decreasing station of herself and her mother as the fault of an uncaring man taking advantage of a suggestible romantic woman. Justine cannot understand the continued unconditional love of her mother, and the realistic is both embarrassed and ashamed by it.
 
-Justine sees the idealism and romanticism of her Mother as a weakness which has ruined their state. She was brought up to believe herself to be a high-class woman in a world where anything was possible, but her experiences with the real world have taught her to reject romanticism as weakness. This schism between her upbringing and reality forms the basis of Justine's rejection of love, as well as the reason she seeks out her father. If the love was true, as her mother and her younger self believe, then she can give up the crushing cynicism that has defined her life.
+Justine sees the idealism and romanticism of her Mother as a weakness which has ruined their state. She was brought up to believe herself to be a high-class woman in a world where anything was possible, but her experiences with the real world have taught her to reject romanticism as weakness. This schism between her upbringing and reality forms the basis of Justine's rejection of love, as well as the reason she seeks out her father. If the love was true, as her mother and her younger self believe, then she can begin dismantling the wall of cynicism that keeps her safe from emotional attachments and higher ambitions.
 
 ### Virgil
 Virgil is conflicted by a need for and a rejection of idealism. He has created a code of conduct to replace his ideals, and his only comfort is the violent justice he hands out as a private investigator.
@@ -22,6 +24,21 @@ Virgil is conflicted by a need for and a rejection of idealism. He has created a
 Virgil lived his life by ideals and ideas. While he is not an advocate of violence he understood that sometimes good things, like birth of America or the end of slavery, can only come about through steadfast resistance in the face of oppression. He internalizes this message when the Great War begins, and joins the fight in order to do his part for freedom, justice, peace, and the idealized America that represents those values.
 
 The reality of the Great War was a terrible shock to Virgil, who was treated as a second-class citizen during and after the war. The violence towards blacks in the years following the Great War shatters his idealism. Virgil is both drawn to and forced to angrily reject idealism, and is left with only a desire for justice and a justification for violence. He has turned himself into an unhappy nihilist, and expresses this outwardly as isolation, toughness, and a single-minded focus on getting the bad guy.
+
+#### 0: Main Plot Themes
+Noir makes a statement that life itself is meaningless, the laws that govern our reality are inhuman, and that fate is not not even merely random, but seemingly opposed to the notion of fairness, happiness, or justice. However, if these bleak facts can be accepted and understood then one can be free of the despair they cause, and through community the world can be changed for the better.
+
+Like the classic Noir detective that kills the bad guy but knows another will take their place tomorrow, our heroes will stop one evil and still be powerless to stop the coming second World War. Thus will Noir create the necessary world of misery and hopelessness required by the Film Noir style conventions, but allow players to struggle, sacrifice and even succeed in defiance of their enemy.
+
+* **Thing**
+ * **Thing**
+ * **Thing**
+* **Thing**
+ * **Thing**
+ * **Thing**
+* **Thing**
+ * **Thing**
+ * **Thing**
 
 #### 1: Plot Frame
 * **Hidden Revelation:** Justine and Virgil have created false lives to insulate them from a hurtful world that seems to lack both humanity and justice. Living these lives gives them false pleasures and distracts them from the sources of their unhappiness. Key to their isolation is the cruelty and callousness with which they treat the people around them. Without care or trust in others they cannot be hurt by what others do. Only by liberating themselves from the habits that have led them to where they are now, and by embracing a new way to live, and especially by forming a meaningful bond with others, will they be able to be happy.
