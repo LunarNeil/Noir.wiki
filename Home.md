@@ -7,6 +7,9 @@
 The game **_Noir_** is a mystery themed 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic.  The game takes place in 1930's France, which the majority of the action taking place in Paris and a surreal dreamworld that exists parallel (and outside) to the normal world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of an investigation and form a rocky partnership as they push deeper and deeper into an investigation.
 
 * **[[What Is Noir?  The Essential FAQ]]**
+Memory and perception define reality. Truth is in the eye of the beholder. Not a conspiracy, not being drawn into a mystery--pushing into it.
+
+Stories, memory, forgotten people, places, events. Books.
 
 I'll explain all that, and other things, in the Essential Faq for the game above.  Down below are the chapters of the development guide for Noir.  Please read them all and get a good understanding of the game and how it plays!
 
