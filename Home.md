@@ -28,14 +28,14 @@ The Story of Noir is divided up into Nine Episodes, and after each three episode
 * [[Episode 9: Endless Night]]
 * [[DLC: Interlude Episodes]]
 
-### **Characters**
+## Characters
 Noir is a character driven world, with a long list of supporting characters and a backing cast of thousands who just go about their business in the background.  Below you can read in-depth about the personalities of the characters you get to know, including the two player characters, Virgil and Justine, the Supporting Characters you get to know well, and the Guest Characters you only interact with for the duration of a single episode.
 * [[The Player Characters]]
 * [[Supporting Characters]]
 * [[Guest Characters]]
 
 
-### **[[The World of Noir]]**
+## **[[The World of Noir]]**
 * [[Recommended: Books, Movies, Games and Music for Noir Development]]
 * [[Recommended: Articles on Game Design for Noir Development]]
 * [[On Writing of Detective Fiction]]
