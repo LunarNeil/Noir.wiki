@@ -12,8 +12,9 @@ I'll explain all that, and other things, in the Essential Faq for the game above
 
 ### **[[How to Play]]**
 
-### **[[The Story of Noir]]**
-The Story of Noir is divided up into Nine Episodes, and after each three episode arc there is an Interlude to allow for side-missions and downloadable content that does not greatly effect the main plot arc.  In the main article you can read about the broad arc of the whole game, and below you can read about each episode individually, and browse concepts for the optional downloadable content.
+### **Plot Structure**
+The Story of Noir is divided up into Nine Episodes, and after each three episode arc there is an Interlude to allow for side-missions and downloadable content that does not greatly effect the main plot arc.
+* [[The Story of Noir]]
 * [[Episode 1: City of Light]]
 * [[Episode 2: Shadow Play]]
 * [[Episode 3: Dead-End]]
