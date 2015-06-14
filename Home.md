@@ -4,7 +4,7 @@
 
 ---
 
-The game **_Noir_** is a 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic.  The game takes place in 1930's France, which the majority of the action taking place in Paris and in a surreal Dreamworld that sometimes spills over into our world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of a murder investigation and form a rocky partnership to investigate a conspiracy that threatens to forever alter the course of France.
+The game **_Noir_** is a mystery themed 2D Cinematic Platformer/Adventure Game with a Film Noir aesthetic.  The game takes place in 1930's France, which the majority of the action taking place in Paris and a surreal dreamworld that exists parallel (and outside) to the normal world.  The protagonists are Justine Ledoux and Virgil Washington, two Americans from very different backgrounds that meet in the middle of an investigation and form a rocky partnership as they push deeper and deeper into an investigation.
 
 * **[[What Is Noir?  The Essential FAQ]]**
 
@@ -26,7 +26,7 @@ The Story of Noir is divided up into Nine Episodes, and after each three episode
 * [[DLC: Interlude Episodes]]
 
 ### **[[Characters and Creatures]]**
-Noir is a character driven world, with a long list of supporting characters and a backup cast of thousands who just go about their business in the background while the action plays out around them.enemies that you will encounter.  In the main article you can read about the generic characters you will meet, including enemies and monstrous creatures of the Dreamworld, and learn some of the basic character interaction mechanics.  Below you can read in-depth about the personalities of the characters you get to know, including the two player characters, Virgil and Justine, the Supporting Characters you get to know well, and the Guest Characters you only interact with for the duration of a single episode.
+Noir is a character driven world, with a long list of supporting characters and a backing cast of thousands who just go about their business in the background.  Below you can read in-depth about the personalities of the characters you get to know, including the two player characters, Virgil and Justine, the Supporting Characters you get to know well, and the Guest Characters you only interact with for the duration of a single episode.
 * [[The Player Characters]]
 * [[Supporting Characters]]
 * [[Guest Characters]]
