@@ -35,6 +35,9 @@ The Story of Noir is divided up into Nine Episodes, and after each three episode
 
 ## Characters
 Noir is a character driven world, with a long list of supporting characters and a backing cast of thousands who just go about their business in the background.  Below you can read in-depth about the personalities of the characters you get to know, including the two player characters, Virgil and Justine, the Supporting Characters you get to know well, and the Guest Characters you only interact with for the duration of a single episode.
+
+Virgil--starts off as a nihilist and paid informant in a leftist group that ostensively is fighting for the benefit of people like him.  Shows a lack of grounding and how he simply floats through without a mission.  No family or real friends, just one ally who advises him that the people he informs on are good despite the bias of society, and tells Virgil to put down roots, become a countryman or return to his own.  Struggle with Justine makes him realize we can change, grow, and make a difference.
+Justine--starts off invested in the cause of her personal advancement, with strong opinions about how society can be reordered but without any real empathy for her fellows or a beneficial outlook on life.  Struggle with Virgil makes her realize the hollowness of her goals and forces her to re-evaluate her goals to include ethics and positive change for others as well.
 * [[The Player Characters]]
 * [[Supporting Characters]]
 * [[Guest Characters]]
